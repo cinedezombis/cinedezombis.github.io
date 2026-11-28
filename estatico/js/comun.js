@@ -83,3 +83,47 @@
   else if (descartes.includes(ancla) || ancla.startsWith("descartes-")) destino = "peliculas-descartadas.html#" + ancla;
   if (destino) location.replace(destino);
 })();
+
+// Índice «En esta página»: abierto al lado del texto en pantallas anchas y plegado al principio
+// en el móvil; marca el apartado que se está leyendo.
+(() => {
+  const nav = document.querySelector(".indice-pagina");
+  if (!nav) return;
+  const desplegable = nav.querySelector("details");
+  const ancho = matchMedia("(min-width: 761px)");
+  const ajustar = () => { desplegable.open = ancho.matches; };
+  ajustar();
+  ancho.addEventListener("change", ajustar);
+  // En pantallas anchas el título no pliega el índice; en el móvil, elegir un apartado lo cierra.
+  nav.querySelector("summary").addEventListener("click", (e) => { if (ancho.matches) e.preventDefault(); });
+  nav.addEventListener("click", (e) => { if (e.target.closest("a") && !ancho.matches) desplegable.open = false; });
+
+  const enlaces = [...nav.querySelectorAll("a")];
+  const destinos = enlaces.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))));
+  let pendiente = false;
+  let elegido = null; // el apartado que se acaba de elegir manda hasta que se vuelva a mover la página a mano
+  const poner = (actual) => enlaces.forEach((a, i) => (i === actual ? a.setAttribute("aria-current", "location") : a.removeAttribute("aria-current")));
+  const marcar = () => {
+    pendiente = false;
+    if (elegido !== null) return poner(elegido);
+    // El último apartado que ya ha llegado a la parte de arriba; al final de la página, el último que se ve.
+    const alFinal = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+    let actual = 0;
+    destinos.forEach((d, i) => {
+      if (!d) return;
+      const arriba = d.getBoundingClientRect().top;
+      if (arriba < 120 || (alFinal && arriba < innerHeight * 0.85)) actual = i;
+    });
+    poner(actual);
+  };
+  addEventListener("scroll", () => { if (!pendiente) { pendiente = true; requestAnimationFrame(marcar); } }, { passive: true });
+  nav.addEventListener("click", (e) => {
+    const a = e.target.closest("a");
+    if (!a) return;
+    elegido = enlaces.indexOf(a);
+    poner(elegido);
+    const soltar = () => { elegido = null; };
+    ["wheel", "touchmove", "keydown"].forEach((t) => addEventListener(t, soltar, { once: true, passive: true }));
+  });
+  marcar();
+})();

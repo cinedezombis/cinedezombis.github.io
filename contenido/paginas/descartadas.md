@@ -3,6 +3,7 @@ titulo: Películas descartadas
 ruta: /p/peliculas-descartadas.html
 menu: Películas descartadas
 orden: 3
+lateral: indice
 ---
 
 ## ¿Qué películas comento aquí?

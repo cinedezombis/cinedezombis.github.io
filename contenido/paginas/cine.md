@@ -3,6 +3,7 @@ titulo: El cine de zombis
 ruta: /p/el-cine-de-zombis.html
 menu: El cine de zombis
 orden: 2
+lateral: indice
 ---
 
 ## ¿Qué es un zombi para este atlas?

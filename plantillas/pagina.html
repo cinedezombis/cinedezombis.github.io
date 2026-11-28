@@ -1,9 +1,44 @@
 {% extends "base.html" %}
 {% block contenido %}
-<article class="pagina">
+<article class="pagina{% if lateral %} pagina--{{ lateral }}{% endif %}">
   <h1 class="pagina-titulo">{{ meta.titulo }}</h1>
+  {% if lateral == "indice" and apartados %}
+  <div class="pagina-cuerpo">
+    <nav class="pagina-lateral indice-pagina" aria-labelledby="indice-titulo">
+      <details>
+        <summary id="indice-titulo">En esta página</summary>
+        <ol>
+          {% for id, texto, hijos in apartados %}
+          <li><a href="#{{ id }}">{{ texto|safe }}</a>{% if hijos %}
+            <ol>
+              {% for hid, htexto in hijos %}<li><a href="#{{ hid }}">{{ htexto|safe }}</a></li>
+              {% endfor %}
+            </ol>{% endif %}</li>
+          {% endfor %}
+        </ol>
+      </details>
+    </nav>
+    <div class="prosa">
+      {{ texto|safe }}
+    </div>
+  </div>
+  {% elif lateral == "libro" and libro and libro.cubierta %}
+  <div class="pagina-cuerpo">
+    <div class="prosa">
+      {{ texto|safe }}
+    </div>
+    <figure class="pagina-lateral lateral-libro">
+      <a href="{{ raiz }}libro/{{ libro.pdf or libro.epub }}" tabindex="-1" aria-hidden="true"><img src="{{ raiz }}img/{{ libro.cubierta }}"{% if libro.cubierta_grande %} srcset="{{ raiz }}img/{{ libro.cubierta }} 1x, {{ raiz }}img/{{ libro.cubierta_grande }} 2x"{% endif %} width="{{ libro.cubierta_tamano[0] }}" height="{{ libro.cubierta_tamano[1] }}" alt=""></a>
+      <figcaption>
+        <p><cite>Atlas del cine de zombis. 299 películas comentadas desde 1932 hasta 2016</cite></p>
+        <p class="lateral-libro-descargas">{% if libro.pdf %}<a href="{{ raiz }}libro/{{ libro.pdf }}">Descargar en PDF <span>{{ libro.pdf_mb|string|replace('.', ',') }} MB</span></a>{% endif %}{% if libro.epub %}<a href="{{ raiz }}libro/{{ libro.epub }}">Descargar en EPUB <span>{{ libro.epub_mb|string|replace('.', ',') }} MB</span></a>{% endif %}</p>
+      </figcaption>
+    </figure>
+  </div>
+  {% else %}
   <div class="prosa">
     {{ texto|safe }}
   </div>
+  {% endif %}
 </article>
 {% endblock %}

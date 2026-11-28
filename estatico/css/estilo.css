@@ -518,3 +518,79 @@ p + .criterio { margin-top: 1.6rem; }
 .descarte-anio { font-family: var(--display); font-weight: 700; color: var(--formol); margin-left: .15rem; white-space: nowrap; }
 .descarte-original { display: block; color: var(--formol); font-size: .88rem; }
 @media (prefers-reduced-motion: reduce) { .descartes summary::before { transition: none; } }
+
+/* Columna derecha de las páginas: índice, carteles de las sagas o cubierta del libro.
+   Mismas medidas que la ficha: el texto conserva su ancho de lectura y la columna aprovecha el hueco. */
+.pagina-cuerpo {
+  display: grid; grid-template-columns: minmax(0, var(--medida)) minmax(11rem, 17rem);
+  gap: 2rem 4rem; align-items: start;
+}
+.pagina-cuerpo > .prosa { grid-column: 1; grid-row: 1; }
+.pagina-lateral { grid-column: 2; grid-row: 1; }
+@media (min-height: 46rem) {
+  .pagina-lateral { position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow-y: auto; }
+}
+.criterio[id] { scroll-margin-top: 1.5rem; }
+
+/* Índice «En esta página» */
+.indice-pagina { margin-top: 2.55rem; font-size: .95rem; line-height: 1.35; }
+.indice-pagina summary { list-style: none; cursor: default; color: var(--formol); font-size: .85rem; margin-bottom: .55rem; }
+.indice-pagina summary::-webkit-details-marker { display: none; }
+.indice-pagina ol { list-style: none; margin: 0; padding: 0; }
+.indice-pagina details > ol { border-left: 2px solid var(--musgo); }
+.indice-pagina li { margin: 0; }
+.indice-pagina a {
+  display: block; padding: .28rem 0 .28rem .9rem; margin-left: -2px; border-left: 2px solid transparent;
+  color: var(--tinta); text-decoration: none;
+}
+.indice-pagina li li a { padding-left: 1.8rem; font-size: .9rem; padding-block: .2rem; }
+.indice-pagina a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.indice-pagina a[aria-current] { border-left-color: var(--sangre); font-weight: 700; }
+
+/* Sagas y remakes: los carteles de cada saga a su lado */
+.pagina--carteles > .prosa { max-width: none; }
+.pagina--carteles > .prosa > p { max-width: var(--medida); }
+.saga {
+  display: grid; grid-template-columns: minmax(0, var(--medida)) minmax(11rem, 17rem);
+  gap: 0 4rem; align-items: start; margin-top: 2.6rem;
+}
+.saga h2 { margin-top: 0; }
+.saga-carteles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin-top: .35rem; }
+.saga-carteles--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.saga-carteles a { display: block; }
+.saga-carteles img { display: block; width: 100%; height: auto; box-shadow: 0 0 0 1px var(--sombra); }
+.saga-carteles a:hover img { box-shadow: 0 0 0 2px var(--sangre); }
+
+/* Sobre el atlas: la cubierta del libro */
+.lateral-libro { margin: .4rem 0 0; }
+.lateral-libro img { display: block; width: 100%; max-width: 200px; height: auto; box-shadow: 0 0 0 1px var(--sombra); }
+.lateral-libro figcaption { margin-top: .9rem; font-size: .95rem; line-height: 1.45; }
+.lateral-libro figcaption p { margin: 0 0 .5rem; }
+.lateral-libro cite { font-style: italic; }
+.lateral-libro-descargas { display: flex; flex-direction: column; gap: .35rem; }
+.lateral-libro-descargas a { font-weight: 600; text-decoration-color: var(--sangre); text-decoration-thickness: 2px; }
+.lateral-libro-descargas span { margin-left: .25em; font-weight: 400; color: var(--formol); white-space: nowrap; }
+
+@media (max-width: 760px) {
+  .pagina-cuerpo, .saga { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .pagina-cuerpo > .prosa, .pagina-lateral { grid-column: 1; grid-row: auto; position: static; max-height: none; overflow: visible; }
+  .saga { margin-top: 2rem; }
+  .saga-carteles, .saga-carteles--3 { grid-template-columns: repeat(auto-fill, minmax(4.25rem, 1fr)); max-width: 24rem; margin: -.4rem 0 0; }
+  /* En el móvil el índice va plegado al principio */
+  .indice-pagina { margin: 0 0 .5rem; border-block: 1px solid var(--musgo); }
+  .indice-pagina summary {
+    cursor: pointer; color: var(--tinta); font-size: 1rem; margin: 0; padding: .75rem 0;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .indice-pagina summary::after {
+    content: ""; width: .5rem; height: .5rem; margin: -.25rem .3rem 0 0;
+    border-right: 1.5px solid var(--sangre); border-bottom: 1.5px solid var(--sangre); transform: rotate(45deg);
+    transition: transform .15s ease;
+  }
+  .indice-pagina details[open] summary::after { transform: rotate(-135deg); margin-top: .2rem; }
+  .indice-pagina details > ol { margin-bottom: .9rem; }
+  .lateral-libro { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0 1.1rem; align-items: end; margin-top: 1.5rem; }
+  .lateral-libro figcaption { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .indice-pagina summary::after { transition: none; } }
+@media print { .indice-pagina, .saga-carteles { display: none; } .saga { display: block; } }

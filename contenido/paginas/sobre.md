@@ -3,6 +3,7 @@ titulo: Sobre el atlas
 ruta: /p/los-zombis.html
 menu: Presentación
 orden: 1
+lateral: libro
 ---
 
 *Este atlas nació en 2012 como el blog ZombisBlog, donde hasta 2016 se comentaron 299 películas de zombis. Aquellas reseñas se conservan como se publicaron, con las erratas corregidas, y desde 2026 el atlas vuelve a crecer con películas nuevas.*

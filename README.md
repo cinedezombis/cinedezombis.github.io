@@ -9,7 +9,7 @@ Dirección: https://cinedezombis.github.io
 | Carpeta o archivo | Qué contiene |
 |---|---|
 | `contenido/peliculas/` | Una ficha por película en Markdown: título, año, nota, fecha de publicación, cartel, tráileres y el texto de la reseña. |
-| `contenido/paginas/` | Las páginas de «Sobre el atlas» (`sobre.md`, `cine.md` y `descartadas.md`) y «Sagas y remakes». Las que llevan `menu` y `orden` en la cabecera forman el desplegable «Sobre el atlas», en ese orden. |
+| `contenido/paginas/` | Las páginas de «Sobre el atlas» (`sobre.md`, `cine.md` y `descartadas.md`) y «Sagas y remakes». Las que llevan `menu` y `orden` en la cabecera forman el desplegable «Sobre el atlas», en ese orden. `lateral` decide qué va en la columna derecha: `indice` (índice «En esta página»), `carteles` (los carteles de cada saga) o `libro` (la cubierta y las descargas del libro). |
 | `contenido/descartadas.yml` | Las películas revisadas que no entran en el atlas, con el criterio que las deja fuera. |
 | `estatico/` | Carteles, miniaturas, tipografías, estilos, el script del atlas y el libro ya generado. |
 | `plantillas/` | El diseño de cada tipo de página. |

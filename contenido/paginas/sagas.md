@@ -1,6 +1,7 @@
 ---
 titulo: Sagas y remakes
 ruta: /p/sagas.html
+lateral: carteles
 ---
 
 En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las películas comentadas, ordenados por el año de estreno de la primera película de cada serie.

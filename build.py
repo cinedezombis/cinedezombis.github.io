@@ -261,9 +261,14 @@ def preparar_cubierta():
         return
     from PIL import Image
     imagen = Image.open(portada).convert("RGB")
+    grande = imagen.copy()
     imagen.thumbnail((200, 320))
     imagen.save(SALIDA / "img" / "libro-cubierta.jpg", "JPEG", quality=82, optimize=True)
     LIBRO["cubierta"], LIBRO["cubierta_tamano"] = "libro-cubierta.jpg", imagen.size
+    # Al doble de tamaño, para la columna lateral de «Sobre el atlas» en pantallas de alta densidad
+    grande.thumbnail((400, 640), Image.LANCZOS)
+    grande.save(SALIDA / "img" / "libro-cubierta-grande.jpg", "JPEG", quality=80, optimize=True)
+    LIBRO["cubierta_grande"] = "libro-cubierta-grande.jpg"
 
 
 def escribir_canal(cuantas=20):
@@ -386,6 +391,60 @@ def criterios_descarte(html):
                                    f'<p>{m.group(1)}</p>{lista_descartes(m.group(2))}</div>'), html)
 
 
+def sin_etiquetas(html):
+    return re.sub(r"<[^>]+>", "", html).strip()
+
+
+def indice_pagina(html):
+    """«En esta página»: los apartados (h2) y, dentro de cada uno, sus subapartados (h3) o criterios de descarte."""
+    indice = []
+    for h2, t2, h3, t3, crit, tc in re.findall(
+            r'<h2 id="([^"]+)">(.*?)</h2>|<h3 id="([^"]+)">(.*?)</h3>'
+            r'|<div class="criterio" id="([^"]+)"><p><strong>(.*?)</strong>', html, flags=re.S):
+        if h2:
+            indice.append((h2, sin_etiquetas(t2), []))
+        elif indice:
+            indice[-1][2].append((h3 or crit, sin_etiquetas(t3 or tc).rstrip(".")))
+    return indice
+
+
+def carteles_sagas(html, raiz):
+    """«Sagas y remakes»: cada saga en un bloque con los carteles de sus películas a la derecha.
+    Los carteles repiten los enlaces de la lista, así que quedan fuera del tabulador y de los lectores de pantalla."""
+    from PIL import Image
+    por_ruta = {p["ruta"].lstrip("/"): p for p in PELICULAS}
+    carpeta = SALIDA / "img" / "medianas"
+    carpeta.mkdir(parents=True, exist_ok=True)
+
+    def cartel(p):
+        if not p.get("cartel_origen"):
+            return None
+        nombre = Path(p["cartel_origen"]).stem + ".webp"
+        destino = carpeta / nombre
+        if not destino.exists():
+            imagen = Image.open(CARTELES / p["cartel_origen"]).convert("RGB")
+            imagen.thumbnail((240, 360), Image.LANCZOS)
+            imagen.save(destino, "WEBP", quality=78, method=6)
+        with Image.open(destino) as imagen:
+            return nombre, *imagen.size
+
+    partes = re.split(r"(?=<h2[ >])", html)
+    salida = [partes[0]]
+    for parte in partes[1:]:
+        imagenes = []
+        for href in re.findall(r'<li>(?:(?!</li>).)*?<a href="([^"]+)"', parte, flags=re.S):
+            p = por_ruta.get(re.sub(r"^(\.\./)+", "", href))
+            datos = p and cartel(p)
+            if datos:
+                nombre, ancho, alto = datos
+                imagenes.append(f'<a href="{href}" tabindex="-1"><img src="{raiz}img/medianas/{nombre}" '
+                                f'width="{ancho}" height="{alto}" alt="" loading="lazy" decoding="async"></a>')
+        clase = "saga-carteles saga-carteles--3" if len(imagenes) > 4 else "saga-carteles"
+        bloque = f'<div class="{clase}" aria-hidden="true">{"".join(imagenes)}</div>' if imagenes else ""
+        salida.append(f'<div class="saga"><div class="saga-texto">{parte}</div>{bloque}</div>')
+    return "".join(salida)
+
+
 def construir():
     if SALIDA.exists():
         shutil.rmtree(SALIDA)
@@ -424,8 +483,12 @@ def construir():
     for meta, cuerpo in PAGINAS:
         seccion = "sagas" if "sagas" in meta["ruta"] else "sobre"
         html_pagina = criterios_descarte(md_a_html(cuerpo, prefijo(meta["ruta"]), anclas=True))
+        lateral = meta.get("lateral")  # columna derecha: «indice», «carteles» (sagas) o «libro»
+        if lateral == "carteles":
+            html_pagina = carteles_sagas(html_pagina, prefijo(meta["ruta"]))
         escribir(meta["ruta"], "pagina.html", seccion=seccion, meta=meta, ruta_actual=meta["ruta"],
-                 texto=html_pagina,
+                 texto=html_pagina, lateral=lateral,
+                 apartados=indice_pagina(html_pagina) if lateral == "indice" else None,
                  titulo_pagina=f"{meta['titulo']}. Atlas del cine de zombis",
                  descripcion=meta.get("descripcion") or resumen(cuerpo))
 

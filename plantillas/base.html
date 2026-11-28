@@ -63,7 +63,7 @@
 <footer class="pie">
   {% if libro %}
   <section class="pie-libro" aria-labelledby="pie-libro-titulo">
-    {% if libro.cubierta %}<a class="pie-cubierta" href="{{ raiz }}libro/{{ libro.pdf or libro.epub }}" tabindex="-1" aria-hidden="true"><img src="{{ raiz }}img/{{ libro.cubierta }}" width="{{ (libro.cubierta_tamano[0] / 2)|int }}" height="{{ (libro.cubierta_tamano[1] / 2)|int }}" alt="" loading="lazy"></a>{% endif %}
+    {% if libro.cubierta and lateral != "libro" %}<a class="pie-cubierta" href="{{ raiz }}libro/{{ libro.pdf or libro.epub }}" tabindex="-1" aria-hidden="true"><img src="{{ raiz }}img/{{ libro.cubierta }}" width="{{ (libro.cubierta_tamano[0] / 2)|int }}" height="{{ (libro.cubierta_tamano[1] / 2)|int }}" alt="" loading="lazy"></a>{% endif %}
     <div>
       <h2 id="pie-libro-titulo">El libro</h2>
       <p>La primera etapa del atlas, las 299 reseñas publicadas en el blog ZombisBlog entre 2012 y 2016, está también en forma de libro, con la misma licencia libre.</p>
