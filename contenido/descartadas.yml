@@ -9,6 +9,10 @@
 # Para añadir una, copia una entrada y cambia los datos.
 
 - grupo: infectados
+  titulo: El último hombre sobre la Tierra
+  original: The Last Man on Earth
+  anio: 1964
+- grupo: infectados
   titulo: Las uvas de la muerte
   original: Les raisins de la mort
   anio: 1978
