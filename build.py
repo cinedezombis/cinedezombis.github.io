@@ -458,7 +458,9 @@ def construir():
     escribir("index.html", "inicio.html", seccion="atlas", columnas=COLUMNAS, decadas=DECADAS, max_por_anio=MAX_POR_ANIO,
              ultimas=ULTIMAS[:5],
              titulo_pagina="Atlas del cine de zombis",
-             descripcion=f"{len(PELICULAS)} películas de zombis comentadas y valoradas, de {PELICULAS[0]['anio']} a {ANIO_MAX}.",
+             # Fija, sin cifras ni años: los buscadores la guardan durante semanas y así no se queda vieja
+             descripcion="Desde 2012 comentando películas de muertos vivientes: reseñas de cine de zombis ordenadas "
+                         "por año de estreno y valoradas de una a cinco manchas de sangre.",
              lastmod=ultima_fecha,
              jsonld=json_ld({"@context": "https://schema.org", "@type": "WebSite", "name": "Atlas del cine de zombis",
                              "url": f"{URL}/", "inLanguage": "es", "author": {"@type": "Person", "name": AUTOR},
