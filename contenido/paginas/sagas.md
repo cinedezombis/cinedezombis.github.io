@@ -114,12 +114,13 @@ En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las 
 - [(1988) Waxwork. "Museo de cera"](zb:/2013/07/1988-waxwork-museo-de-cera.html)
 - [(1992) Waxwork II: Lost in time. "Museo de cera 2"](zb:/2013/07/1992-waxwork-ii-lost-in-time-museo-de.html)
 
-## Cementerio de animales - Saga
+## Cementerio de animales - Saga y remake
 
-*Interesante historia basada en la novela homónima de Stephen King sobre un cementerio con viejos poderes capaces de devolver a la vida a los muertos que allí son enterrados. Con una primera parte excelente y una segunda algo más floja pero también interesante, es considerada una saga clásica e imprescindible de visionar.*
+*Interesante historia basada en la novela homónima de Stephen King sobre un cementerio con viejos poderes capaces de devolver a la vida a los muertos que allí son enterrados. Con una primera parte excelente y una segunda algo más floja pero también interesante, es considerada una saga clásica e imprescindible de visionar. En 2019 llegó un remake con más presupuesto y mejores efectos que se atreve con algunos cambios en la historia, pero que se queda muy lejos de la original.*
 
 - [(1989) Cementerio de animales](zb:/2012/05/1989-cementerio-de-animales.html)
 - [(1992) Cementerio de animales 2](zb:/2012/06/1992-cementerio-de-animales-2.html)
+- [(2019) Cementerio de animales (remake)](zb:/peliculas/2019-cementerio-de-animales-remake.html)
 
 ## Resident Evil - Saga
 
