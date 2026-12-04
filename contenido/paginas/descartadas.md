@@ -42,7 +42,7 @@ Debajo de cada criterio están las películas que he revisado y descartado por e
 
 <!-- descartes:mutantes -->
 
-**Sin muertos vivientes.** La película juega con los zombis, pero en su historia no hay ningún muerto reanimado de verdad: solo están en el título, en el rodaje de otra película, en sueños, en una pantalla, en un disfraz, en un engaño o en lo que los personajes creen ver.
+**Sin muertos vivientes.** La película juega con los zombis, pero en su historia no hay ningún muerto reanimado de verdad: solo están en el título, en el rodaje de otra película, en una pantalla, en un disfraz, en un engaño, o en sueños y en lo que los personajes creen ver cuando la propia película deja claro que no es real. Tampoco entran los personajes que parecen muertos que han vuelto, pero que en realidad nunca llegaron a morir.
 
 <!-- descartes:sin-muertos -->
 
