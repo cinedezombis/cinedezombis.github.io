@@ -116,11 +116,12 @@ En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las 
 
 ## Cementerio de animales - Saga y remake
 
-*Interesante historia basada en la novela homónima de Stephen King sobre un cementerio con viejos poderes capaces de devolver a la vida a los muertos que allí son enterrados. Con una primera parte excelente y una segunda algo más floja pero también interesante, es considerada una saga clásica e imprescindible de visionar. En 2019 llegó un remake con más presupuesto y mejores efectos que se atreve con algunos cambios en la historia, pero que se queda muy lejos de la original.*
+*Interesante historia basada en la novela homónima de Stephen King sobre un cementerio con viejos poderes capaces de devolver a la vida a los muertos que allí son enterrados. Con una primera parte excelente y una segunda algo más floja pero también interesante, es considerada una saga clásica e imprescindible de visionar. En 2019 llegó un remake con más presupuesto y mejores efectos que se atreve con algunos cambios en la historia, pero que se queda muy lejos de la original. En 2023 se sumó una precuela de este remake, centrada en la juventud de Jud Crandall y el caso de Timmy Baterman, más cercana al slasher y bastante prescindible.*
 
 - [(1989) Cementerio de animales](zb:/2012/05/1989-cementerio-de-animales.html)
 - [(1992) Cementerio de animales 2](zb:/2012/06/1992-cementerio-de-animales-2.html)
 - [(2019) Cementerio de animales (remake)](zb:/peliculas/2019-cementerio-de-animales-remake.html)
+- [(2023) Cementerio de animales: Los orígenes](zb:/peliculas/2023-cementerio-de-animales-los-origenes.html)
 
 ## Resident Evil - Saga
 
