@@ -5,7 +5,7 @@ valoracion: 2
 publicado: 2026-12-06
 trailer: https://youtu.be/gKJMWKQSuM8
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Suspense]
 origenes: [Vudú]
 ---
 
