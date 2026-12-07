@@ -34,7 +34,7 @@ Debajo de cada criterio están las películas que he revisado y descartado por e
 
 <!-- descartes:hipnotizados -->
 
-**Animales.** Los zombis o los infectados son solo animales. Si además se levantan personas muertas, la película sí entra.
+**Animales y otras especies.** Los muertos que se levantan no son personas, sino animales o seres de otras especies. Si además se levantan personas muertas, la película sí entra.
 
 <!-- descartes:animales -->
 
