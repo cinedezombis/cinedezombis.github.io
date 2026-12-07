@@ -1,3 +1,10 @@
+// Portada: los enlaces antiguos a una década del atlas (index.html#d1980) llevan ahora a esa década en los índices
+(() => {
+  if (document.querySelector(".estratos") && /^#d\d{4}$/.test(location.hash)) {
+    location.replace("p/indices.html" + location.hash);
+  }
+})();
+
 // Últimas reseñas: marca como «Nueva» la que se publicó hace menos de 30 días
 (() => {
   const hoy = new Date();
@@ -10,23 +17,36 @@
   });
 })();
 
-// Atlas: lectura del gráfico y filtros del catálogo. Sin dependencias.
+// Portada: el gráfico ya no está arriba del todo, así que los cuadrados empiezan a subir cuando se ve
 (() => {
-  const normalizar = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const estratos = document.querySelector(".estratos");
+  if (!estratos || !("IntersectionObserver" in window)) return;
+  estratos.setAttribute("data-espera", "");
+  const io = new IntersectionObserver((entradas) => {
+    if (entradas.some((e) => e.isIntersecting)) { estratos.removeAttribute("data-espera"); io.disconnect(); }
+  }, { threshold: 0.25 });
+  io.observe(estratos);
+})();
 
-  // Lectura: al señalar un cuadrado, muestra qué película es.
+// Portada: lectura del gráfico. Al señalar un cuadrado, muestra qué película es.
+(() => {
   const lectura = document.querySelector(".lectura");
   const grafico = document.querySelector(".grafico");
+  if (!lectura || !grafico) return;
   const ayuda = lectura.innerHTML;
-  const plantillaManchas = (n) => {
-    const s = document.querySelector(`.filtro-valoracion button[data-v="${n}"] .manchas`);
-    return s ? s.cloneNode(true) : document.createTextNode(`${n} de 5`);
+  const manchas = (n) => {
+    const s = document.createElement("span");
+    s.className = "manchas";
+    s.style.setProperty("--n", n);
+    s.setAttribute("role", "img");
+    s.setAttribute("aria-label", `${n} de 5 manchas de sangre`);
+    return s;
   };
   const mostrar = (celda) => {
     lectura.textContent = "";
     const t = document.createElement("strong");
     t.textContent = celda.dataset.titulo;
-    lectura.append(t, ` (${celda.dataset.anio})`, plantillaManchas(celda.dataset.v));
+    lectura.append(t, ` (${celda.dataset.anio})`, manchas(celda.dataset.v));
   };
   const celdas = [...document.querySelectorAll(".celda")];
   // Con el dedo no hay «pasar por encima»: el primer toque en un cuadrado muestra qué
@@ -62,14 +82,21 @@
   grafico.addEventListener("focusout", (e) => {
     if (puntero === "mouse" && !grafico.contains(e.relatedTarget)) lectura.innerHTML = ayuda;
   });
+})();
 
-  // Filtros: búsqueda por título y por valoración.
-  const filas = [...document.querySelectorAll(".catalogo .fila")];
-  const decadas = [...document.querySelectorAll(".catalogo .decada")];
+// Índices: filtros por título y por valoración, iguales en todas las vistas. Sin dependencias.
+(() => {
   const buscar = document.getElementById("buscar");
+  if (!buscar) return;
+  const normalizar = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const filas = [...document.querySelectorAll(".catalogo .fila")];
+  const grupos = [...document.querySelectorAll(".catalogo .decada")];
   const botones = [...document.querySelectorAll(".filtro-valoracion button")];
   const recuento = document.querySelector(".recuento");
   const sinResultados = document.querySelector(".sin-resultados");
+  // Una película puede estar en varios grupos (por ejemplo, una coproducción en varios países):
+  // el recuento cuenta películas, no filas.
+  const totalPeliculas = new Set(filas.map((f) => f.dataset.id)).size;
 
   const aplicar = () => {
     const q = normalizar(buscar.value.trim());
@@ -81,16 +108,15 @@
       if (ok) visibles.add(f.dataset.id);
     });
     const filtrando = Boolean(q || activas.length);
-    decadas.forEach((d) => {
+    grupos.forEach((d) => {
       const todas = d.querySelectorAll(".fila").length;
       const vis = d.querySelectorAll(".fila:not([hidden])").length;
       d.hidden = vis === 0;
       const total = d.querySelector(".decada-total");
       total.textContent = filtrando ? `${vis} de ${todas} películas` : `${todas} ${todas === 1 ? "película" : "películas"}`;
     });
-    celdas.forEach((c) => c.classList.toggle("apagada", filtrando && !visibles.has(c.dataset.id)));
     const n = visibles.size;
-    recuento.textContent = filtrando ? `${n} de ${filas.length} películas` : `${filas.length} películas`;
+    recuento.textContent = filtrando ? `${n} de ${totalPeliculas} películas` : `${totalPeliculas} películas`;
     sinResultados.hidden = n > 0;
   };
 

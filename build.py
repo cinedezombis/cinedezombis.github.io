@@ -163,12 +163,34 @@ for anio in range(ANIO_MIN, ANIO_MAX + 1):
     del_anio = sorted((p for p in PELICULAS if p["anio"] == anio), key=lambda p: (-p["valoracion"], p["orden"]))
     COLUMNAS.append({"anio": anio, "peliculas": del_anio})
 MAX_POR_ANIO = max(len(c["peliculas"]) for c in COLUMNAS)
+# En móvil el gráfico se parte en dos filas, por la década que deja las dos mitades más parecidas
+CORTE_GRAFICO = min(range(10, len(COLUMNAS), 10), key=lambda n: abs(n - len(COLUMNAS) / 2))
 
 # Últimas reseñas publicadas (blog o atlas), de la más reciente a la más antigua
 ULTIMAS = sorted((p for p in PELICULAS if p.get("publicado")), key=lambda p: (str(p["publicado"]), p["id"]), reverse=True)
+# Más leídas del último mes: la publicación consulta GoatCounter y deja aquí las rutas más vistas
+# (lista de {"ruta": "/peliculas/….html", "visitas": n}, de más a menos vista). Si el archivo no está, la portada no muestra el bloque.
+MAS_LEIDAS = []
+_leidas = RAIZ / "mas-leidas.json"
+if _leidas.exists():
+    for _l in json.loads(_leidas.read_text(encoding="utf-8")):
+        if _l.get("ruta") in _por_ruta and len(MAS_LEIDAS) < 5:
+            MAS_LEIDAS.append(_por_ruta[_l["ruta"]])
+
 DECADAS = []
 for d in range(ANIO_MIN, ANIO_MAX + 1, 10):
     DECADAS.append({"decada": d, "peliculas": [p for p in PELICULAS if p["decada"] == d]})
+
+# Índices: cada vista ordena las mismas películas de una forma. La primera es la que abre el menú.
+# Las de título y nota conservan las direcciones del blog para que no se rompan los enlaces antiguos.
+VISTAS = [
+    {"id": "anio", "nombre": "Por año", "ruta": "/p/indices.html",
+     "desc": f"De {PELICULAS[0]['anio']} a {ANIO_MAX}, década a década."},
+    {"id": "titulo", "nombre": "Por título", "ruta": "/p/peliculas-comentadas.html",
+     "desc": "De la A a la Z."},
+    {"id": "nota", "nombre": "Por nota", "ruta": "/p/las-mejores.html",
+     "desc": "De cinco a una mancha de sangre."},
+]
 
 LIBRO = None
 carpeta_libro = RAIZ / "estatico" / "libro"
@@ -455,8 +477,9 @@ def construir():
     escribir_indice_busqueda()
 
     ultima_fecha = str(ULTIMAS[0]["publicado"]) if ULTIMAS else None
-    escribir("index.html", "inicio.html", seccion="atlas", columnas=COLUMNAS, decadas=DECADAS, max_por_anio=MAX_POR_ANIO,
-             ultimas=ULTIMAS[:5],
+    escribir("index.html", "inicio.html", seccion="atlas", columnas=COLUMNAS, max_por_anio=MAX_POR_ANIO,
+             ultimas=ULTIMAS[:5], extracto=resumen(ULTIMAS[0]["cuerpo"], 240) if ULTIMAS else "",
+             corte=CORTE_GRAFICO, vistas=VISTAS, mas_leidas=MAS_LEIDAS,
              titulo_pagina="Atlas del cine de zombis",
              # Fija, sin cifras ni años: los buscadores la guardan durante semanas y así no se queda vieja
              descripcion="Desde 2012 comentando películas de muertos vivientes: reseñas de cine de zombis ordenadas "
@@ -494,18 +517,34 @@ def construir():
                  titulo_pagina=f"{meta['titulo']}. Atlas del cine de zombis",
                  descripcion=meta.get("descripcion") or resumen(cuerpo))
 
+    total = len(PELICULAS)
+    por_anio = [{"id": f"d{d['decada']}", "nombre": d["decada"], "antes": "Años ", "peliculas": d["peliculas"]}
+                for d in DECADAS if d["peliculas"]]
     letras = {}
     for p in sorted(PELICULAS, key=lambda p: (p["orden"], p["anio"])):
         inicial = p["orden"][0].upper() if p["orden"][0].isalpha() else "#"
         letras.setdefault(inicial, []).append(p)
-    escribir("/p/peliculas-comentadas.html", "indice.html", seccion="indice", letras=letras,
-             titulo_pagina="Índice de la A a la Z. Atlas del cine de zombis",
-             descripcion="Todas las películas del atlas, por orden alfabético.", lastmod=ultima_fecha)
-
-    grupos = [(v, [p for p in PELICULAS if p["valoracion"] == v]) for v in (5, 4, 3)]
-    escribir("/p/las-mejores.html", "mejores.html", seccion="mejores", grupos=grupos,
-             titulo_pagina="Mejor valoradas. Atlas del cine de zombis",
-             descripcion="Las películas de zombis que he puntuado con 3, 4 o 5 manchas de sangre.", lastmod=ultima_fecha)
+    por_titulo = [{"id": f"letra-{l}", "nombre": l, "peliculas": ps} for l, ps in letras.items()]
+    por_nota = [{"id": f"nota-{v}", "nombre": v, "despues": " mancha" if v == 1 else " manchas",
+                 "peliculas": [p for p in PELICULAS if p["valoracion"] == v]} for v in (5, 4, 3, 2, 1)]
+    datos_vistas = {
+        "anio": dict(grupos=por_anio, etiqueta_saltos="Ir a una década", titulo_lista="Las películas por décadas",
+                     entradilla=f"Las {total} películas por año de estreno, de {PELICULAS[0]['anio']} a {ANIO_MAX}.",
+                     titulo_pagina="Películas por año. Atlas del cine de zombis",
+                     descripcion="Todas las películas del atlas por año de estreno, década a década."),
+        "titulo": dict(grupos=por_titulo, etiqueta_saltos="Ir a una letra", titulo_lista="Las películas de la A a la Z",
+                       entradilla=f"Las {total} películas por orden alfabético del título con el que aparecen en el atlas.",
+                       titulo_pagina="Películas por título. Atlas del cine de zombis",
+                       descripcion="Todas las películas del atlas, por orden alfabético."),
+        "nota": dict(grupos=por_nota, etiqueta_saltos="Ir a una nota", titulo_lista="Las películas por nota",
+                     entradilla=f"Las {total} películas según mi nota, de cinco a una mancha de sangre. "
+                                "Puntuar es algo muy personal: influyen los gustos y la experiencia de cada espectador.",
+                     titulo_pagina="Películas por nota. Atlas del cine de zombis",
+                     descripcion="Todas las películas del atlas según su nota, de cinco a una mancha de sangre."),
+    }
+    for v in VISTAS:
+        escribir(v["ruta"], "indices.html", seccion="indices", vistas=VISTAS, vista=v["id"],
+                 lastmod=ultima_fecha, **datos_vistas[v["id"]])
 
     escribir("/p/buscar.html", "buscar.html", seccion="buscar",
              titulo_pagina="Buscar en las reseñas. Atlas del cine de zombis",

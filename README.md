@@ -16,7 +16,8 @@ Dirección: https://cinedezombis.github.io
 | `build.py` | Genera la web en la carpeta `_site/`. |
 | `libro/` | Lo necesario para regenerar el libro (plantilla, cubierta, tipografías). |
 | `herramientas/` | Utilidades ocasionales, como la que crea la imagen para compartir en redes. |
-| `sitio.yml` | La dirección pública de la web, el DOI del libro y el contador de visitas. |
+| `logo/` | Las imágenes originales del logotipo y del símbolo, y el script que las convierte en `estatico/img/logo.svg` y `estatico/img/simbolo.svg`. |
+| `sitio.yml` | La dirección pública de la web, el DOI del libro, el contador de visitas y la cuenta de X. |
 
 Cada reseña conserva la ruta que tenía en el blog original (por ejemplo `/2012/04/1932-white-zombie.html`).
 
@@ -35,7 +36,7 @@ La web se publica en GitHub Pages con GitHub Actions (`.github/workflows/publica
 2. Rellenar título, año, valoración (1 a 5), fecha y enlace del tráiler, y escribir la reseña debajo.
 3. Subir el cartel a `estatico/img/carteles/` con el mismo nombre que la ficha (`.jpg`, `.png` o `.webp`, de cualquier tamaño). La miniatura y el tamaño adecuado se generan solos.
 
-Al publicarse, la película aparece en el atlas y se actualizan el número de la portada, el gráfico, el listado por décadas, el índice de la A a la Z y las mejor valoradas. Las reseñas nuevas muestran «Publicada en el atlas el…» en lugar de la referencia a ZombisBlog.
+Al publicarse, la película aparece en el atlas y se actualizan el número de la portada, el gráfico y los índices (por año, por título y por nota). Las reseñas nuevas muestran «Publicada en el atlas el…» en lugar de la referencia a ZombisBlog.
 
 El libro no cambia: es la edición fija de las reseñas de 2012–2016.
 
@@ -96,6 +97,17 @@ python3 libro/generar_libro.py
 El PDF y el EPUB se guardan en `estatico/libro/`, de donde los toma la web. El DOI, el ISBN y el subtítulo están en `libro/libro.yml` y aparecen en la cubierta, la portada, los créditos y la contraportada.
 
 `generar_portada.py` crea la cubierta (los títulos de todas las películas alrededor del título) y la contraportada (texto de presentación y gráfico del atlas). Los colores salen de las variables del principio de `estatico/css/estilo.css` (paleta «Celuloide»).
+
+## Regenerar el logotipo
+
+Si se cambian las imágenes de `logo/`, el SVG se vuelve a generar con:
+
+```
+pip install potracer
+python3 logo/vectorizar.py
+```
+
+Separa el negro y el rojo de cada imagen y los traza como dos capas; los colores son los de la web, con su versión para el modo oscuro. El icono de la pestaña sigue siendo la mancha (`estatico/img/favicon.svg`), que se distingue mejor a tamaño pequeño.
 
 ## Licencias
 

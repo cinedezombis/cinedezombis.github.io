@@ -1,20 +1,43 @@
 {% extends "base.html" %}
-{% from "macros.html" import manchas, fila %}
+{% from "macros.html" import manchas %}
 {% block contenido %}
 <section class="portada">
   <h1 class="portada-titulo">{{ total }} películas de zombis</h1>
   <svg class="portada-mancha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mancha"/></svg>
+  <picture>
+    <source media="(max-width: 760px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+    <img class="portada-globo" src="{{ raiz }}img/simbolo.svg?v={{ version }}" alt="" width="910" height="967">
+  </picture>
   <p class="portada-entradilla">Desde 2012 comentando películas de <a href="{{ raiz }}p/el-cine-de-zombis.html">muertos vivientes</a>. En este atlas las encontrarás ordenadas por año de estreno y por mi nota, de una a cinco manchas de sangre. Navega, busca y disfruta.</p>
+  <form class="portada-buscar" role="search" action="{{ raiz }}p/buscar.html" method="get">
+    <label for="portada-q">Busca en las {{ total }} reseñas</label>
+    <div class="portada-buscar-campo">
+      <input id="portada-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Título, director, actor…">
+      <button type="submit">Buscar</button>
+    </div>
+  </form>
 </section>
 
 {% if ultimas %}
 <section class="ultimas" aria-labelledby="titulo-ultimas">
   <div class="ultimas-cabecera">
     <h2 id="titulo-ultimas" class="ultimas-titulo">Últimas reseñas</h2>
-    <a class="ultimas-canal" href="{{ raiz }}feed.xml">Seguir las novedades por RSS</a>
+    <p class="ultimas-canal">Sigue las novedades {% if config.twitter %}en <a href="https://x.com/{{ config.twitter }}">X (Twitter)</a> o {% endif %}por <a href="{{ raiz }}feed.xml">RSS</a></p>
   </div>
   <ol class="ultimas-lista">
     {% for p in ultimas %}
+    {% if loop.first %}
+    <li class="ultima ultima--destacada" data-publicado="{{ p.publicado }}">
+      <a class="ultima-enlace" href="{{ raiz }}{{ p.ruta.lstrip('/') }}">
+        {% if p.cartel %}<img class="ultima-cartel" src="{{ raiz }}img/carteles/{{ p.cartel_webp }}" alt="" width="{{ p.cartel_tamano[0] }}" height="{{ p.cartel_tamano[1] }}" decoding="async">{% else %}<span class="ultima-cartel"></span>{% endif %}
+        <time class="ultima-fecha" datetime="{{ p.publicado }}" title="{{ p.publicado|fecha }}">{{ p.publicado|fecha_corta }}</time>
+        <span class="ultima-titulo">{{ p.titulo }}</span>
+        <span class="ultima-anio">{{ p.anio }}</span>
+        {{ manchas(p.valoracion) }}
+        {% if extracto %}<span class="ultima-extracto">{{ extracto }}</span>{% endif %}
+      </a>
+    </li>
+    {% else %}
     <li class="ultima" data-publicado="{{ p.publicado }}">
       <a class="ultima-enlace" href="{{ raiz }}{{ p.ruta.lstrip('/') }}">
         {% if p.cartel %}<img class="ultima-cartel" src="{{ raiz }}img/miniaturas/{{ p.miniatura }}" alt="" width="56" height="84" loading="lazy" decoding="async">{% else %}<span class="ultima-cartel"></span>{% endif %}
@@ -24,6 +47,7 @@
         <time class="ultima-fecha" datetime="{{ p.publicado }}" title="{{ p.publicado|fecha }}">{{ p.publicado|fecha_corta }}</time>
       </a>
     </li>
+    {% endif %}
     {% endfor %}
   </ol>
 </section>
@@ -32,10 +56,10 @@
 <section class="estratos" aria-labelledby="titulo-estratos">
   <h2 id="titulo-estratos" class="oculto">Las películas, año a año</h2>
   <p class="lectura" aria-live="polite"><span class="lectura-ayuda">Señala un cuadrado para ver qué película es.</span></p>
-  <div class="grafico-marco" style="--columnas: {{ columnas|length }}; --filas: {{ max_por_anio + 1 }}">
+  <div class="grafico-marco" style="--columnas: {{ columnas|length }}; --filas: {{ max_por_anio + 1 }}; --corte: {{ corte }}">
     <div class="grafico">
       {% for col in columnas %}
-      <div class="columna" style="--c: {{ loop.index0 }}">
+      <div class="columna" style="--c: {{ loop.index0 }}; --fm: {{ 1 if loop.index0 < corte else 3 }}; --cm: {{ loop.index0 + 1 if loop.index0 < corte else loop.index0 - corte + 1 }}">
         {% for p in col.peliculas %}
         <a class="celda r{{ p.valoracion }}" href="{{ raiz }}{{ p.ruta.lstrip('/') }}" data-id="{{ p.id }}" data-titulo="{{ p.titulo }}" data-anio="{{ p.anio }}" data-v="{{ p.valoracion }}" aria-label="{{ p.titulo }} ({{ p.anio }}), {{ p.valoracion }} de 5"></a>
         {% endfor %}
@@ -43,48 +67,54 @@
       {% endfor %}
     </div>
     <div class="suelo" aria-hidden="true">
-      {% for col in columnas if col.anio % 10 == 0 %}<span style="grid-column: {{ loop.index0 * 10 + 1 }} / span {{ [10, columnas|length - loop.index0 * 10]|min }}">{{ col.anio }}</span>{% endfor %}
+      {% for col in columnas if col.anio % 10 == 0 %}{% set i = loop.index0 * 10 %}<span style="--cd: {{ i + 1 }}; --fm: {{ 2 if i < corte else 4 }}; --cm: {{ i + 1 if i < corte else i - corte + 1 }}; --sm: {{ [10, columnas|length - i]|min }}">{{ col.anio }}</span>{% endfor %}
     </div>
   </div>
   <div class="leyenda">
-    <p>Cada cuadrado es una película, apilada sobre su año de estreno; su color indica la nota.</p>
+    <p>Cada cuadrado es una película, apilada sobre su año de estreno; su color indica la nota. <a href="{{ raiz }}p/indices.html">Ver la lista por años</a>.</p>
     <ol class="leyenda-escala" aria-label="Escala de valoración">
       {% for v in range(1, 6) %}<li><span class="muestra r{{ v }}"></span>{{ v }}</li>{% endfor %}
     </ol>
   </div>
 </section>
 
-<section class="catalogo" aria-labelledby="titulo-catalogo">
-  <h2 id="titulo-catalogo" class="oculto">Todas las películas por décadas</h2>
-  <div class="filtros">
-    <div class="filtro-buscar">
-      <label for="buscar">Buscar por título</label>
-      <input id="buscar" type="search" autocomplete="off" spellcheck="false" placeholder="Por ejemplo, Re-Animator">
-    </div>
-    <fieldset class="filtro-valoracion">
-      <legend>Mostrar solo las de</legend>
-      {% for v in range(1, 6) %}
-      <button type="button" data-v="{{ v }}" aria-pressed="false">{{ manchas(v) }}</button>
-      {% endfor %}
-    </fieldset>
-    <nav class="saltos" aria-label="Ir a una década">
-      {% for d in decadas %}<a href="#d{{ d.decada }}">{{ d.decada }}</a>{% endfor %}
-    </nav>
-    <p class="recuento" aria-live="polite">{{ total }} películas</p>
-  </div>
-
-  {% for d in decadas %}
-  <section class="decada" id="d{{ d.decada }}" style="--filas:{{ d.peliculas|length }}" aria-labelledby="t{{ d.decada }}">
-    <h3 class="decada-num" id="t{{ d.decada }}"><span class="oculto">Años </span>{{ d.decada }}</h3>
-    <div class="decada-lista">
-      <p class="decada-total">{{ d.peliculas|length }} {{ 'película' if d.peliculas|length == 1 else 'películas' }}</p>
-      <ol class="filas">
-        {% for p in d.peliculas %}{{ fila(p, raiz) }}{% endfor %}
-      </ol>
-    </div>
-  </section>
-  {% endfor %}
-  <p class="sin-resultados" hidden>Ninguna película coincide. Prueba con otro título o desactiva algún filtro de valoración.</p>
+<section class="entradas" aria-labelledby="titulo-entradas">
+  <h2 id="titulo-entradas" class="entradas-titulo">Índices</h2>
+  <ul class="entradas-lista">
+    {% for v in vistas %}
+    <li><a class="entrada" href="{{ raiz }}{{ v.ruta.lstrip('/') }}">
+      <span class="entrada-icono" aria-hidden="true">
+        {%- if v.id == "anio" -%}
+        <svg viewBox="0 0 48 48" focusable="false">
+          {%- for x, alto, tono in [(4, 2, 2), (11, 4, 3), (18, 3, 1), (25, 6, 4), (32, 5, 3), (39, 2, 5)] -%}
+          {%- for y in range(alto) %}<rect x="{{ x }}" y="{{ 38 - (y + 1) * 6 }}" width="5" height="5" style="fill: var(--r{{ tono if y == 0 else [tono, 2]|max }})"/>{% endfor -%}
+          {%- endfor -%}
+          <rect x="2" y="38" width="44" height="3" style="fill: var(--tinta)"/>
+        </svg>
+        {%- elif v.id == "titulo" -%}
+        <svg viewBox="0 0 48 48" focusable="false">
+          <text x="3" y="27" style="font: 800 26px var(--display); fill: var(--tinta)">A</text>
+          <text x="25" y="45" style="font: 800 26px var(--display); fill: var(--sangre)">Z</text>
+          <path d="M20 12 L37 12 L37 22" style="fill: none; stroke: var(--formol); stroke-width: 2"/>
+          <path d="M33 19 L37 24 L41 19" style="fill: none; stroke: var(--formol); stroke-width: 2"/>
+        </svg>
+        {%- elif v.id == "nota" -%}
+        <svg viewBox="0 0 24 24" focusable="false" style="fill: var(--sangre)"><use href="#mancha"/></svg>
+        {%- endif -%}
+      </span>
+      <span class="entrada-nombre">{{ v.nombre }}</span><span class="entrada-desc">{{ v.desc }}</span></a></li>
+    {% endfor %}
+  </ul>
 </section>
+{% if mas_leidas %}
+<section class="leidas" aria-labelledby="titulo-leidas">
+  <h2 id="titulo-leidas" class="leidas-titulo">Las más leídas este mes</h2>
+  <ol class="leidas-lista">
+    {% for p in mas_leidas %}
+    <li><a class="leida" href="{{ raiz }}{{ p.ruta.lstrip('/') }}"><span class="leida-puesto" aria-hidden="true">{{ loop.index }}</span>{% if p.miniatura_webp %}<img class="leida-cartel" src="{{ raiz }}img/miniaturas/{{ p.miniatura_webp }}" alt="" width="42" height="63" loading="lazy" decoding="async">{% else %}<span class="leida-cartel"></span>{% endif %}<span class="leida-titulo">{{ p.titulo }}</span><span class="leida-anio">{{ p.anio }}</span></a></li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
 {% endblock %}
 {% block scripts %}<script src="{{ raiz }}js/atlas.js?v={{ version }}" defer></script>{% endblock %}

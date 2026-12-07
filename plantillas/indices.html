@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "macros.html" import manchas, fila %}
+{% block contenido %}
+<article class="pagina pagina-ancha indices">
+  <h1 class="pagina-titulo">Índices</h1>
+  <nav class="vistas" aria-label="Ordenar las películas">
+    {% for v in vistas %}<a href="{{ raiz }}{{ v.ruta.lstrip('/') }}"{% if v.id == vista %} aria-current="page"{% endif %}>{{ v.nombre }}</a>{% endfor %}
+  </nav>
+  <p class="pagina-entradilla">{{ entradilla }}</p>
+
+  <section class="catalogo" aria-labelledby="titulo-catalogo">
+    <h2 id="titulo-catalogo" class="oculto">{{ titulo_lista }}</h2>
+    <div class="filtros">
+      <div class="filtro-buscar">
+        <label for="buscar">Buscar por título</label>
+        <input id="buscar" type="search" autocomplete="off" spellcheck="false" placeholder="Por ejemplo, Re-Animator">
+      </div>
+      <fieldset class="filtro-valoracion">
+        <legend>Mostrar solo las de</legend>
+        {% for v in range(1, 6) %}
+        <button type="button" data-v="{{ v }}" aria-pressed="false">{{ manchas(v) }}</button>
+        {% endfor %}
+      </fieldset>
+      <nav class="saltos" aria-label="{{ etiqueta_saltos }}">
+        {% for g in grupos %}<a href="#{{ g.id }}">{{ g.salto or g.nombre }}</a>{% endfor %}
+      </nav>
+      <p class="recuento" aria-live="polite">{{ total }} películas</p>
+    </div>
+
+    {% for g in grupos %}
+    <section class="decada" id="{{ g.id }}" style="--filas:{{ g.peliculas|length }}" aria-labelledby="t-{{ g.id }}">
+      <h3 class="decada-num" id="t-{{ g.id }}">{% if g.antes %}<span class="oculto">{{ g.antes }}</span>{% endif %}{{ g.nombre }}{% if g.despues %}<span class="oculto">{{ g.despues }}</span>{% endif %}</h3>
+      <div class="decada-lista">
+        <p class="decada-total">{{ g.peliculas|length }} {{ 'película' if g.peliculas|length == 1 else 'películas' }}</p>
+        <ol class="filas">
+          {% for p in g.peliculas %}{{ fila(p, raiz) }}{% endfor %}
+        </ol>
+      </div>
+    </section>
+    {% endfor %}
+    <p class="sin-resultados" hidden>Ninguna película coincide. Prueba con otro título o desactiva algún filtro de valoración.</p>
+  </section>
+</article>
+{% endblock %}
+{% block scripts %}<script src="{{ raiz }}js/atlas.js?v={{ version }}" defer></script>{% endblock %}

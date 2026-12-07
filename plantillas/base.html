@@ -34,11 +34,9 @@
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera" id="arriba">
-  <a class="marca" href="{{ raiz }}index.html">Atlas del cine de zombis</a>
+  <a class="marca" href="{{ raiz }}index.html"><img src="{{ raiz }}img/logo.svg?v={{ version }}" alt="Atlas del cine de zombis" width="1034" height="172"></a>
   <nav class="menu" aria-label="Secciones">
-    <a href="{{ raiz }}index.html"{% if seccion == 'atlas' %} aria-current="page"{% endif %}>Atlas</a>
-    <a href="{{ raiz }}p/peliculas-comentadas.html"{% if seccion == 'indice' %} aria-current="page"{% endif %}>Índice A–Z</a>
-    <a href="{{ raiz }}p/las-mejores.html"{% if seccion == 'mejores' %} aria-current="page"{% endif %}>Mejor valoradas</a>
+    <a href="{{ raiz }}p/indices.html"{% if seccion == 'indices' %} aria-current="page"{% endif %}>Índices</a>
     <a href="{{ raiz }}p/sagas.html"{% if seccion == 'sagas' %} aria-current="page"{% endif %}>Sagas y remakes</a>
     <details class="submenu"{% if seccion == 'sobre' %} data-actual{% endif %}>
       <summary>Sobre el atlas</summary>
@@ -75,13 +73,13 @@
   <nav class="pie-secciones" aria-labelledby="pie-secciones-titulo">
     <h2 id="pie-secciones-titulo">El atlas</h2>
     <ul>
-      <li><a href="{{ raiz }}index.html">Atlas</a></li>
-      <li><a href="{{ raiz }}p/peliculas-comentadas.html">Índice A–Z</a></li>
-      <li><a href="{{ raiz }}p/las-mejores.html">Mejor valoradas</a></li>
+      <li><a href="{{ raiz }}index.html">Portada</a></li>
+      <li><a href="{{ raiz }}p/indices.html">Índices</a></li>
       <li><a href="{{ raiz }}p/sagas.html">Sagas y remakes</a></li>
 {% for s in sobre %}      <li><a href="{{ raiz }}{{ s.ruta.lstrip('/') }}">{{ 'Sobre el atlas' if loop.first else s.menu }}</a></li>
 {% endfor %}
       <li><a href="{{ raiz }}feed.xml">Novedades por RSS</a></li>
+      {% if config.twitter %}<li><a href="https://x.com/{{ config.twitter }}">Novedades en X (Twitter)</a></li>{% endif %}
     </ul>
   </nav>
   <section class="pie-creditos" aria-labelledby="pie-creditos-titulo">

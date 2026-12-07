@@ -2,3 +2,6 @@ _site/
 libro/_construccion/
 __pycache__/
 .DS_Store
+
+# Lo genera la publicación a partir de GoatCounter
+mas-leidas.json
