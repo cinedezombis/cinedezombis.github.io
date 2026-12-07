@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -41,12 +42,16 @@ def main():
     })
     peticion = urllib.request.Request(
         f"https://{codigo}.goatcounter.com/api/v0/stats/hits?{parametros}",
-        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        headers={"Authorization": f"Bearer {token}", "Accept": "application/json"},
     )
     try:
         with urllib.request.urlopen(peticion, timeout=30) as r:
             datos = json.load(r)
-    except Exception as e:  # sin red, clave caducada, cambio en la API…
+    except urllib.error.HTTPError as e:  # clave caducada, sin permiso, cambio en la API…
+        detalle = e.read()[:300].decode("utf-8", "replace").replace("\n", " ")
+        print(f"Más leídas: GoatCounter respondió {e.code} ({detalle}); la portada sale sin el bloque.")
+        return
+    except Exception as e:  # sin red…
         print(f"Más leídas: no se pudo consultar GoatCounter ({e}); la portada sale sin el bloque.")
         return
     visitas = {}
