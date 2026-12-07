@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 509
 - 755
+paises: [Estados Unidos]
+generos: [Comedia, Romance]
+origenes: [Virus y contagios]
 ---
 
 [Night of the Living Deb](https://en.wikipedia.org/wiki/Night_of_the_Living_Deb) es una comedia romántica de zombis producida en los Estados Unidos en 2015. Como quizá en español no tiene mucho sentido la traducción literal del título por el juego de palabras, se la conoce también en nuestro idioma bajo la denominación "Deb contra los zombies"... para qué quebrarse más la cabeza.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 264
 - 376
+paises: [Japón]
+generos: [Comedia]
+origenes: [Del espacio]
 ---
 
 [Wild Zero](https://en.wikipedia.org/wiki/Wild_Zero) es una película producida en Japón en 1999 protagonizada por el grupo musical nipón Guitar Wolf. También se puede encontrar fechada en el año 2000, ya que fue en ese año cuando se proyectó en el Festival Internacional de Cine de Toronto.

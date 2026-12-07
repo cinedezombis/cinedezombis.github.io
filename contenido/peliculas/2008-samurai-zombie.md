@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 435
 - 614
+paises: [Japón]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Samurai Zombie](https://en.wikipedia.org/wiki/Yoroi_Samurai_Zombie), titulada originalmente como "Yoroi: Samurai zonbi" es una película de terror japonesa estrenada en el año 2008.

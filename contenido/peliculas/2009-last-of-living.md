@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 351
 - 454
+paises: [Nueva Zelanda]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Last of the living](https://en.wikipedia.org/wiki/Last_of_the_Living) es una comedia de zombis producida en Nueva Zelanda en el año 2009.

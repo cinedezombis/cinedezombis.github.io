@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 502
 - 711
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [El diablo metió la mano](https://es.wikipedia.org/wiki/El_diablo_meti%C3%B3_la_mano) en una película estadounidense de 1999 titulada originalmente "Idle Hands".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 429
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [La noche del baile de media noche](https://en.wikipedia.org/wiki/The_Midnight_Hour), titulada originalmente "The midnight hour", es una comedia de terror juvenil producida en los Estados Unidos en 1985.

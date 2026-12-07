@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 285
 - 450
+paises: [Reino Unido, Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Tales from the crypt](https://en.wikipedia.org/wiki/Tales_from_the_Crypt_%28film%29), conocida en español como "Condenados de ultratumba", es una película producida en el Reino Unido en 1972 y basada en los cómics con esa misma denominación que sería traducida posteriormente para la serie televisiva con bastante más acierto como "Historias de la cripta".

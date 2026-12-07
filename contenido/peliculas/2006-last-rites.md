@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 410
 - 546
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Del espacio]
 ---
 
 [Last Rites](https://en.wikipedia.org/wiki/Gangs_of_the_Dead) es una película estadounidense de zombis estrenada en el año 2006. Es igualmente conocida con el título "Gangs of the dead" y en algunos países también se le denomina "The city of the dead", por lo que es una de esas típicas filmaciones con un batiburrillo de nombres distintos que solo viene bien para confundirse.

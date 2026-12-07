@@ -4,6 +4,9 @@ anio: 1974
 valoracion: 2
 publicado: 2026-12-06
 trailer: https://youtu.be/gKJMWKQSuM8
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [The House on Skull Mountain](https://en.wikipedia.org/wiki/The_House_on_Skull_Mountain) es una filmación de misterio y terror producida en Estados Unidos y estrenada en 1974. Aunque con una distribución muy limitada en contextos hispanos, también se conoce en español con distintos títulos como "La mansión en la montaña de la calavera" o simplemente como "La montaña de la calavera".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 304
 - 450
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Mortuorio](https://en.wikipedia.org/wiki/Mortuary_%282005_film%29), titulada originalmente "Mortuary", es una película de terror estadounidense dirigida por Tobe Hooper ("La matanza de Texas") y protagonizada por Denise Crosby ("[Cementerio de animales](zb:/2012/05/1989-cementerio-de-animales.html)").

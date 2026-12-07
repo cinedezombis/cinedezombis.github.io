@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 400
 - 623
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [The Dead One](https://en.wikipedia.org/wiki/The_Dead_One_%281961_film%29), también conocida como "Blood of the Zombie", es una película estadounidense sobre vudú estrenada en 1961.

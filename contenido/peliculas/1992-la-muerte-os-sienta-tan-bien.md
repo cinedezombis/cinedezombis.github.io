@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 325
 - 480
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [La muerte os sienta tan bien](https://es.wikipedia.org/wiki/Death_Becomes_Her) es el título español de la película de humor negro realizada en 1992 en Estados Unidos denominada originalmente "Death becomes her", dirigida por Robert Zemeckis y protagonizada por Meryl Streep, Bruce Willis y Goldie Hawn que obtuvo el Óscar a los mejores efectos visuales.

@@ -111,6 +111,9 @@ for archivo in sorted((RAIZ / "contenido" / "peliculas").glob("*.md")):
     meta["busca"] = normalizar(" ".join([meta["titulo"], *meta.get("etiquetas", [])]))
     meta["orden"] = normalizar(meta["titulo"])
     meta.setdefault("etiquetas", [])
+    # Índices por país, género y origen del zombi (listas; la primera entrada es la principal)
+    for campo in ("paises", "generos", "origenes"):
+        meta[campo] = list(meta.get(campo) or [])
     # Dirección de la ficha: las del blog conservan la suya; las nuevas van en /peliculas/
     meta["ruta"] = meta.get("ruta") or f"/peliculas/{archivo.stem}.html"
     # Cartel: el indicado o, si no se indica, una imagen con el mismo nombre que la ficha
@@ -190,7 +193,42 @@ VISTAS = [
      "desc": "De la A a la Z."},
     {"id": "nota", "nombre": "Por nota", "ruta": "/p/las-mejores.html",
      "desc": "De cinco a una mancha de sangre."},
+    {"id": "pais", "nombre": "Por país", "ruta": "/p/por-pais.html",
+     "desc": f"Los {len({x for p in PELICULAS for x in p['paises']})} países que las han producido."},
+    {"id": "genero", "nombre": "Por género", "ruta": "/p/por-genero.html",
+     "desc": "El terror y todo lo que se mezcla con él."},
+    {"id": "origen", "nombre": "Por origen", "ruta": "/p/por-origen.html",
+     "desc": "Qué levanta a los muertos, del vudú a los virus."},
 ]
+# Orden de los orígenes: de los primeros que usó el cine a los más recientes, y al final los que no se explican
+ORIGENES = ["Vudú", "Magia y maldiciones", "Fuerzas del más allá", "Ciencia y experimentos", "Química y radiación",
+            "Virus y contagios", "Del espacio", "Fenómenos naturales", "Sin explicación"]
+
+
+def id_grupo(prefijo, nombre):
+    """Ancla de un grupo de los índices: «pais-estados-unidos», «origen-del-espacio»…"""
+    return f"{prefijo}-{ancla(nombre)}"
+
+
+def agrupar(campo, prefijo, orden=None):
+    """Grupos de un índice por un campo de lista: cada película va en todos sus valores, por año dentro de cada uno."""
+    grupos = {}
+    for p in PELICULAS:
+        for valor in p[campo]:
+            grupos.setdefault(valor, []).append(p)
+    claves = orden or sorted(grupos, key=normalizar)
+    return [{"id": id_grupo(prefijo, k), "nombre": k, "peliculas": grupos[k]} for k in claves if k in grupos]
+
+
+# Datos de la columna derecha de la ficha: cada valor enlaza con su grupo en el índice correspondiente
+for _p in PELICULAS:
+    _p["datos"] = [
+        {"etiqueta": e1 if len(vs) == 1 else e2, "valores": [(v, f"{ruta.lstrip('/')}#{id_grupo(pre, v)}") for v in vs]}
+        for e1, e2, ruta, pre, vs in (
+            ("País", "Países", "/p/por-pais.html", "pais", _p["paises"]),
+            ("Género", "Géneros", "/p/por-genero.html", "genero", _p["generos"]),
+            ("Origen del zombi", "Origen del zombi", "/p/por-origen.html", "origen", _p["origenes"]))
+        if vs]
 
 LIBRO = None
 carpeta_libro = RAIZ / "estatico" / "libro"
@@ -359,6 +397,10 @@ def datos_ficha(p, canonica):
         pelicula["alternateName"] = p["etiquetas"]
     if p.get("cartel"):
         pelicula["image"] = f"{URL}/img/carteles/{p['cartel']}"
+    if p.get("paises"):
+        pelicula["countryOfOrigin"] = [{"@type": "Country", "name": x} for x in p["paises"]]
+    if p.get("generos"):
+        pelicula["genre"] = p["generos"]
     resena = {"@context": "https://schema.org", "@type": "Review", "url": canonica, "inLanguage": "es",
               "name": f"{p['titulo']} ({p['anio']})", "itemReviewed": pelicula,
               "reviewRating": {"@type": "Rating", "ratingValue": p["valoracion"], "bestRating": 5, "worstRating": 1},
@@ -542,6 +584,26 @@ def construir():
                      titulo_pagina="Películas por nota. Atlas del cine de zombis",
                      descripcion="Todas las películas del atlas según su nota, de cinco a una mancha de sangre."),
     }
+    por_pais = agrupar("paises", "pais")
+    datos_vistas["pais"] = dict(
+        grupos=por_pais, nombres_texto=True, etiqueta_saltos="Ir a un país", titulo_lista="Las películas por país",
+        entradilla=f"Las {total} películas según su país de producción. Las coproducciones aparecen en cada uno de sus países.",
+        titulo_pagina="Películas por país. Atlas del cine de zombis",
+        descripcion="Todas las películas del atlas según su país de producción.")
+    datos_vistas["genero"] = dict(
+        grupos=agrupar("generos", "genero"), nombres_texto=True, etiqueta_saltos="Ir a un género",
+        titulo_lista="Las películas por género",
+        entradilla=f"Las {total} películas según su género. Casi todas son de terror; las que lo mezclan con otro "
+                   "género, como la comedia o la acción, aparecen en ese otro, y las que mezclan dos, en los dos.",
+        titulo_pagina="Películas por género. Atlas del cine de zombis",
+        descripcion="Todas las películas del atlas según su género: terror, comedia, acción, ciencia ficción…")
+    datos_vistas["origen"] = dict(
+        grupos=agrupar("origenes", "origen", ORIGENES), nombres_texto=True, etiqueta_saltos="Ir a un origen",
+        titulo_lista="Las películas por origen del zombi",
+        entradilla=f"Las {total} películas según lo que levanta a los muertos, del vudú de los años treinta a los virus "
+                   "de hoy. Las que combinan dos orígenes aparecen en los dos.",
+        titulo_pagina="Películas por origen del zombi. Atlas del cine de zombis",
+        descripcion="Todas las películas del atlas según el origen de sus zombis: vudú, magia, ciencia, virus…")
     for v in VISTAS:
         escribir(v["ruta"], "indices.html", seccion="indices", vistas=VISTAS, vista=v["id"],
                  lastmod=ultima_fecha, **datos_vistas[v["id"]])

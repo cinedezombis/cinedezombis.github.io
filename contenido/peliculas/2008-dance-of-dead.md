@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 325
 - 422
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Química y radiación]
 ---
 
 [Dance of the dead](https://en.wikipedia.org/wiki/Dance_of_the_Dead_%28film%29) es una comedia de zombis estadounidense producida en 2008 que gira en torno a un típico baile americano de graduación.

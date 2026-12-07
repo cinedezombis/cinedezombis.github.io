@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 309
 - 448
+paises: [Italia]
+generos: [Suspense]
+origenes: [Magia y maldiciones]
 ---
 
 [Zeder](https://en.wikipedia.org/wiki/Zeder) es una película italiana de misterio y terror filmada en 1983. También es conocida en inglés como "Revenge of the dead".

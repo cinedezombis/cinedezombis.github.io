@@ -58,7 +58,7 @@ No obstante hay que tener en cuenta que esta declaración de principios pretende
 
 Y ya por último, en este atlas solo comento películas, así que no reviso series (tampoco sus episodios especiales), libros, anuncios ni videojuegos sobre la temática zombi, ni tampoco estos formatos, aunque en ellos aparezcan muertos vivientes de verdad:
 
-**Cortometrajes.** Obras de menos de 60 minutos, el límite que fija la ley española para considerar una película largometraje.
+**Cortometrajes.** Obras de 40 minutos o menos, con los créditos incluidos, el límite que usa la Academia de Hollywood para distinguir los cortometrajes de los largometrajes.
 
 <!-- descartes:cortos -->
 

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 764
+paises: [Canadá]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Zombie nightmare](https://es.wikipedia.org/wiki/Zombie_Nightmare), que se podría traducir como "Pesadilla zombi", es una película canadiense de 1986 que gira en torno a la venganza de un muerto que vuelve a la vida por mediación de la magia negra.

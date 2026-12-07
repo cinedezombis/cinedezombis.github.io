@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 310
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [The walking dead](https://es.wikipedia.org/wiki/Los_muertos_andan), también conocida en España como "Los muertos andan", es una producción estadounidense del año 1936 y una de las primeras películas en tratar el tema de la resurrección de los muertos sin intermediación de la magia negra.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 354
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Grey Knight](https://en.wikipedia.org/wiki/Ghost_Brigade) es una película estadounidense filmada en 1993 y ambientada en la guerra de Secesión o guerra civil de aquel país. Es una de esas filmaciones conocida por infinidad de denominaciones alternativas como "Ghost Brigade", "The Killing Box" o "The Lost Brigade". En español se la puede encontrar bajo el nombre de "La caja de la muerte".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 296
 - 440
+paises: [Estados Unidos]
+generos: [Erótico, Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Zombie strippers](https://en.wikipedia.org/wiki/Zombie_Strippers) es una película estadounidense grabada en 2008 y protagonizada por Robert Englund (Freddy Krueger) y la actriz porno Jenna Jameson.

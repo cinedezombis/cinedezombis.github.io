@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 480
 - 720
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Zombie night](https://en.wikipedia.org/wiki/Zombie_Night_%282013_film%29) es una película estadounidense realizada en 2013 directamente para la televisión sobre un ataque de muertos vivientes que dura una sola noche.

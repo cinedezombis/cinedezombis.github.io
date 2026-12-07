@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 319
 - 448
+paises: [Turquía]
+generos: [Comedia]
+origenes: [Sin explicación]
 ---
 
 [Ada: Zombilerin Düğünü](https://en.wikipedia.org/wiki/Island:_Wedding_of_the_Zombies) es una película de zombis grabada en Turquía en 2010 como un falso documental. En inglés es conocida por su traducción literal "Island: Wedding of the Zombies", es decir, algo así como "Isla: Boda de los zombis".

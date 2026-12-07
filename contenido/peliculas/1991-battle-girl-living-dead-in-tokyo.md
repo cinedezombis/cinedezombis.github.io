@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 284
 - 405
+paises: [Japón]
+generos: [Terror]
+origenes: [Del espacio]
 ---
 
 [Battle Girl: The living dead in Tokyo Bay](https://en.wikipedia.org/wiki/Battle_Girl:_The_Living_Dead_in_Tokyo_Bay) es una película japonesa titulada originalmente "Batoru gâru: Tokyo crisis wars" que fue estrenada en 1991 y está dirigida por Kazuo Komizu.

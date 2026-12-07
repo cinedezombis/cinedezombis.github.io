@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 316
 - 448
+paises: [España]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [La perversa caricia de satán](https://www.imdb.com/title/tt0070526/) es una película de terror fruto de una producción conjunta entre España, Francia y Andorra que fue estrenada en 1976. En inglés es conocida como "Devil's Kiss".

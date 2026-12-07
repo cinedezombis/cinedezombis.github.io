@@ -13,6 +13,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Estados Unidos]
+generos: [Comedia, Romance]
+origenes: [Fuerzas del más allá]
 ---
 
 [¡Qué muerto de novio!](https://en.wikipedia.org/wiki/My_Boyfriend%27s_Back_%28film%29), titulada originalmente "My boyfriend's back", es una comedia estadounidense de zombis filmada en 1993.

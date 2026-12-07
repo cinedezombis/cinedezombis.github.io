@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 819
+paises: [Estados Unidos]
+generos: [Acción]
+origenes: [Virus y contagios]
 ---
 
 [Dead Rising: Watchtower](https://en.wikipedia.org/wiki/Dead_Rising:_Watchtower) es una película de zombis coproducida por Estados Unidos y Canadá que fue estrenada en 2015. Es una historia basada en la saga de videojuegos de la compañía Capcom denominada "Dead Rising".

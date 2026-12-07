@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 369
 - 551
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 Encuentro con la muerte, titulada originalmente "Dead mate" y conocida también como "Graverobbers", es una extraña y onírica película estadounidense filmada en 1988.

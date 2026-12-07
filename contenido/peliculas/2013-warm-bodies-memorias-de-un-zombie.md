@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 302
 - 448
+paises: [Estados Unidos]
+generos: [Romance]
+origenes: [Sin explicación]
 ---
 
 [Warm bodies](https://es.wikipedia.org/wiki/Warm_Bodies_%28pel%C3%ADcula%29) es una película estadounidense filmada en 2013 basada en la novela del mismo nombre escrita por Isaac Marion. Aunque la traducción literal sería algo así como "cuerpos calientes", en español se la conoce como "Memorias de un zombie adolescente" y "Mi novio es un zombie", en lo que parece un nuevo esfuerzo por traducir de la forma más paranoica posible los títulos originales de las películas.

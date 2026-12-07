@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 550
 - 471
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Humans vs. zombies](https://en.wikipedia.org/wiki/Humans_vs._Zombies#Film-adaption) es una película estadounidense grabada en el año 2011 directamente en DVD e inspirada en un juego de rol en vivo con la misma denominación.

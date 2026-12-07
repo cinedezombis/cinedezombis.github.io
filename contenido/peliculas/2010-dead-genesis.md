@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 408
 - 604
+paises: [Canadá, Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 Dead genesis es una producción independiente realizada en Canadá en 2010.

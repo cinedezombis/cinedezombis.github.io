@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 335
 - 475
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Del espacio, Virus y contagios]
 ---
 
 [Los hijos de los muertos vivientes](https://en.wikipedia.org/wiki/Children_of_the_Living_Dead), titulada originalmente "Children of the living dead" es una película estadounidenses grabada directamente para distribución en DVD en 2001.

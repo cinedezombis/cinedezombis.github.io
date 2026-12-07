@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 450
 - 635
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [The Dead 2: India](https://en.wikipedia.org/wiki/The_Dead_2:_India) es una película producida en el Reino Unido en 2013 que es la segunda parte de la filmación estrenada en 2010 "[The Dead](zb:/2014/10/2010-dead.html)", situándose ahora los acontecimientos en India, en vez de en África.

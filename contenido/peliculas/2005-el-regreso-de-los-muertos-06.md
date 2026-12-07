@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 400
 - 600
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos, Química y radiación]
 ---
 
 [El regreso de los muertos vivientes 4: Necropolis](https://en.wikipedia.org/wiki/Return_of_the_Living_Dead:_Necropolis) es una película rodada para televisión en 2005 y que representa la cuarta entrega de esta prolífera saga después de "[El regreso de los muertos vivientes](zb:/2012/04/1985-el-regreso-de-los-muertos.html)" de 1985, "[El regreso de los muertos vivientes 2](zb:/2012/04/1988-el-regreso-de-los-muertos.html)" de 1988 y "[El regreso de los muertos vivientes](zb:/2012/04/1993-el-regreso-de-los-muertos.html) [3](zb:/2012/04/1993-el-regreso-de-los-muertos.html)" de 1993.

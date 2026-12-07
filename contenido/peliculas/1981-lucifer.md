@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 289
 - 430
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 Lucifer es una película estadounidense filmada en 1981 cuyo argumento gira en torno a la encarnación del diablo en un humano. Su título original es "Fear no evil".

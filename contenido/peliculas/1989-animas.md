@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 448
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fenómenos naturales]
 ---
 
 [Ánimas](https://en.wikipedia.org/wiki/Night_Life_%28film%29) es una película estadounidense filmada en 1989, cuyo título original es "Night Life", también conocida como "Grave misdemeanors" y protagonizada por Scott Grimes (el niño de Critters).

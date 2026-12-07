@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 364
 - 500
+paises: [México]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Cementerio del terror](https://es.wikipedia.org/wiki/Cementerio_del_terror) es una película producida en México en 1985 que también es conocida como "Zombie apocalypse".

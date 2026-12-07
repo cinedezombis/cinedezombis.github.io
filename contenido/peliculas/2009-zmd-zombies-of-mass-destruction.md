@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 560
 - 747
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Sin explicación]
 ---
 
 [ZMD: Zombies of Mass Destruction](https://en.wikipedia.org/wiki/ZMD:_Zombies_of_Mass_Destruction_%28film%29) es una comedia de zombis con moraleja política, grabada en 2009 en los Estados Unidos.

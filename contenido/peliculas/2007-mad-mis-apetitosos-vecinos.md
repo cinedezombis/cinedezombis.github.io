@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 430
+paises: [Canadá, Estados Unidos]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [The mad](https://en.wikipedia.org/wiki/The_Mad_%28film%29) es una comedia de zombis de producción conjunta entre Canadá y Estados Unidos distribuida en 2007. "The mad" cuya traducción podría ser literalmente "Los locos" se conoce en España, incomprensiblemente, como "Mis apetitosos vecinos".

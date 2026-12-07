@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 283
 - 425
+paises: [España, Ecuador]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [El pantano de los cuervos](https://www.imdb.com/title/tt0070508/) en una coproducción hispano ecuatoriana rodada en 1974 que nos narra los oscuros experimentos de un médico que considera que la muerte es un proceso reversible.

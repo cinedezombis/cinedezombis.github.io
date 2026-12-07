@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 308
 - 448
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 Dead clowns es una película de bajo presupuesto de producción estadounidense rodada en 2003, aunque también es fechada en 2004, donde los protagonistas son unos payasos que vuelven a la vida con ganas de sangre.

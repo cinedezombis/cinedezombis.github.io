@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 286
 - 448
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 Hard Rock Zombies es una película estadounidense grabada en 1985 que mezcla zombies y una banda de rock en pleno apogeo ochentero del cine de zombis.

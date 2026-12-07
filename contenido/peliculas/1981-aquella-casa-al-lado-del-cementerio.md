@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 460
 - 665
+paises: [Italia]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Aquella casa al lado del cementerio](https://es.wikipedia.org/wiki/The_House_by_the_Cemetery) es una película de terror italiana dirigida en 1981 por el mítico Lucio Fulci, cuyo título original es "Quella villa accanto al cimitero" y que en inglés es también conocida como "The house by the cemetery".

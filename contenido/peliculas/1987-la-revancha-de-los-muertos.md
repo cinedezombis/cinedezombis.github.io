@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 316
 - 448
+paises: [Francia]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [La revancha de los muertos vivientes](https://fr.wikipedia.org/wiki/La_Revanche_des_mortes_vivantes), también denominada "Gritos de ultratumba", cuyo título original es "La revanche des mortes vivantes" es una película de 1987 de producción francesa y que es conocida en el ámbito anglosajón como "The revenge of the living dead girls".

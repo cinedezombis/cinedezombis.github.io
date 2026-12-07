@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 325
 - 461
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [The quick and the undead](https://en.wikipedia.org/wiki/The_Quick_and_the_Undead) es una película estadounidense de bajo presupuesto grabada en 2006 que, al contrario de lo que podría sugerir su título y su cartel, no está basada en el viejo oeste americano.

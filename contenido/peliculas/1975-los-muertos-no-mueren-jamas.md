@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Los muertos no mueren jamás](https://en.wikipedia.org/wiki/The_Dead_Don%27t_Die), titulada originalmente "The dead don't die" es una película estadounidense con zombis del vudú rodada directamente para televisión en 1975.

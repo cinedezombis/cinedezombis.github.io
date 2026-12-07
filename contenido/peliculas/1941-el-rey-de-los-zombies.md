@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 441
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Vudú]
 ---
 
 [El rey de los zombies](https://en.wikipedia.org/wiki/King_of_the_Zombies), cuyo título original es "King of the zombies" es una producción de terror estadounidense grabada en el año 1941.

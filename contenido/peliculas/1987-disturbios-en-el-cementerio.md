@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 420
 - 647
+paises: [Italia]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 "[Una notte al cimitero](https://it.wikipedia.org/wiki/Una_notte_al_cimitero)", conocida en español como "Disturbios en el cementerio" y en inglés como "Graveyard disturbance", es una película de terror italiana rodada en el año 1987.

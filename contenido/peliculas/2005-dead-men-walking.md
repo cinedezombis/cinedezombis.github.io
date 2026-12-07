@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 243
 - 350
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Dead men walking](https://en.wikipedia.org/wiki/Dead_Men_Walking_%28film%29), que en español sería algo así como "Hombres muertos caminando", es una producción estadounidense de 2005 que gira en torno a una infección zombi en una cárcel de alta seguridad.

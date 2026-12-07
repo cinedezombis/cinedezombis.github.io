@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 406
 - 600
+paises: [Italia, México, España]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [La invasión de los zombies atómicos](https://en.wikipedia.org/wiki/Nightmare_City) es una producción hispano-italiana de 1980. En inglés es denominada "Nightmare City" o "City of the Walking Dead" y en italiano "Incubo Sulla Città Contaminata". La trama gira en torno a una infección zombi provocada por una fuga nuclear.

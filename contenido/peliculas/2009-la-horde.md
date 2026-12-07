@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 407
+paises: [Francia]
+generos: [Acción, Criminal]
+origenes: [Sin explicación]
 ---
 
 [La horde](https://en.wikipedia.org/wiki/La_Horde) (the horde) es una película francesa grabada en 2009.

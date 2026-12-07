@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros.html" import manchas, fila %}
 {% block contenido %}
-<article class="pagina pagina-ancha indices">
+<article class="pagina pagina-ancha indices{% if nombres_texto %} indices--nombres{% endif %}">
   <h1 class="pagina-titulo">Índices</h1>
   <nav class="vistas" aria-label="Ordenar las películas">
     {% for v in vistas %}<a href="{{ raiz }}{{ v.ruta.lstrip('/') }}"{% if v.id == vista %} aria-current="page"{% endif %}>{{ v.nombre }}</a>{% endfor %}

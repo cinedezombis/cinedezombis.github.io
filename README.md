@@ -8,7 +8,7 @@ Dirección: https://cinedezombis.github.io
 
 | Carpeta o archivo | Qué contiene |
 |---|---|
-| `contenido/peliculas/` | Una ficha por película en Markdown: título, año, nota, fecha de publicación, cartel, tráileres y el texto de la reseña. |
+| `contenido/peliculas/` | Una ficha por película en Markdown: título, año, nota, fecha de publicación, cartel, tráileres, país, género, origen del zombi y el texto de la reseña. |
 | `contenido/paginas/` | Las páginas de «Sobre el atlas» (`sobre.md`, `cine.md` y `descartadas.md`) y «Sagas y remakes». Las que llevan `menu` y `orden` en la cabecera forman el desplegable «Sobre el atlas», en ese orden. `lateral` decide qué va en la columna derecha: `indice` (índice «En esta página»), `carteles` (los carteles de cada saga) o `libro` (la cubierta y las descargas del libro). |
 | `contenido/descartadas.yml` | Las películas revisadas que no entran en el atlas, con el criterio que las deja fuera. |
 | `estatico/` | Carteles, miniaturas, tipografías, estilos, scripts y el libro ya generado. |
@@ -34,9 +34,10 @@ La web se publica en GitHub Pages con GitHub Actions (`.github/workflows/publica
 
 1. Copiar `contenido/plantilla-nueva-pelicula.md` en `contenido/peliculas/` con el año y el título en minúsculas, sin tildes y con guiones: `2024-titulo-de-la-pelicula.md`.
 2. Rellenar título, año, valoración (1 a 5), fecha y enlace del tráiler, y escribir la reseña debajo.
+   Rellenar también `paises`, `generos` y `origenes`, cada uno una lista con el valor principal primero (como mucho tres países y dos géneros u orígenes). Los nombres deben ser los mismos que ya usan las demás fichas: los géneros y los orígenes son listas cerradas, y «Terror» va siempre solo.
 3. Subir el cartel a `estatico/img/carteles/` con el mismo nombre que la ficha (`.jpg`, `.png` o `.webp`, de cualquier tamaño). La miniatura y el tamaño adecuado se generan solos.
 
-Al publicarse, la película aparece en el atlas y se actualizan el número de la portada, el gráfico y los índices (por año, por título y por nota). Las reseñas nuevas muestran «Publicada en el atlas el…» en lugar de la referencia a ZombisBlog.
+Al publicarse, la película aparece en el atlas y se actualizan el número de la portada, el gráfico y los índices (por año, título, nota, país, género y origen del zombi). Las reseñas nuevas muestran «Publicada en el atlas el…» en lugar de la referencia a ZombisBlog.
 
 El libro no cambia: es la edición fija de las reseñas de 2012–2016.
 

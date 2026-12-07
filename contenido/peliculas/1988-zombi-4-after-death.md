@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 400
+paises: [Italia]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Zombi 4: After death](https://it.wikipedia.org/wiki/After_Death_%28Oltre_la_morte%29), también conocida simplemente como "After death" y con el título original de "Oltre la morte" es una película italiana rodada en 1988 (también es habitual verla de 1989) que supone la tercera entrega no oficial de la secuela menos oficial todavía compuesta por [Zombi 2 "Nueva York bajo el terror de los zombies"](zb:/2012/05/1979-zombi-2-nueva-york-bajo-el-terror.html) de 1979 y "[Zombi 3](zb:/2012/06/1988-zombi-3.html)" también de 1988. Nuevamente, la película no tiene absolutamente nada que ver con las otras que en teoría son anteriores, siendo totalmente independiente.

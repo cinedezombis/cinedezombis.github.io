@@ -13,6 +13,9 @@ videos:
 cartel_tamano:
 - 350
 - 500
+paises: [España]
+generos: [Comedia]
+origenes: [Ciencia y experimentos]
 ---
 
 [Sexykiller, morirás por ella](https://es.wikipedia.org/wiki/Sexykiller,_morir%C3%A1s_por_ella) es una comedia española producida en 2008 donde se mezclan los zombis con una asesina en serie.

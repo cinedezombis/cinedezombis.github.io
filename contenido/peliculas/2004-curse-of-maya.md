@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 500
 - 762
+paises: [Estados Unidos]
+generos: [Suspense]
+origenes: [Magia y maldiciones]
 ---
 
 [Curse of the Maya](https://en.wikipedia.org/wiki/Curse_of_the_Maya), también conocida como "Dawn of the Living Dead" y como "Evil Grave: Curse of the Maya", es una película producida en Estados Unidos en 2004 con el trasfondo de una maldición maya.

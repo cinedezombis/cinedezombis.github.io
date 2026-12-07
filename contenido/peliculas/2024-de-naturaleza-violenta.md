@@ -4,6 +4,9 @@ anio: 2024
 valoracion: 3
 publicado: 2026-12-07
 trailer: https://youtu.be/eUihGzs0VbQ
+paises: [Canadá]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [De naturaleza violenta](https://es.wikipedia.org/wiki/In_a_Violent_Nature) es una película experimental canadiense incluida en el subgénero *slasher* que fue estrenada en 2024. Su título original en inglés es "In a Violent Nature".

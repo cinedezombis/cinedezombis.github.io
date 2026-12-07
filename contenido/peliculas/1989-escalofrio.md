@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 832
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos, Fenómenos naturales]
 ---
 
 Escalofrío es una película de terror estadounidense filmada en 1989 cuyo título original es "The chilling" y que gira en torno a unos muertos vivientes que fueron criogenizados.

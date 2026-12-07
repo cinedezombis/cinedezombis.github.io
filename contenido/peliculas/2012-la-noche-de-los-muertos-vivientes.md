@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [La noche de los muertos vivientes 3D: Re-Animation](https://en.wikipedia.org/wiki/Night_of_the_Living_Dead_3D:_Re-Animation), titulada originalmente "Night of the Living Dead 3D: Re-Animation", es una película estadounidense filmada en 2012 y que supone la precuela del remake de 2006 "[Night of the Living Dead 3D](zb:/2013/01/2006-la-noche-de-los-muertos-vivientes.html)".

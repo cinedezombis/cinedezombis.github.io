@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 325
 - 482
+paises: [Serbia, Italia, España]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [Zone of the dead](https://en.wikipedia.org/wiki/Zone_of_the_Dead) es una película filmada en 2009 y producida entre Serbia, Italia y España. También recibe la denominación de "Apocalypse of the dead" y su título original en serbio es "Zona Mrtvih". Es una grabación conocida por estar protagonizada por Ken Foree, actor que participara en la mítica "[El amanecer de los muertos](zb:/2012/04/1978-el-amanecer-de-los-muertos.html)" dirigida por George A. Romero en 1978.

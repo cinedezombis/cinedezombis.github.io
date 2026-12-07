@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 216
 - 400
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [The boneyard](https://en.wikipedia.org/wiki/The_Boneyard), conocida en español como "Terror en la morgue", es una película de terror realizada directamente para video en el año 1991 en los Estados Unidos.

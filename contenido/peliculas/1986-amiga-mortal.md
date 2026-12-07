@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 500
 - 755
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Amiga mortal](https://en.wikipedia.org/wiki/Deadly_Friend) es una película estadounidense de 1986 distribuida por Warner Bros., cuyo título original es "Deadly friend", y que está basada en una novela de Diana Henstell.

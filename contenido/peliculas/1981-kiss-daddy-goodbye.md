@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 374
 - 498
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Kiss daddy goodbye](https://en.wikipedia.org/wiki/Kiss_Daddy_Goodbye) es una película filmada en Estados Unidos y estrenada en 1981. También es conocida con otras denominaciones como "Caution, children at play" o "Revenge of the zombie".

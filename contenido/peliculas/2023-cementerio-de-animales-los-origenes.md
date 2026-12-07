@@ -4,6 +4,9 @@ anio: 2023
 valoracion: 2
 publicado: 2026-12-04
 trailer: https://youtu.be/9i51NRLBr5Q
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Cementerio de animales: Los orígenes](https://es.wikipedia.org/wiki/Pet_Sematary:_Bloodlines), conocida en Hispanoamérica como "Cementerio de animales: El origen", es una película estadounidense de 2023 que se plantea como precuela del remake "[Cementerio de animales](zb:/peliculas/2019-cementerio-de-animales-remake.html)" de 2019. No llegó a pasar por los cines: tras presentarse en el festival Fantastic Fest, se estrenó directamente en la plataforma Paramount+. Su título original es "Pet Sematary: Bloodlines", haciendo mención a los linajes o lazos familiares de los habitantes de Ludlow.

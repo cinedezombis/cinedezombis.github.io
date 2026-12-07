@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 487
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Ondas de choque](https://en.wikipedia.org/wiki/Shock_Waves_%28film%29) es una película estadounidense de zombis nazis submarinos, rodada en 1977 y cuyo título original es "Shock waves". En español también se le conoce con la descriptiva denominación "La isla de los zombies submarinos".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 305
 - 400
+paises: [México]
+generos: [Acción]
+origenes: [Ciencia y experimentos, Magia y maldiciones]
 ---
 
 [Santo contra los zombies](https://en.wikipedia.org/wiki/Santo_Contra_los_Zombis) es una producción mexicana de 1961 protagonizada por el famoso luchador real y superhéroe de ficción El Santo, "El Enmascarado de Plata".

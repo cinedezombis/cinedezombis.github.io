@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 272
 - 384
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Del espacio]
 ---
 
 [Alied Dead](https://en.wikipedia.org/wiki/Alien_Dead) es una película estadounidense producida en 1980 que gira en torno a una infección zombi producida por elementos extraterrestres.

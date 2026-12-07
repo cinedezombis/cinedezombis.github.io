@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 560
 - 798
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Outpost](https://es.wikipedia.org/wiki/Outpost), conocida en español como "El búnker" es una película de terror producida en el Reino Unido en el año 2008 protagonizada por un grupo de mercenarios que lucha con un ejército de zombis nazis.

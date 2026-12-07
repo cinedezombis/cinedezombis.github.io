@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 375
 - 554
+paises: [Irlanda, Reino Unido]
+generos: [Ciencia ficción]
+origenes: [Del espacio]
 ---
 
 [Los últimos días en Marte](https://es.wikipedia.org/wiki/The_Last_Days_on_Mars), titulada originalmente "The last days on Mars", es una película producida en el Reino Unido ambientada en un futuro cercano en una misión de exploración en el planeta rojo.

@@ -12,6 +12,9 @@ anio: 2024
 valoracion: 3            # de 1 a 5 manchas de sangre
 publicado: 2027-01-15    # fecha de publicación de la reseña (año-mes-día)
 trailer: https://www.youtube.com/watch?v=XXXXXXXXXXX   # o un enlace de archive.org; si no hay, borra la línea
+paises: [Estados Unidos]          # país de producción; en coproducciones, el principal primero (máximo tres)
+generos: [Terror]                 # Terror va solo; si la película mezcla, uno o dos de los otros géneros
+origenes: [Virus y contagios]     # qué levanta a los muertos; uno, o dos si se combinan
 ---
 
 Aquí va el texto de la reseña. Cada párrafo se separa del siguiente con una línea en blanco.

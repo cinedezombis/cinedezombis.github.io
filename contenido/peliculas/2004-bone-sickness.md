@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 432
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Bone Sickness](https://en.wikipedia.org/wiki/Bone_Sickness) es una película de zombis independiente y de bajo presupuesto producida en Estados Unidos en 2004 que destaca por ser una producción de ultragore con numerosas escenas extremadamente sangrientas y asquerosidades varias.

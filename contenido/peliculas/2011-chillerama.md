@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 463
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Chillerama](https://es.wikipedia.org/wiki/Chillerama) es una comedia estadounidense estrenada en 2011 que está compuesta por cuatro historias que son parodias de distingos géneros de terror.

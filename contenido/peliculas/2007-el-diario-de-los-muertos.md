@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 450
 - 667
+paises: [Canadá, Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 El diario de los muertos o "Diary of the dead" en su versión original, es una película estadounidense dirigida en 2007 por el afamado director y guionista de cine zombi George A. Romero. El diario de los muertos supone la 5ª película de muertos vivientes de Romero, abriendo aquí una nueva secuela después de la tetralogía de "[La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)" de 1968, "[El amanecer de los muertos](zb:/2012/04/1978-el-amanecer-de-los-muertos.html)" de 1978, "[El día de los muertos](zb:/2012/04/1985-el-dia-de-los-muertos.html)" de 1985 y "[La tierra de los muertos](zb:/2012/04/2005-la-tierra-de-los-muertos.html)" de 2005.

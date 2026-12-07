@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 493
 - 768
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Ciencia y experimentos]
 ---
 
 [Re-Animator](https://es.wikipedia.org/wiki/Re-Animator) es una película estadounidense de 1985 basada en una historia del célebre autor H.P. Lovecraft.

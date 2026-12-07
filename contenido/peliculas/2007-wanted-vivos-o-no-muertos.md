@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 409
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [Wanted: Vivos o no muertos](https://en.wikipedia.org/wiki/Undead_or_Alive) es una comedia de zombis, producida en Estados Unidos en 2007, y ambientada en la época del salvaje oeste americano. Su título original es "Undead or alive... a Zombedy".

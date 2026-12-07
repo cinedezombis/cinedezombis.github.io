@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 285
 - 400
+paises: [Alemania]
+generos: [Comedia]
+origenes: [Vudú]
 ---
 
 [La noche de los pirados vivientes](https://en.wikipedia.org/wiki/Die_Nacht_der_lebenden_Loser) es una parodia de zombis alemana, titulada originalmente "Die nacht der lebenden loser" grabada en el año 2004. También se le conoce con la denominación "Night of the living dorks".

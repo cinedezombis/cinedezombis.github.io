@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 354
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Mondo zombie](https://en.wikipedia.org/wiki/The_Dead_Next_Door), titulada originalmente "The dead next door" es una película estadounidense producida parcialmente por Sam Raimi en el año 1989 y basada en la expansión de una epidemia zombi por el mundo.

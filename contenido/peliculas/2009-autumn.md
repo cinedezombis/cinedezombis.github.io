@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 520
 - 763
+paises: [Canadá]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 Autumn es una película apocalíptica, de producción canadiense y grabada en 2009 que narra un mundo con unos pocos supervivientes que se deben enfrentar a los cuerpos revividos de los muertos.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 398
 - 599
+paises: [Estados Unidos]
+generos: [Ciencia ficción]
+origenes: [Del espacio]
 ---
 
 [Plan 9 del espacio exterior](https://es.wikipedia.org/wiki/Plan_9_del_espacio_exterior), en inglés "Plan 9 from outer space" es una película estadounidense de 1959, considerada de culto por los aficionados al cine de terror y denominada originalmente "Grave robbers from outer space", es decir, "Ladrones de tumbas del espacio exterior". En esta ocasión serán los seres extraterrestres los que devuelvan a la vida a los muertos mediante sus avanzadas técnicas científicas.

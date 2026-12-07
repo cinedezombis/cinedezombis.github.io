@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 550
 - 814
+paises: [Estados Unidos]
+generos: [Criminal]
+origenes: [Magia y maldiciones]
 ---
 
 [Dylan Dog: Los muertos de la noche](https://es.wikipedia.org/wiki/Dylan_Dog:_Dead_of_Night) es una película estadounidense, cuyo título original es "Dylan Dog: Dead of night", grabada en 2011 y que está basada en el cómic italiano "Dylan Dog" creado por Tiziano Sclavi.

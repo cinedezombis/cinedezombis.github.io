@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 452
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [Garden of the dead](https://en.wikipedia.org/wiki/Garden_of_the_Dead) es una película estadounidense producida por Troma en 1972. También se le conoce bajo el título de "The tomb of the undead".

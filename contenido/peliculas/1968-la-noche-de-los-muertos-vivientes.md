@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 303
 - 450
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [La noche de los muertos vivientes](https://es.wikipedia.org/wiki/La_noche_de_los_muertos_vivientes), cuyo título original es "Night of the living dead" es, sin duda, la película referente del género zombi por excelencia, rodada en Estados Unidos en 1968 por el célebre guionista y director George A. Romero.

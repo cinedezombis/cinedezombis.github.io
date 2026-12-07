@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 365
 - 500
+paises: [España, Italia]
+generos: [Suspense]
+origenes: [Ciencia y experimentos]
 ---
 
 [La orgía de los muertos](https://en.wikipedia.org/wiki/The_Hanging_Woman) es una producción española de 1973 dirigida por José Luis Merino y que es conocida en el contexto anglosajón bajo el título "The hanging woman" (La mujer ahorcada).

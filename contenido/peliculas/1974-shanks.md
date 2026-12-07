@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 493
 - 755
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Shanks](https://en.wikipedia.org/wiki/Shanks_%28film%29) es una película estadounidense filmada en 1974 y protagonizada por el actor y mimo francés Marcel Marceau. En español se le suele denominar "Títeres".

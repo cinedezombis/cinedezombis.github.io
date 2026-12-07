@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 337
 - 475
+paises: [Estados Unidos]
+generos: [Criminal, Acción]
+origenes: [Ciencia y experimentos]
 ---
 
 [Dead heat](https://es.wikipedia.org/wiki/Dead_Heat), también conocida en España con el desafortunado título de "Estamos muertos... ¿o qué?", es una película policíaca de zombis producida en Estados Unidos en 1988.

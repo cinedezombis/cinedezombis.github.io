@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 315
 - 450
+paises: [España]
+generos: [Erótico]
+origenes: [Ciencia y experimentos]
 ---
 
 [Morbus](https://www.imdb.com/title/tt0084355/), cuyo título completo es "Morbus (o bon profit)" -traducido sería "Morbus (o buen provecho)"- es una película grabada originalmente en catalán en 1983, dirigida por Ignasi P. Ferré y escrita por Isabel Coixet en el que fue uno de sus primeros guiones llevados a la gran pantalla.

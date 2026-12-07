@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 400
 - 554
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Prison of the dead](https://www.imdb.com/title/tt0274738/) es una película estadounidense de bajo presupuesto dirigida por David DeCoteau. En español también es conocida como "La prisión de los muertos".

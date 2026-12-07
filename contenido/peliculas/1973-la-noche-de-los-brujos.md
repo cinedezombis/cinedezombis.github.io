@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 448
 - 640
+paises: [España]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [La noche de los brujos](https://en.wikipedia.org/wiki/The_Night_of_the_Witches) es una película española filmada en 1973 y dirigida por Amando de Ossorio. En inglés es conocida como "The night of the witches" y también como "The nigh of the sorcerers".

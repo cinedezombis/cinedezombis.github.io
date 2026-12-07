@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 461
+paises: [Irlanda]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Carne muerta](https://en.wikipedia.org/wiki/Dead_Meat), titulada originalmente "Dead meat" es una película irlandesa de zombis grabada en el año 2004 y cuyo argumento gira en torno a una infección zombi propagada a partir de una extraña variedad del mal de "las vacas locas".

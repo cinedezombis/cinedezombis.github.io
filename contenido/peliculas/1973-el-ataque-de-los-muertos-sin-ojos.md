@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 442
+paises: [España]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 El ataque de los muertos sin ojos, conocida en el ámbito anglosajón como "Return of the blind dead", es una película española rodada en 1973 que constituye la segunda parte de la saga de los "Templarios ciegos" del director Amando de Ossorio, tras la grabación de 1972 "[La noche del terror ciego](zb:/2012/11/1972-la-noche-del-terror-ciego.html)".

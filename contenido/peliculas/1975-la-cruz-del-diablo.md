@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 255
 - 350
+paises: [España]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [La cruz del diablo](https://en.wikipedia.org/wiki/La_cruz_del_diablo) es una película española estrenada en 1975 que está inspirada en las "Leyendas" del escritor Gustavo Adolfo Bécquer, al que por cierto nombran en numerosas ocasiones durante la filmación.

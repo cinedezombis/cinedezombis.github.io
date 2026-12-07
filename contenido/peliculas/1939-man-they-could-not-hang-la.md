@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 377
 - 568
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [The man they could](https://en.wikipedia.org/wiki/The_Man_They_Could_Not_Hang) [not hang](https://en.wikipedia.org/wiki/The_Man_They_Could_Not_Hang) es una película de terror estadounidense filmada en 1939 y protagonizada por el mítico Boris Karloff. En español se la conoce con varias denominaciones, siendo la más habitual "La venganza del ahorcado", aunque también se puede encontrar como "La hora fatal", sin embargo su traducción sería algo así como "El hombre que no podían colgar".

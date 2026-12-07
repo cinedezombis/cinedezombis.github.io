@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 424
 - 600
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [El foso de la muerte](https://en.wikipedia.org/wiki/The_Dead_Pit) es una película estadounidense de 1989, cuyo título original es "The Dead Pit", que gira en torno a un "Mad Doctor", es decir, un médico loco que investiga sin escrúpulos sobre la vida y la muerte.

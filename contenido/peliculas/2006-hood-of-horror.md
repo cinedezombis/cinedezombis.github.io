@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 336
 - 448
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Hood of horror](https://en.wikipedia.org/wiki/Hood_of_Horror) es una película estadounidense filmada en 2006 que está compuesta por tres historias cortas de terror narradas por el rapero Snoop Dogg, por ello también es conocida con el título de "Snoop Dogg's Hood of Horror".

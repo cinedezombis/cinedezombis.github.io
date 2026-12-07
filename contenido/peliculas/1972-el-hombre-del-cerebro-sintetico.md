@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 330
 - 475
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos, Vudú]
 ---
 
 [El hombre del cerebro sintético](https://en.wikipedia.org/wiki/Blood_of_Ghastly_Horror), titulada originalmente "Blood of ghastly horror" y conocida también como "Psycho A-Go-Go", es una película estadounidense de 1972.

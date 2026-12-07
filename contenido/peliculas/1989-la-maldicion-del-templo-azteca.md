@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 460
 - 725
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [La maldición del templo azteca](https://www.imdb.com/title/tt0097718/) es una película estadounidense producida en 1989 bajo el título original de "The Laughing Dead".

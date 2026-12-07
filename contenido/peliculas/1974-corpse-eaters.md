@@ -10,6 +10,9 @@ videos: []
 cartel_tamano:
 - 379
 - 585
+paises: [Canadá]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Corpse Eaters](https://www.imdb.com/title/tt0228158/) es una película de zombis de bajo presupuesto producida en Canadá y estrenada en el año 1974.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 279
 - 400
+paises: [España]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 El buque maldito es una película española rodada en 1974, conocida en inglés como "The blind dead 3", y que supone la tercera parte de la tetralogía sobre templarios muertos del director Amando de Ossorio, tras la grabación de 1972 "[La noche del terror ciego](zb:/2012/11/1972-la-noche-del-terror-ciego.html)" y la de 1973 "[El ataque de los muertos sin ojos](zb:/2012/11/1973-el-ataque-de-los-muertos-sin-ojos.html)".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 302
 - 442
+paises: [Alemania, Reino Unido, Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Resident Evil](https://es.wikipedia.org/wiki/Resident_Evil_%28pel%C3%ADcula%29) es una conocida película de zombis filmada en 2002 y basada en el videojuego homónimo. La producción se realizó de forma conjunta entre Reino Unido, Estados Unidos, Francia y Alemania.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 445
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [El regreso del Doctor X](https://en.wikipedia.org/wiki/The_Return_of_Doctor_X) es una película producida en 1939 por Warner Brothers, titulada originalmente "The return of Doctor X" y conocida por ser la única grabación donde Humphrey Bogart protagoniza a un villano en una filmación de terror.

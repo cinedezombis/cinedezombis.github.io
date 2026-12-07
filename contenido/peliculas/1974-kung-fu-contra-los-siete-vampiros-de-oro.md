@@ -4,6 +4,9 @@ anio: 1974
 valoracion: 3
 publicado: 2026-12-01
 trailer: https://youtu.be/nEQk0_wCn5Y
+paises: [Reino Unido, Hong Kong]
+generos: [Acción, Aventuras]
+origenes: [Magia y maldiciones]
 ---
 
 [Kung Fu contra los siete vampiros de oro](https://es.wikipedia.org/wiki/The_Legend_of_the_7_Golden_Vampires) es una película de los estudios Hammer estrenada en 1974 y coproducida por Reino Unido y Hong Kong. Su título original es "The Legend of the 7 Golden Vampires" y está protagonizada por el gran Peter Cushing, que interpreta al profesor Van Helsing.

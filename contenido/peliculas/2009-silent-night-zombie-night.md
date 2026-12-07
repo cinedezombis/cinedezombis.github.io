@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 317
 - 450
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Silent Night, Zombie Night](https://en.wikipedia.org/wiki/Silent_Night,_Zombie_Night) es una película estadounidense estrenada en 2009.

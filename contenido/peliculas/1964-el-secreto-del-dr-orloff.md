@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 548
 - 782
+paises: [España, Francia, Austria]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [El secreto del Dr. Orloff](https://www.imdb.com/title/tt0058563/) es una película estrenada en 1964 y dirigida por el prolífico Jesús Franco. Esta producción conjunta entre Austria, España y Francia también es conocida por diversas denominaciones como "The Mistresses of Dr. Jekyll", "Dr. Orloff's Monster", "Brides of Dr. Jekyll" o "The Secret of Dr. Orloff" entre otras.

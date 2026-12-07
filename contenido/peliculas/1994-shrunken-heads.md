@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 348
 - 515
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Shrunken heads](https://en.wikipedia.org/wiki/Shrunken_Heads_%28film%29) es una película estadounidense estrenada en 1994 en la que encontramos una curiosa mezcla entre vudú y la práctica de la tribu shuar de reducir cabezas. También es conocida en español como "Sacrificio vudú".

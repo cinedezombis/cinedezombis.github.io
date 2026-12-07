@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 413
+paises: [España]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 El espanto surge de la tumba es una producción española de 1972 protagonizada -con doble papel además- por el mítico Paul Naschy. En inglés se le conoce como "Horror rises from the tomb" y es considerada un gran exponente del "fantaterror", es decir, el cine de terror español de la década de los 60 y 70.

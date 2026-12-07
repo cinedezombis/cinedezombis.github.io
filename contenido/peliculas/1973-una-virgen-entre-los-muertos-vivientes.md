@@ -4,6 +4,9 @@ anio: 1973
 valoracion: 1
 publicado: 2026-12-03
 trailer: https://youtu.be/mYKiV4YoEkE
+paises: [Francia]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Una virgen entre los muertos vivientes](https://en.wikipedia.org/wiki/A_Virgin_Among_the_Living_Dead) es una película dirigida por Jess Franco que fue grabada en 1971 y estrenada en 1973. Sobre esta película hay un lío curioso, provocado porque se fueron estrenando en cines distintas versiones que incluían escenas adicionales. Su título original en francés tampoco está del todo claro; se puede encontrar que fue: "Christina, princesse de l'érotisme", "La Nuit des Étoiles Filantes" o "Une vierge chez les morts vivants". En español se conoce también como "La noche de las estrellas fugaces", "Los sueños eróticos de Christina" o "El infierno de los sentidos" y en inglés como "A Virgin Among the Living Dead". Por no estar claros, no lo están ni los países productores, aunque oficialmente figuran Bélgica, Francia, Italia y Liechtenstein (por aquello de ser en la época un paraíso fiscal).

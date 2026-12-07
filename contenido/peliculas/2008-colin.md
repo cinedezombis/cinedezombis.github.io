@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 425
+paises: [Reino Unido]
+generos: [Drama]
+origenes: [Virus y contagios]
 ---
 
 [Colin](https://en.wikipedia.org/wiki/Colin_%28film%29) es una película rodada en el Reino Unido en 2008 que nos narra la historia de un joven zombi desde su propio punto de vista.

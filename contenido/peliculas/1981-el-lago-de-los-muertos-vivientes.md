@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 347
 - 461
+paises: [Francia, España]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [El lago de los muertos vivientes](https://en.wikipedia.org/wiki/Zombie_Lake), titulada originalmente "Le lac des morts vivants" y también conocida en el ámbito anglosajón como "Zombie lake" es una producción francesa de 1981 sobre zombis nazis que habitan el fondo de un lago.

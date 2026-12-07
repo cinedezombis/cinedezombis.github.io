@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 299
 - 450
+paises: [Reino Unido, Francia]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Shaun of the dead](https://es.wikipedia.org/wiki/Shaun_of_the_Dead) es una comedia de zombis rodada en 2004 en el Reino Unido. En España también se le conoce, en una nueva muestra de lo absurdo de cambiar los títulos como: "Zombies party (una noche... de muerte)". El título "Shaun of the dead" (Shaun de los muertos) es una clara alusión a las películas de la saga de George Romero (al que según parece le gusta bastante este film), todas ellas con la expresión "... of the dead" en el título.

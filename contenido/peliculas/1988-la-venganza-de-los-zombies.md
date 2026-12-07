@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 350
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [La venganza de los zombies vivientes](https://en.wikipedia.org/wiki/Flesheater) es una película estadounidense de 1988, titulada originalmente "Flesheater" (algo así como el "comecarne") y también conocida como "Revenge of the living zombies". Fue escrita, producida, dirigida y protagonizada por Bill Hinzman, popular por encarnar al primer zombi que aparece en el inicio de "[La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)", el clásico de 1968 de George Romero.

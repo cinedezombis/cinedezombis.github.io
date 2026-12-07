@@ -16,6 +16,9 @@ videos:
 cartel_tamano:
 - 300
 - 501
+paises: [Argentina]
+generos: [Terror]
+origenes: [Del espacio]
 ---
 
 [Plaga zombie](https://es.wikipedia.org/wiki/Plaga_Zombie) es una película amateur producida en Argentina en el año 1997. Con pocos recursos y todo muy artesanal, tiene el mérito de ser el primer largometraje de zombis grabado en el país argentino.

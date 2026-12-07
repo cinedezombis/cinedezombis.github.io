@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 333
 - 500
+paises: [Tailandia]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [SARS Wars](https://en.wikipedia.org/wiki/SARS_Wars) es una comedia de zombis tailandesa estrenada en el año 2004. También es conocida como "Bangkok Zombie Crisis", aunque su título original es "Khun krabii hiiroh".

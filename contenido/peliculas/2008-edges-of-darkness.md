@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 500
 - 750
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Edges of darkness](https://en.wikipedia.org/wiki/Edges_of_Darkness) es una filmación estadounidense grabada en 2008 directamente para su distribución en vídeo que está ambientada en un apocalipsis zombi. No se debe confundir con "Edge of Darkness" (en singular) de 2010 protagonizada por Mel Gibson con la que nada tiene que ver -exceptuando, claro está, su denominación casi idéntica-.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Canadá]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Campamento zombie](https://en.wikipedia.org/wiki/Bunks_%28film%29) es una película canadiense destinada al público infantil producida en 2013 y cuyo título original es "Bunks". Fue realizada directamente para televisión, siendo emitida por el Canal Disney.

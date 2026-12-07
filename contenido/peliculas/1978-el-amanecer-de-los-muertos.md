@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 301
 - 448
+paises: [Estados Unidos, Italia]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [El amanecer de los muertos](https://es.wikipedia.org/wiki/Dawn_of_the_dead), titulada originalmente "Dawn of the dead" es una película estadounidense dirigida por George A. Romero en 1978, siendo la continuación de la clásica "[La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)" filmada 10 años antes. En España se le conoce también como "Zombie", un título desafortunado que puede ser confuso, e incluso se le ha llegado a denominar "La noche de los muertos vivientes 2" sin respetar de nuevo su título original.

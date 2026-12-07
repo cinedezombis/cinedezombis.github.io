@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 380
 - 600
+paises: [México]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Isle of the Snake People](https://en.wikipedia.org/wiki/Isle_of_the_Snake_People) es una película protagonizada por el mítico Boris Karloff coproducida entre México y Estados Unidos y estrenada en 1971. Esta grabación también es conocida por numerosas denominaciones, tanto en inglés como en español, como por ejemplo: "La muerte viviente" -siendo este al parecer su título original-, "Cult of the dead", "Isla de los muertos", "Vudú mortal" o "Snake people".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 285
 - 400
+paises: [Italia]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Zombi: La creazione](https://it.wikipedia.org/wiki/Zombi:_La_creazione) es una película de 2007 de producción italiana, conocida en inglés como "Zombies: The beginning" y que es la segunda parte del film [Island of the living dead](zb:/2013/01/2006-island-of-linving-dead.html) rodada un año antes. Este fue el último trabajo dirigido por el reconocido director Bruno Mattei.

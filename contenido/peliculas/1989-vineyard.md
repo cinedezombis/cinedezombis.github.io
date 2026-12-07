@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 332
 - 471
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [The vineyard](https://en.wikipedia.org/wiki/The_Vineyard_%28film%29), conocida en español como "Cosecha maldita", es una película estadounidense filmada en 1989.

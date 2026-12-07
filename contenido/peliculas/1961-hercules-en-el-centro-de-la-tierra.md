@@ -4,6 +4,9 @@ anio: 1961
 valoracion: 3
 publicado: 2026-12-05
 trailer: https://youtu.be/fK0N1ixxPgo
+paises: [Italia]
+generos: [Aventuras]
+origenes: [Magia y maldiciones]
 ---
 
 [Hércules en el centro de la Tierra](https://es.wikipedia.org/wiki/H%C3%A9rcules_en_el_centro_de_la_Tierra) es un péplum mitológico de producción italiana, cuyo título original es "Ercole al centro della terra", que fue dirigido por Mario Bava y Franco Prosperi.

@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 265
 - 390
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [The Rezort](https://www.imdb.com/title/tt3923662/) es una filmación de zombis coproducida entre Reino Unido, España y Bélgica que fue estrenada en 2015 y que trata sobre una isla donde se puede ir a cazar muertos vivientes en cautividad como si de un safari se tratase. En español se le conoce con el título de "Generación Z".

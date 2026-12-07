@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 214
 - 317
+paises: [Italia]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Eaters](https://www.imdb.com/title/tt1753753/), también conocida como "Eaters: Rise of the dead", es una filmación postapocalíptica de zombis producida en Italia y estrenada en 2011.

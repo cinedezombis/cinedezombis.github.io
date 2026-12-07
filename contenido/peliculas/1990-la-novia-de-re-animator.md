@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 330
 - 473
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [La novia de Re-Animator](https://en.wikipedia.org/wiki/Bride_of_Re-Animator) es una película estadounidense filmada en el año 1990, cuyo título original es "Bride of Re-Animator", siendo la segunda parte de la grabación de 1985 "[Re-Animator](zb:/2012/04/1985-re-animator.html)", y basada, al igual que su antecesora, en la obra del afamado autor H.P. Lovecraft "Herbert West: Re-Animator".

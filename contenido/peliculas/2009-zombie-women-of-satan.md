@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 501
 - 720
+paises: [Reino Unido]
+generos: [Comedia, Erótico]
+origenes: [Ciencia y experimentos]
 ---
 
 [Zombie women of Satan](https://www.imdb.com/title/tt1468757/) es una comedia de zombis independiente rodada en el Reino Unido en 2009.

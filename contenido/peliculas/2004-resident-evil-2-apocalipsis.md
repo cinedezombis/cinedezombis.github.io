@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 318
 - 448
+paises: [Alemania, Reino Unido, Francia]
+generos: [Acción]
+origenes: [Virus y contagios]
 ---
 
 [Resident Evil 2: Apocalipsis](https://es.wikipedia.org/wiki/Resident_Evil:_Apocalypse) es una película filmada el 2004 que supone la segunda parte de esta saga basada en el videojuego del mismo nombre tras "[Resident Evil](zb:/2014/02/2002-resident-evil.html)" grabada dos años atrás. Su título original es "Resident Evil: Apocalypse" y se trata de una coproducción entre Alemania, Francia, Reino Unido, Canadá y Estados Unidos.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 377
 - 523
+paises: [España]
+generos: [Erótico]
+origenes: [Magia y maldiciones]
 ---
 
 [La mansión de los muertos vivientes](https://it.wikipedia.org/wiki/La_mansi%C3%B3n_de_los_muertos_vivientes) es una película española, escrita y dirigida por el prolífero Jesús Franco en 1985, aunque también es fechada en 1982. En inglés se le conoce como "Mansion of the living dead".

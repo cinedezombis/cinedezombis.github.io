@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 399
 - 582
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Vudú]
 ---
 
 [Los muertos no mueren](https://www.imdb.com/title/tt0099374/), es una comedia estadounidense con zombis del vudú filmada en 1990. Su título original es "Dead men don't die"

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 423
 - 640
+paises: [Estados Unidos]
+generos: [Ciencia ficción]
+origenes: [Del espacio]
 ---
 
 Invasores invisibles, cuyo título original es "Invisible invaders" es una película rodada en Estados Unidos en el año 1959, mezclando en su argumento una invasión extraterrestre con el levantamiento de los muertos, recordándonos, inevitablemente a la película del mismo año "[Plan 9 del espacio exterior](zb:/2012/04/1959-plan-9-del-espacio-exterior.html)".

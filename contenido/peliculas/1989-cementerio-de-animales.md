@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 297
 - 453
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Cementerio de animales](https://es.wikipedia.org/wiki/Pet_Sematary_%28pel%C3%ADcula%29) es una película estadounidense de 1989 basada en la novela homónima del escritor Stephen King. Aunque su título es el mismo, tanto en la novela, como en la película en su versión original: "Pet Sematary", en español la novela sí se conoce como "Cementerio de animales" pero la película suele ser denominada "El cementerio viviente" o "Cementerio de mascotas".

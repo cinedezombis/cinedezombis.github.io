@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 437
 - 599
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [La masacre de Town Creek](https://en.wikipedia.org/wiki/Blood_Creek), originalmente conocida como "Blood Creek" o simplemente "Town Creek", es una película estadounidense filmada en 2009 donde se vuelven a relacionar los nazis con el levantamiento de los muertos.

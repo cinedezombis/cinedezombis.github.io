@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 298
 - 466
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Museo de cera](https://en.wikipedia.org/wiki/Waxwork_%281988_film%29), o "Waxwork" en su versión original, es una película estadounidense de terror filmada en 1988.

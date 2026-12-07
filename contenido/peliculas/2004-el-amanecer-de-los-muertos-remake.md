@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 534
 - 755
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [El amanecer de los muertos](https://es.wikipedia.org/wiki/Dawn_of_the_dead_%28pel%C3%ADcula_de_2004%29) de 2004, titulada originalmente "Dawn of the dead" y conocida también, simplemente como "Amanecer de los muertos", es un remake de la [película homónima](zb:/2012/04/1978-el-amanecer-de-los-muertos.html) de 1978 que fue escrita y dirigida por George A. Romero. Aunque se trate de un remake, esta nueva versión aporta muchos elementos innovadores con respecto a la original, siendo realmente el único nexo claro de unión, el protagonismo de un centro comercial como lugar para resguardarse en un apocalipsis zombi.

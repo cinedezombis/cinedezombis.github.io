@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 425
+paises: [Japón]
+generos: [Comedia]
+origenes: [Sin explicación]
 ---
 
 [Stacy](https://en.wikipedia.org/wiki/Stacy_%28film%29) es una comedia japonesa de zombis estrenada en 2001 y basada en una novela de Kenji Ohtsuki. Es conocida igualmente como "Stacy: Attack of the schoolgirl zombies".

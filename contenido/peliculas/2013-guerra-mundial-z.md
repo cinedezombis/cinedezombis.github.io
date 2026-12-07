@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 302
 - 448
+paises: [Estados Unidos, Reino Unido]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Guerra Mundial Z](https://es.wikipedia.org/wiki/Guerra_mundial_Z_%28pel%C3%ADcula%29), titulada originalmente "World War Z", es una esperada película de Hollywood sobre zombis, financiada con dinero de los Estados Unidos y Malta, protagonizada por Brad Pitt y basada en la novela homónima escrita por Max Brooks.

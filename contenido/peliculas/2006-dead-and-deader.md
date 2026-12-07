@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 349
 - 500
+paises: [Estados Unidos]
+generos: [Comedia, Acción]
+origenes: [Virus y contagios]
 ---
 
 [Dead and Deader](https://en.wikipedia.org/wiki/Dead_and_Deader) es una comedia estadounidense de zombis, grabada en 2006 para ser emitida directamente en la televisión por cable norteamericana.

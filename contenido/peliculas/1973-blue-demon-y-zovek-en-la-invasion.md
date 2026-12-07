@@ -10,6 +10,9 @@ videos: []
 cartel_tamano:
 - 350
 - 492
+paises: [México]
+generos: [Acción]
+origenes: [Del espacio]
 ---
 
 [Blue Demon y Zovek en La invasión de los muertos](https://www.imdb.com/title/tt0263475/) o simplemente "La invasión de los muertos" es una película mexicana de bajo presupuesto estrenada en 1973 que fue protagonizada por el luchador enmascarado Blue Demon y el escapista Zovek quien no pudo ver el estreno de la filmación al morir en 1972 tras caer de un helicóptero cuando iba a realizar una de sus demostraciones.

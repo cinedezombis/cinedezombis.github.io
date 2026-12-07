@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 La maldición de los siete cadáveres es una película estadounidense filmada en 1974 y cuyo título original es "The house of seven corpses".

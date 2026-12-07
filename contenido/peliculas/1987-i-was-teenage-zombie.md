@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 462
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [I was a teenage zombie](https://en.wikipedia.org/wiki/I_Was_a_Teenage_Zombie) es una película estadounidense estrenada en 1987. En español se la conoce como "Yo fui un zombie adolescente" (traducción literal) y también como "La venganza de los zombies" (traducción absurda).

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 355
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [La galería del terror](https://en.wikipedia.org/wiki/Dr._Terror%27s_Gallery_of_Horrors), conocida en inglés como "Dr. Terror's Gallery of Horrors" o simplemente como "Gallery of Horrors", es una película estrenada en 1967 con producción estadounidense compuesta por cinco historias cortas narradas por el mítico John Carradine.

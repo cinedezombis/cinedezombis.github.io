@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 445
+paises: [Estados Unidos]
+generos: [Comedia, Suspense]
+origenes: [Vudú]
 ---
 
 [El castillo maldito](https://es.wikipedia.org/wiki/El_castillo_maldito_%281940%29) es una comedia de terror estadounidense, producida por la Paramount, grabada en Estados Unidos en el año 1940 y titulada originalmente "The ghost breakers".

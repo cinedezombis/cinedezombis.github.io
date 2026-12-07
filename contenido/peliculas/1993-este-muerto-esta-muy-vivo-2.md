@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 296
 - 442
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Vudú]
 ---
 
 [Este muerto está muy vivo 2](https://en.wikipedia.org/wiki/Weekend_at_Bernie%27s_II), titulada de forma original como "Weekend at Bernie's II", es una comedia estadounidense filmada en 1993. Se trata de una secuela de "Este muerto está muy vivo" ("Weekend at Bernie's") de 1989, una película que nada tiene que ver con zombis.

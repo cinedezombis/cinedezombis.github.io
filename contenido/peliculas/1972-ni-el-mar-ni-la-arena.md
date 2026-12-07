@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 430
 - 611
+paises: [Reino Unido]
+generos: [Romance, Drama]
+origenes: [Fuerzas del más allá]
 ---
 
 [Ni el mar ni la arena](https://www.imdb.com/title/tt0068996/) es una película producida en el Reino Unido en 1972. Su título original es "Neither the sea nor the sand", basada en la novela homónima, también fue conocida en los Estados Unidos con la denominación "The exorcism of Hugh".

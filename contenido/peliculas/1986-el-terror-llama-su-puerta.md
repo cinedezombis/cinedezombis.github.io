@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 450
 - 591
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Del espacio]
 ---
 
 [El terror llama a su puerta](https://es.wikipedia.org/wiki/El_terror_llama_a_su_puerta), cuyo título original es "Night of the creeps", es una película estadounidense grabada en 1986 sobre unos parásitos extraterrestres que utilizan a las personas para reproducirse.

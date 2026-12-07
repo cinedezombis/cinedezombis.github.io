@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 421
+paises: [Estados Unidos]
+generos: [Criminal]
+origenes: [Ciencia y experimentos]
 ---
 
 [Bowery at Midnight](https://en.wikipedia.org/wiki/Bowery_at_Midnight) es una película estadounidense grabada en 1942 y protagonizada por el mítico Bela Lugosi.

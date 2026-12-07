@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 220
 - 305
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [The Astro-Zombies](https://en.wikipedia.org/wiki/The_Astro-Zombies) es una producción estadounidense realizada en 1968 y protagonizada por los míticos John Carradine y Tura Satana.

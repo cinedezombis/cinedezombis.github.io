@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 303
 - 450
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [La resistencia de los muertos](https://es.wikipedia.org/wiki/Survival_of_the_Dead), titulada originalmente "Survival of the Dead" o "George A. Romero's Survival of the Dead" es una película del director George Romero estrenada en Estados Unidos en 2010, aunque previamente presentada en el Festival de Cine de Venecia de 2009. La resistencia de los muertos es la segunda película de la saga de Romero comenzada con "[El diario de los muertos](zb:/2012/05/2007-el-diario-de-los-muertos.html)" en 2007 y supone la sexta película del afamado director, después de su tetralogía "[La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)" de 1968, "[El amanecer de los muertos](zb:/2012/04/1978-el-amanecer-de-los-muertos.html)" de 1978, "[El día de los muertos](zb:/2012/04/1985-el-dia-de-los-muertos.html)" de 1985 y "[La tierra de los muertos](zb:/2012/04/2005-la-tierra-de-los-muertos.html)" de 2005.

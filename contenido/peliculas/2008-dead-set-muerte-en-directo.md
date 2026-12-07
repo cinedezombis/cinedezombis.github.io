@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 447
 - 576
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Dead set](https://es.wikipedia.org/wiki/Dead_Set) es originalmente una miniserie producida en 2008 en el Reino Unido y que consta de 5 episodios. Posteriormente, se realizó una versión en largometraje que es la que aquí vamos a comentar. En el contexto español se le conoce como "Dead set: Muerte en directo" y es una reconocida historia de zombis ambientada en el célebre reality "Gran Hermano".

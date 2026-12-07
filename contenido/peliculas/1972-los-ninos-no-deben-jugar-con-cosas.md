@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 289
 - 436
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Los niños no deben jugar con cosas muertas](https://en.wikipedia.org/wiki/Children_Shouldn%27t_Play_with_Dead_Things) es una película estadounidense de 1972 titulada originalmente "Children shouldn't play with dead things". De forma absurda y con fines únicamente publicitarios, también se distribuyó en España con el nombre de "La noche de los muertos vivientes 2" aunque nada tiene que ver ni con Romero ni con el propio argumento de la mítica "[La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)" grabada en 1968.

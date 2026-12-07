@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 400
 - 571
+paises: [Corea del Sur]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [The doomsday book](https://en.wikipedia.org/wiki/Doomsday_Book_%28film%29) es una película producida en 2012 en Corea del Sur que nos narra tres historias distintas con un nexo en común: el fin del mundo. Ha sido dirigida por dos directores (Kim Jee-woon y Yim Pil-sung) y su título original es "Inryu myeongmang bogoseo", algo así como "Informe sobre la destrucción de la humanidad".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 464
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [La rebelión de los muertos](https://en.wikipedia.org/wiki/Revolt_of_the_Zombies), titulada originalmente como "Revolt of the zombies" es una película estadounidense rodada en 1936, siendo considerada como la segunda película de zombis de la historia, tras la mítica "[White zombie](zb:/2012/04/1932-white-zombie.html)", con la que comparte directores, aunque poco o nada tiene que ver con esa gran filmación de 1932.

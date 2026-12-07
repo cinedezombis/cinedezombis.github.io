@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 350
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Cementerio de animales 2](https://es.wikipedia.org/wiki/Pet_Sematary_2) es una película estadounidense grabada en 1992, secuela de la mítica "[Cementerio de animales](zb:/2012/05/1989-cementerio-de-animales.html)" de 1989 y basada en una historia de Stephen King. El título original de la grabación es "Pet Sematary 2" y en español también se le conoce como "El cementerio viviente 2" o "Cementerio de mascotas 2".

@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 448
+paises: [Noruega]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 Zombis nazis es una película noruega grabada en 2009 conocida en el mundo anglosajón como "Dead snow" y cuyo título original es "Død snø" donde podemos encontrar una recurrente unión entre zombis y nazis.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 274
 - 400
+paises: [Australia]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 La brigada de los zombies es una película australiana rodada en 1986 cuyo título original es "Zombies brigade".

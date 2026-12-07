@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 355
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [All souls day: Día de los muertos](https://en.wikipedia.org/wiki/All_Souls_Day_%28film%29) es una producción estadounidense de 2005 que gira en torno a la festividad celebrada el 1 de noviembre en México. Muy importante que no se confunda "[El día de los muertos](zb:/2012/04/1985-el-dia-de-los-muertos.html)" del director George A. Romero con la que no guarda ninguna relación.

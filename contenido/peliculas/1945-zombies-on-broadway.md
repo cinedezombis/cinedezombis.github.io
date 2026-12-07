@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 510
 - 755
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Ciencia y experimentos, Vudú]
 ---
 
 [Zombies on Broadway](https://en.wikipedia.org/wiki/Zombies_on_Broadway) es un largometraje cómico de zombis filmado en Estados Unidos en 1945 y también conocido como "Loonies on Broadway".

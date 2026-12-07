@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 269
 - 421
+paises: [Estados Unidos, Filipinas]
+generos: [Acción]
+origenes: [Magia y maldiciones]
 ---
 
 [Raw Force](https://en.wikipedia.org/wiki/Raw_Force) es una película producida por Filipinas y Estados Unidos donde se mezclan las artes marciales y el terror. También se le conoce bajo el título de "Kung Fu Cannibals".

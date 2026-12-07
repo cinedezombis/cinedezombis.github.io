@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 296
 - 448
+paises: [Canadá]
+generos: [Drama]
+origenes: [Virus y contagios, Magia y maldiciones]
 ---
 
 Exit humanity, que podría traducirse algo así como "salida de la humanidad", es una película de zombis de producción canadiense estrenada en 2011 y cuyo contexto es el periodo de posguerra civil de los Estados Unidos.

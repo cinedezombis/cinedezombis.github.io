@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 324
 - 500
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Scouts Guide to the Zombie Apocalypse](https://es.wikipedia.org/wiki/Scouts_Guide_to_the_Zombie_Apocalypse) es una comedia estadounidense de zombis estrenada en 2015. En español se le conoce bajo varios títulos alternativos, a cuál más desafortunado: "A la \*&$%! con los Zombis", "Scouts vs. Zombies" y la más popular "Zombie Camp" -no confundir con la película de Disney de 2013 "[Campamento Zombie](zb:/2014/12/2013-campamento-zombie.html)"... esto de las traducciones parece que no mejora con los años.

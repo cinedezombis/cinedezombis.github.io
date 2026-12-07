@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 434
 - 612
+paises: [Reino Unido]
+generos: [Comedia]
+origenes: [Sin explicación]
 ---
 
 [Zombie Driftwood](https://www.imdb.com/title/tt1696198/) es una película producida en el Reino Unido en 2010 que pretende ser una comedia de zombis.

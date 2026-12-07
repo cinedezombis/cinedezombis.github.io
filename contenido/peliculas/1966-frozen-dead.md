@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 331
 - 500
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [The frozen dead](https://en.wikipedia.org/wiki/The_Frozen_Dead) es una filmación de terror producida en el Reino Unido en 1966. Aunque no es demasiado popular por estos lares, en español también se le ha denominado como "Muertos congelados".

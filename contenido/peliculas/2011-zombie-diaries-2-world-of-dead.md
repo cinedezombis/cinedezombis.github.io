@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 448
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [The zombie diaries 2: World of the dead](https://en.wikipedia.org/wiki/World_of_the_Dead:_The_Zombie_Diaries) es una película británica grabada en 2011 que continúa la historia iniciada cinco años más atrás con "[The zombie diaries](zb:/2012/07/2006-zombie-diaries.html)" de 2006.

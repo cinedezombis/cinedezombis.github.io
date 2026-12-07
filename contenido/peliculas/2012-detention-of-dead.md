@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 480
 - 621
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Detention of the dead](https://en.wikipedia.org/wiki/Detention_of_the_Dead) es una comedia de zombis estadounidense estrenada en el año 2012 y ambientada en un instituto norteamericano.

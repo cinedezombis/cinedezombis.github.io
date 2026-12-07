@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 302
 - 448
+paises: [Reino Unido, Estados Unidos]
+generos: [Romance]
+origenes: [Virus y contagios]
 ---
 
 [Orgullo y prejuicio y zombis](https://es.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies) es una película estrenada en 2016 que ha sido coproducida entre Estados Unidos y Reino Unido. Su título original es "Pride and Prejudice and Zombies" y está basada en una novela con este mismo nombre publicada en 2009. Se trata de una nueva adaptación de una de las obras más famosas de la literatura inglesa, publicada por primera vez en 1813 y titulada "Orgullo y prejuicio".

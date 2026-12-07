@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 444
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 Zombies, también conocida como [Wicked little things](https://en.wikipedia.org/wiki/Wicked_Little_Things) es una película estadounidense producida en 2006.

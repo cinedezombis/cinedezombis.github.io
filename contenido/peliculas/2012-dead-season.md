@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 337
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Dead season](https://www.imdb.com/title/tt1650042/) es una película estadounidense de muertos vivientes filmada en 2012 donde sus protagonistas, además de luchar contra los zombis, tendrán que tomar decisiones extremas para sobrevivir.

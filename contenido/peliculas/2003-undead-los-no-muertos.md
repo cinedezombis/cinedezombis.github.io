@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 325
 - 481
+paises: [Australia]
+generos: [Ciencia ficción, Comedia]
+origenes: [Del espacio]
 ---
 
 [Undead](https://en.wikipedia.org/wiki/Undead_%28film%29) es una película australiana de 2003 que mezcla zombis y extraterrestres, también es conocida en español con el título de "Los no muertos".

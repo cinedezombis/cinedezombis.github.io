@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 237
 - 400
+paises: [Italia]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Masacre zombie](https://en.wikipedia.org/wiki/Burial_Ground:_The_Nights_of_Terror) o "La noche del terror", cuyo título original es "Le Notti del terrore", es una producción italiana de 1981, conocida también por su denominación en inglés: "Burial Ground: Nights of Terror", en otro típico juego de nombres incomprensible.

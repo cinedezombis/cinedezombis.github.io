@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 353
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Muertos y enterrados](https://es.wikipedia.org/wiki/Muertos_y_enterrados), cuyo título original es "Dead & Buried" es una película estadounidense de 1981 de los mismos creadores de "Alien".

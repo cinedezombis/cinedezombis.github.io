@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 336
 - 442
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [Bio-Dead](https://www.imdb.com/title/tt1337094/) es una película estadounidense de terror producida en 2009 directamente para la televisión.

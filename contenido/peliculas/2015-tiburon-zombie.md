@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 355
 - 461
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Tiburón zombie](https://www.imdb.com/title/tt4704918/) es una película estadounidense filmada en 2015 directamente para televisión. Está producida por el canal "Syfy" y su título original es "Zombie Shark".

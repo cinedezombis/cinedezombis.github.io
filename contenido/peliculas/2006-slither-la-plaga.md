@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 299
 - 443
+paises: [Canadá, Estados Unidos]
+generos: [Comedia, Ciencia ficción]
+origenes: [Del espacio]
 ---
 
 [Slither: La plaga](https://en.wikipedia.org/wiki/Slither_%282006_film%29), cuyo título original es simplemente "Slither", es una comedia de terror estrenada en 2006 y producida conjuntamente entre Canadá y Estados Unidos. En Sudamérica también es conocida como "Criaturas rastreras".

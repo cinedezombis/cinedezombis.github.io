@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 319
 - 565
+paises: [Italia]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Miedo en la ciudad de los muertos](https://en.wikipedia.org/wiki/City_of_the_Living_Dead) es una película italiana de 1980, titulada originalmente "Paura nella città dei morti viventi", conocida en inglés como "City of the living dead" y dirigida por el mítico Lucio Fulci, aunque con unos registros alejados de otras películas de zombis de su autoría como "[Zombi 2. Nueva York bajo el terror de los zombies](zb:/2012/05/1979-zombi-2-nueva-york-bajo-el-terror.html)" o "[Zombi 3](zb:/2012/06/1988-zombi-3.html)".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 318
 - 448
+paises: [Italia, España]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [Apocalipsis caníbal](https://es.wikipedia.org/wiki/Apocalipsis_can%C3%ADbal) es una producción hispano-italiana de 1980. Su título en italiano es "Virus" y en inglés se conoce como "Hell of the living dead", entre otras denominaciones.

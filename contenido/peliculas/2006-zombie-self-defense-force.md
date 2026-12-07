@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Japón]
+generos: [Comedia]
+origenes: [Del espacio]
 ---
 
 Zombie self-defense force es una película japonesa de zombis, producida en el año 2006 y cuyo título original es "Zonbi jieitai" que mezcla humor, zombis, OVNIs y batallas a muerte con katana.

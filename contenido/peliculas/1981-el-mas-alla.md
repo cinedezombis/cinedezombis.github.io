@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 289
 - 400
+paises: [Italia]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [El más allá](https://es.wikipedia.org/wiki/El_m%C3%A1s_all%C3%A1_%28pel%C3%ADcula_de_1981%29) es una película italiana filmada en 1981 por el director Lucio Fulci, completando, junto con "[Miedo en la ciudad de los muertos vivientes](zb:/2012/09/1980-miedo-en-la-ciudad-de-los-muertos.html)" y "[Aquella casa al lado del cementerio](zb:/2012/12/1981-aquella-casa-al-lado-del-cementerio.html)" su famosa trilogía de terror de comienzos de los ochenta. El título original es "...E tu vivrai nel terrore! L'aldilà" y en inglés es conocida como "The beyond".

@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 400
 - 607
+paises: [Italia]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Gli orrori del castello di Norimberga](https://en.wikipedia.org/wiki/Baron_Blood_%28film%29) es una producción italiana de 1972 dirigida por el mítico Mario Bava. La traducción literal del título sería "Los horrores del castillo de Nuremberg", no obstante, se le conoce en inglés como "Baron Blood", en francés como "Baron Vampire" y en español como "El Barón Sangriento" o "El Barón Sanguinario".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 426
 - 600
+paises: [Dinamarca]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 Opstandelsen, cuya traducción del danés sería "Resurrección", es un mediometraje de zombis de unos 50 minutos de duración, filmado en 2010 en Dinamarca.

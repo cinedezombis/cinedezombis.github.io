@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 428
+paises: [Hong Kong]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Bio Zombie](https://en.wikipedia.org/wiki/Bio_Zombie) es una comedia de zombis producida en el año 1998 en Hong Kong y cuyo título original en mandarín es "Shēng Huà Shòu Shī".

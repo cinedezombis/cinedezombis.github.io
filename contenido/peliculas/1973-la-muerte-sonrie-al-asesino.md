@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 411
+paises: [Italia]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 La muerte sonríe al asesino, originalmente denominada “La morte ha sorriso all'assassino”, es una película italiana de terror -la primera dirigida por Joe D'Amato- estrenada en 1973. En inglés es conocida como “Death smiles on a murderer”.

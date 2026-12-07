@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 316
 - 448
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Sole survivor](https://en.wikipedia.org/wiki/Sole_Survivor_%281983_film%29) es una película estadounidense dirigida por Thom Eberhardt en 1983. En español también es conocida como "Único superviviente".

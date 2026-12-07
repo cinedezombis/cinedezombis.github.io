@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 819
+paises: [España, Portugal]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [La noche del terror ciego](https://es.wikipedia.org/wiki/La_noche_del_terror_ciego) es una producción hispano-lusa de 1972 (también fechada en 1971) dirigida por el director gallego Amando de Ossorio y que es el comienzo de la conocida como "saga de los templarios" o "saga de los templarios ciegos" que tanto reconocimiento, sobre todo internacional, le aportó al director español. En inglés se le conoce como "Tombs of the blind dead" y está basada en relatos de Gustavo Adolfo Bécquer.

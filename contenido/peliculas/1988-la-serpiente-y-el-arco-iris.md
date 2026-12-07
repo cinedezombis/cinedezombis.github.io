@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 295
 - 443
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [La serpiente y el arco iris](https://en.wikipedia.org/wiki/The_Serpent_and_the_Rainbow_%28film%29) es una película rodada en Estados Unidos en 1988 cuyo título original es "The serpent and the rainbow". Se trata de un largometraje basado en el testimonio del investigador Wade Davis en su búsqueda de las drogas utilizadas en Haití para las prácticas del vudú.

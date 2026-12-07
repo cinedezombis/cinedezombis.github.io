@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 342
 - 482
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Muerto el 4 de julio](https://en.wikipedia.org/wiki/Uncle_Sam_%28film%29), titulada originalmente "Uncle Sam", es decir, "Tío Sam", es una película estadounidense grabada el 1997 que mezcla asesinatos con el patrioterismo norteamericano.

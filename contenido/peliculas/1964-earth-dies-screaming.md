@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 448
+paises: [Reino Unido]
+generos: [Ciencia ficción]
+origenes: [Del espacio]
 ---
 
 [The earth dies screaming](https://en.wikipedia.org/wiki/The_Earth_Dies_Screaming) es una película de ciencia ficción filmada en el Reino Unido en 1964, aunque también es fechada en 1965. Su traducción podría ser algo así como "La tierra muere gritando" y gira en torno a un mundo apocalíptico provocado por una invasión de máquinas extraterrestres.

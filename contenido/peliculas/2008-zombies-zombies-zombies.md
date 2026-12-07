@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 323
 - 432
+paises: [Estados Unidos]
+generos: [Erótico]
+origenes: [Química y radiación]
 ---
 
 [Zombies! Zombies! Zombies!](https://en.wikipedia.org/wiki/Zombies!_Zombies!_Zombies!), también conocida como "Strippers vs Zombies", es una producción estadounidense filmada en 2008 y lanzada directamente en DVD.

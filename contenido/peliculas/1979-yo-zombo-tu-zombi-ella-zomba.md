@@ -15,6 +15,9 @@ videos:
 cartel_tamano:
 - 305
 - 443
+paises: [Italia]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [Yo zombo, tú zombi, ella zomba](https://it.wikipedia.org/wiki/Io_zombo,_tu_zombi,_lei_zomba) es una comedia italiana de zombis rodada en 1979 cuyo título original es "Io zombo, tu zombi, lei zomba". En el ámbito español es conocida también como "Los muertos son muy vivos" en clara referencia al ambiente pícaro que caracteriza esta filmación, por otra parte extremadamente desconocida en estos lares.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 298
 - 448
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Yo anduve con un zombie](https://es.wikipedia.org/wiki/I_walked_with_a_zombie) es un largometraje estadounidense rodado en 1943 y cuyo título original es "I walked with a zombie", donde encontramos una historia de zombis de la primera época, basada en el vudú, la brujería y la magia negra.

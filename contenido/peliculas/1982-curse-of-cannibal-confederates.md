@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 420
 - 621
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Curse of the Cannibal Confederates](https://en.wikipedia.org/wiki/Curse_of_the_Cannibal_Confederates) es una película estadounidense de 1982 que fue distribuida por Troma. También se le conoce bajo la denominación de "The Curse of the Screaming Dead".

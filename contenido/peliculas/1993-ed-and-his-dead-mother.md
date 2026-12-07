@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 353
 - 500
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [Ed and his dead mother](https://es.wikipedia.org/wiki/Ed_and_His_Dead_Mother) es una comedia independiente producida en Estados Unidos en 1993. En español también se la conoce como "Buen apetito, mamá", en una nueva muestra de la *gran creatividad* de algunos traductores de títulos.

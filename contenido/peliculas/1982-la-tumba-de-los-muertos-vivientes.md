@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 309
 - 448
+paises: [Francia, España]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [La tumba de los muertos vivientes](https://en.wikipedia.org/wiki/Oasis_of_the_Zombies), conocida en el contexto anglosajón como "Oasis of the zombies" es una producción francesa del año 1982 (también suele aparecer como de 1981 o 1983) dirigida por el prolífico director español Jesús Franco.

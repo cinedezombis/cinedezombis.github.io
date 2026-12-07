@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 423
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [La noche de los muertos vivientes](https://es.wikipedia.org/wiki/La_noche_de_los_muertos_vivientes_%28pel%C3%ADcula_de_1990%29) es un remake realizado en 1990 de la película del mismo nombre grabada en 1968 con el título original "[Night of the living dead](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)". En esta ocasión, la cinta, grabada ahora en color, no está dirigida por George Romero, sino por Tom Savini, encargado de maquillaje en varias películas de Romero que sí participará como guionista.

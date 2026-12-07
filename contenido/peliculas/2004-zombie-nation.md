@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 339
 - 479
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Zombie nation](https://es.wikipedia.org/wiki/Zombie_Nation_%28pel%C3%ADcula%29) es una película rodada en 2004 en Estados Unidos, popular por ser una de las grabaciones con peores críticas y valoraciones en la historia del cine, con toda la razón del mundo además.

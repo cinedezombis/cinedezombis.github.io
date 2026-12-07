@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 450
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Chopper chicks in zombietown](https://en.wikipedia.org/wiki/Chopper_Chicks_in_Zombietown) es una película estadounidense producida por Troma en 1989. Aunque lo habitual es denominarla por su título original, también se la conoce en español como "La ciudad de los zombies hambrientos".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 555
 - 840
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Frozen Scream](https://en.wikipedia.org/wiki/Frozen_Scream) es una película estadounidense de terror filmada en 1975 que está producida y protagonizada por Renee Harmon. Su título se podría traducir literalmente como "Gritos congelados".

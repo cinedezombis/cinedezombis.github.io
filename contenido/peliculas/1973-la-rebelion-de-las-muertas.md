@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 450
 - 650
+paises: [España]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [La rebelión de las muertas](https://es.wikipedia.org/wiki/La_rebeli%C3%B3n_de_las_muertas) es una producción española de 1973 escrita y protagonizada por Paul Naschy -haciendo de nuevo varios papeles como en "[El espanto surge de la tumba](zb:/2012/12/1972-el-espanto-surge-de-la-tumba.html)" del año anterior- y dirigida por Leon Klimovsky. En inglés se la conoce como "Vengeance of the zombies" y es una mezcla de vudú, satanismo, venganza y muertas vivientes.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 793
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos, Magia y maldiciones]
 ---
 
 [Revenge of the zombies](https://en.wikipedia.org/wiki/Revenge_of_the_Zombies), también conocida en el mundo hispano como "La venganza de los muertos vivos", es una película estadounidense filmada en 1943 y considerada como una "semisecuela" de "[El rey de los zombies](zb:/2012/04/1941-el-rey-de-los-zombies.html)" grabada dos años antes. De hecho, tanto la trama como los personajes se desarrollan de forma similar a la película predecesora.

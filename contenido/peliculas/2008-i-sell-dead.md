@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 510
 - 755
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Sin explicación]
 ---
 
 [Vendo a los muertos](https://en.wikipedia.org/wiki/I_Sell_the_Dead), titulada originalmente "I sell the dead", es una comedia de terror producida en 2008 en los Estados Unidos que nos narra las andanzas de dos peculiares ladrones de tumbas.

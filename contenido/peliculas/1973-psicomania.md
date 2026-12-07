@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 447
 - 300
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Psicomanía](https://en.wikipedia.org/wiki/Psychomania) u originalmente "Psychomania", es una película británica estrenada en 1973 en la que unos moteros vuelven a la vida tras suicidarse. También es conocida como "The Death Wheelers" en Estados Unidos y como "Death Wheelers Are... Psycho Maniacs" en Australia.

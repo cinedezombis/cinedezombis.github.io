@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 400
 - 566
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Química y radiación]
 ---
 
 Wasting away es una original película de zombis norteamericana rodada en 2007. En España se le conoce como "Zombie Town", una muestra más de cómo se le cambian los títulos (ni siquiera podemos hablar aquí de traducción) de forma desafortunada y absurda a muchas de las películas. En este caso es especialmente preocupante este cambio ya que coincide con otra película denominada originalmente Zombie Town y del mismo año, por lo que la confusión suele ser constante.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 349
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Trailer Park of Terror](https://es.wikipedia.org/wiki/Trailer_Park_of_Terror) es una película estadounidense filmada en 2008 y basada en una historia homónima de Imperium Comics.

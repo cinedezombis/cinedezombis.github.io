@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 295
 - 400
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Dorm of the dead](https://www.imdb.com/title/tt1477704/) es una película de bajo presupuesto de zombis realizada en Estados Unidos y estrenada en 2012.

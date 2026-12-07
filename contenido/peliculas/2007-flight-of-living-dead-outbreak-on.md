@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 270
 - 350
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Flight of the living dead: Outbreak on a plane](https://en.wikipedia.org/wiki/Flight_of_the_Living_Dead:_Outbreak_on_a_Plane) es una película estadounidense de 2007 que gira en torno a una infección zombi en un avión comercial. También se le conoce por su título original (fue cambiado al actual posteriormente) "Plane dead" y en español se puede encontrar con varias denominaciones, siendo la más habitual "El vuelo de los muertos vivientes".

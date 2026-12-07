@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 338
 - 465
+paises: [Francia]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [La muerte viviente](https://en.wikipedia.org/wiki/La_Morte_Vivante) es una película francesa de terror rodada en 1982 dirigida por Jean Rollin. Su título original es "La morte vivante" y también es conocida en inglés como "The living dead girl".

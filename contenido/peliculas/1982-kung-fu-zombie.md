@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 350
 - 500
+paises: [Hong Kong]
+generos: [Acción]
+origenes: [Magia y maldiciones]
 ---
 
 [Kung Fu Zombie](https://www.imdb.com/title/tt0199148/) es una película producida en Hong Kong en el año 1982 y protagonizada por Billy Chong que mezcla el género de las artes marciales con el de terror. Su título original es "Wu long tian shi zhao ji gui"*.*

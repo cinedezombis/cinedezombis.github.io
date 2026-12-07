@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 398
 - 566
+paises: [Italia, España]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [No profanar el sueño de los muertos](https://es.wikipedia.org/wiki/No_profanar_el_sue%C3%B1o_de_los_muertos) es una producción italiana de 1974 cuyo título original es "Non si debe profanare il sonno dei morti" y con la dirección del español Jorge Grau. La película está ambientada en Inglaterra, por ello, se le conoce en inglés como "The Living Dead at Manchester Morgue", es decir, los muertos vivientes en la morgue de Manchester.

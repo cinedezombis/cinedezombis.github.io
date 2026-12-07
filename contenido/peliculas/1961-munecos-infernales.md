@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 383
 - 521
+paises: [México]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Muñecos infernales](https://en.wikipedia.org/wiki/The_Curse_of_the_Doll_People) es una producción de terror mexicana que fue estrena en el año 1961. En el ámbito anglosajón es conocida como "The curse of the doll people".

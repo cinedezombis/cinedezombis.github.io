@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 315
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Masacre en la isla de los zombies](https://www.imdb.com/title/tt0088454/), originalmente titulada "Zombie Island Massacre" es una película estadounidense de terror producida por Troma y estrenada en 1984.

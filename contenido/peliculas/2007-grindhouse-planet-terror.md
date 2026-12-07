@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 400
 - 600
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Planet Terror](https://es.wikipedia.org/wiki/Planet_Terror) es una película estadounidense de Robert Rodríguez estrenada en 2007 y que forma parte del proyecto de Rodríguez y Quentin Tarantino denominado "Grindhouse".

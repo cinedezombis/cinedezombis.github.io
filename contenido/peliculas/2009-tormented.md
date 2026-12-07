@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 325
 - 244
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Tormented](https://en.wikipedia.org/wiki/Tormented_%282009_British_film%29) es una película producida en el Reino Unido y estrenada en 2009. Está dentro de lo conocido como cine *slasher* con un muerto que vuelve a la vida para vengarse de todos aquellos que le hicieron daño.

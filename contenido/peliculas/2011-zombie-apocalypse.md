@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 256
 - 359
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Zombie apocalypse](https://en.wikipedia.org/wiki/Zombie_Apocalypse_%28film%29) es una producción estadounidense de The Asylum estrenada directamente en televisión en 2011.

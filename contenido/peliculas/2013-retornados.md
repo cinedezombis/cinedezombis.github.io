@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 800
+paises: [España, Canadá]
+generos: [Drama]
+origenes: [Virus y contagios]
 ---
 
 [Retornados](https://en.wikipedia.org/wiki/The_Returned_%282013_film%29) o "The Returned" es una producción hispano-canadiense estrenada en 2013 y dirigida por Manuel Carballo.

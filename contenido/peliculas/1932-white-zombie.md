@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 409
 - 600
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [White Zombie](https://es.wikipedia.org/wiki/White_Zombie_%28pel%C3%ADcula%29) (zombi blanco) es una producción estadounidense de 1932, también conocida en España como "La legión de los hombres sin alma", célebre por considerarse la primera película de la historia donde se incluyen zombis y cuya trama gira alrededor de este fenómeno.

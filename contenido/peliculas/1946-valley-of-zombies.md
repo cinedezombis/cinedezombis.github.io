@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 282
 - 434
+paises: [Estados Unidos]
+generos: [Suspense]
+origenes: [Vudú]
 ---
 
 [Valley of the zombies](https://www.imdb.com/title/tt0039076/) (en español, "El valle de los zombis") es una película estadounidense de misterio y terror producida en 1946 por Republic Picture.

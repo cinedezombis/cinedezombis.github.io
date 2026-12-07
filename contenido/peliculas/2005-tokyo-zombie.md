@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 307
 - 448
+paises: [Japón]
+generos: [Comedia]
+origenes: [Química y radiación]
 ---
 
 [Tokyo zombie](https://en.wikipedia.org/wiki/Tokyo_Zombie) es una película japonesa de zombis rodada en 2005 y basada en un manga. Su título original es "Tôkyô zonbi".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 489
 - 768
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Zombieland](https://es.wikipedia.org/wiki/Zombieland) o como se le conoce en España, "Bienvenidos a Zombieland" es una comedia estadounidense de zombis producida en 2009 por Columbia Pictures.

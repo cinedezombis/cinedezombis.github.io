@@ -8,7 +8,7 @@
     <source media="(max-width: 760px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
     <img class="portada-globo" src="{{ raiz }}img/simbolo.svg?v={{ version }}" alt="" width="910" height="967">
   </picture>
-  <p class="portada-entradilla">Desde 2012 comentando películas de <a href="{{ raiz }}p/el-cine-de-zombis.html">muertos vivientes</a>. En este atlas las encontrarás ordenadas por <a href="{{ raiz }}p/indices.html">año de estreno</a>, por <a href="{{ raiz }}p/peliculas-comentadas.html">título</a> y por <a href="{{ raiz }}p/las-mejores.html">mi nota</a>. Navega, busca y disfruta.</p>
+  <p class="portada-entradilla">Desde 2012 comentando películas de <a href="{{ raiz }}p/el-cine-de-zombis.html">muertos vivientes</a>. En este atlas las encontrarás ordenadas en distintos <a href="{{ raiz }}p/indices.html">índices</a>. Navega, busca y disfruta.</p>
   <form class="portada-buscar" role="search" action="{{ raiz }}p/buscar.html" method="get">
     <label for="portada-q">Busca en las {{ total }} reseñas</label>
     <div class="portada-buscar-campo">
@@ -100,6 +100,29 @@
         </svg>
         {%- elif v.id == "nota" -%}
         <svg viewBox="0 0 24 24" focusable="false" style="fill: var(--sangre)"><use href="#mancha"/></svg>
+        {%- elif v.id == "pais" -%}
+        <svg viewBox="0 0 48 48" focusable="false">
+          <circle cx="24" cy="24" r="17" style="fill: none; stroke: var(--tinta); stroke-width: 2.5"/>
+          <ellipse cx="24" cy="24" rx="7.5" ry="17" style="fill: none; stroke: var(--tinta); stroke-width: 2"/>
+          <path d="M7 24h34" style="stroke: var(--tinta); stroke-width: 2"/>
+          <path d="M10.5 15h27M10.5 33h27" style="stroke: var(--formol); stroke-width: 1.5"/>
+          <circle cx="31.5" cy="17.5" r="3.6" style="fill: var(--sangre)"/>
+        </svg>
+        {%- elif v.id == "genero" -%}
+        <svg viewBox="0 0 48 48" focusable="false">
+          <rect x="6" y="21" width="36" height="20" style="fill: var(--tinta)"/>
+          <g transform="rotate(-14 6 19)">
+            <rect x="6" y="12" width="36" height="7" style="fill: var(--tinta)"/>
+            <path d="M12 12h5l-4 7h-5zM22 12h5l-4 7h-5zM32 12h5l-4 7h-5z" style="fill: var(--sangre)"/>
+          </g>
+          <path d="M11 28h26M11 34h16" style="stroke: var(--gris-cifra); stroke-width: 2"/>
+        </svg>
+        {%- elif v.id == "origen" -%}
+        <svg viewBox="0 0 48 48" focusable="false">
+          <path d="M13 41V19a11 11 0 0 1 22 0v22" style="fill: none; stroke: var(--tinta); stroke-width: 2.5"/>
+          <path d="M5 42h38" style="stroke: var(--tinta); stroke-width: 3"/>
+          <text x="24" y="35" text-anchor="middle" style="font: 800 20px var(--display); fill: var(--sangre)">?</text>
+        </svg>
         {%- endif -%}
       </span>
       <span class="entrada-nombre">{{ v.nombre }}</span><span class="entrada-desc">{{ v.desc }}</span></a></li>

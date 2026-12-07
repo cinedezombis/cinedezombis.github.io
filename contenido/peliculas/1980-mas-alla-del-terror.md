@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 287
 - 407
+paises: [España, México]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Más allá del terror](https://www.imdb.com/title/tt0081193/) es una película española grabada en 1980 y conocida en inglés como "Further than fear". Una miscelánea muy macarra de terror que es una auténtica rareza.

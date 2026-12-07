@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 335
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [House of the dead 2](https://en.wikipedia.org/wiki/House_of_the_Dead_2_%28film%29), conocida incomprensiblemente en España como "El amanecer de los zombies", es una película estadounidense producida en 2005 directamente para DVD, secuela de la grabación ["House of the dead"](zb:/2012/07/2003-house-of-dead.html) de 2003 e igualmente basada en el videojuego homónimo.

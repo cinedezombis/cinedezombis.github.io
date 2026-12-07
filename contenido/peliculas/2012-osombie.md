@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 510
 - 755
+paises: [Estados Unidos]
+generos: [Acción]
+origenes: [Virus y contagios]
 ---
 
 Osombie, también denominada "Ozombie", es una película estadounidense de 2012 cuyo argumento principal gira en torno al levantamiento de Osama Bin Laden como zombi para continuar la guerra contra los americanos.

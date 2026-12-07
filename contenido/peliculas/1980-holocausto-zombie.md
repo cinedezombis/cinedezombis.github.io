@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 333
 - 475
+paises: [Italia]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Holocausto zombie](https://es.wikipedia.org/wiki/Zombi_holocaust) es una película de producción italiana, grabada en 1980 y cuyo título original es "Zombi Holocaust". También es conocida como "Cementerio de los zombies" o "Dr. Butcher MD" entre otras denominaciones.

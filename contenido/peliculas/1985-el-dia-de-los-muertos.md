@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 385
 - 543
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [El día de los muertos](https://es.wikipedia.org/wiki/Day_of_the_dead) es una película estadounidense dirigida por George A. Romero en 1985. Su título original es "Day of the dead" y es la tercera de las películas de la saga de Romero después de "[La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)" de 1968 y "[El amanecer de los muertos](zb:/2012/04/1978-el-amanecer-de-los-muertos.html)" de 1978.

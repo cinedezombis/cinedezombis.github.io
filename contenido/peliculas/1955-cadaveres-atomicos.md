@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 265
 - 400
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Cadáveres atómicos](https://en.wikipedia.org/wiki/Creature_with_the_Atom_Brain_%281955_film%29) es una película estadounidense filmada en 1955 cuyo título original es "Creature with the atom brain" basada en una trama sobre la experimentación con radioactividad para levantar a los muertos y ejecutar una venganza.

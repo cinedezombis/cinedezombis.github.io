@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 785
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Ciencia y experimentos]
 ---
 
 Corpses, denominada en español "Cuerpos", es una película de zombis grabada en Estados Unidos en 2004.

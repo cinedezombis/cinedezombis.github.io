@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 328
 - 487
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [The zombie diaries](https://en.wikipedia.org/wiki/The_Zombie_Diaries) es una producción británica independiente grabada en 2006 y que nada tiene que ver -a excepción de la coincidencia en el nombre- con la película de George Romero "[El diario de los muertos](zb:/2012/05/2007-el-diario-de-los-muertos.html)" filmada tan solo un año después.

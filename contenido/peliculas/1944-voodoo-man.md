@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 220
 - 416
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Voodoo man](https://en.wikipedia.org/wiki/Voodoo_Man) es una película estadounidense de 1944 protagonizada por el gran Bela Lugosi. También participan John Carradine y George Zucco. En español se le conoce igualmente como "El brujo".

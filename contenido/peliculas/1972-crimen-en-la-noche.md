@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 433
 - 653
+paises: [Canadá, Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Crimen en la noche](https://en.wikipedia.org/wiki/Deathdream), también conocida en español como "Sueño de la muerte" y en inglés como "Deathdream" -título original- y "Dead of night", es una película canadiense de terror filmada en 1972.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 336
 - 475
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Los muertos odian a los vivos](https://en.wikipedia.org/wiki/The_Dead_Hate_the_Living!) u originalmente "The dead hate the living!" es una película estadounidense rodada en el año 2000.

@@ -4,6 +4,9 @@ anio: 2019
 valoracion: 3
 publicado: 2026-12-03
 trailer: https://youtu.be/xQ_9xQmKSFU
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Cementerio de animales](https://es.wikipedia.org/wiki/Pet_Sematary_(pel%C3%ADcula_de_2019)), cuyo título original es "Pet Sematary" y conocida también en Hispanoamérica como "Cementerio maldito", es una película estadounidense estrenada en 2019 que supone una nueva adaptación de la novela homónima de Stephen King de 1983 y un remake de la [película original](zb:/2012/05/1989-cementerio-de-animales.html) de 1989 también con el mismo nombre.

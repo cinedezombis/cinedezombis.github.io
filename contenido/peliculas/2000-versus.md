@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 444
+paises: [Japón]
+generos: [Acción]
+origenes: [Magia y maldiciones]
 ---
 
 [Versus](https://en.wikipedia.org/wiki/Versus_%28film%29) es una película independiente de zombis que fue producida en Japón en el año 2000.

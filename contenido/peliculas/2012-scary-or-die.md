@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 371
 - 528
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Scary or die](https://es.wikipedia.org/wiki/Scary_or_Die) es una película estadounidense estrenada en 2012 compuesta por cinco historias cortas de terror.

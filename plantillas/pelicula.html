@@ -8,7 +8,7 @@
     <p class="ficha-nota">{{ manchas(p.valoracion, 'grande') }}<span>{{ p.valoracion }} de 5</span></p>
   </header>
   <div class="ficha-cuerpo">
-    <aside class="ficha-lateral" aria-label="Cartel, tráiler y sagas">
+    <aside class="ficha-lateral" aria-label="Cartel, tráiler y datos de la película">
       {% if p.cartel %}
       <figure class="ficha-cartel">
         <picture>
@@ -25,6 +25,11 @@
         {% endif %}
         {% if p.otros_videos %}
         <p class="ficha-otros">Otros vídeos: {% for v in p.otros_videos %}<a href="{{ v.url }}">{{ v.etiqueta|lower }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.</p>
+        {% endif %}
+        {% if p.datos %}
+        <dl class="ficha-datos">
+          {% for d in p.datos %}<div><dt>{{ d.etiqueta }}</dt><dd>{% for nombre, enlace in d.valores %}<a href="{{ raiz }}{{ enlace }}">{{ nombre }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endfor %}
+        </dl>
         {% endif %}
         {% if p.sagas %}
         <p class="ficha-sagas"><span>En Sagas y remakes</span>{% for s in p.sagas %}<a href="{{ raiz }}p/sagas.html#{{ s.id }}">{{ s.titulo }}</a>{% if s.tipo %} ({{ s.tipo }}){% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>

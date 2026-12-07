@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 406
 - 599
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [La noche de los muertos vivientes 3D](https://en.wikipedia.org/wiki/Night_of_the_Living_Dead_3D), titulada originalmente "Night of the Living Dead 3D", es una película estadounidense filmada en 3D en 2006 que supone el segundo remake de la clásica "[La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)" de 1968, tras [la versión de 1990](zb:/2012/04/1990-la-noche-de-los-muertos-vivientes.html) dirigida por Tom Savini.

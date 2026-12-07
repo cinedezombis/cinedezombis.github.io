@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 438
+paises: [Italia]
+generos: [Erótico]
+origenes: [Vudú]
 ---
 
 [Las noches eróticas de los muertos vivientes](https://en.wikipedia.org/wiki/Erotic_Nights_of_the_Living_Dead) es una película italiana, dirigida en 1980 por Joe D'Amato donde se mezcla una floja historia de zombis con continuos desnudos y un par de escenas de sexo explícito. Originalmente se titula "Le notti erotiche dei morti viventi" y es conocida en inglés con la denominación "Erotic nights of the living dead".

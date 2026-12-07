@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 294
 - 448
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Historias de Terror](https://es.wikipedia.org/wiki/Tales_of_Terror) es una película estadounidense fragmentada en tres historias de terror basadas en los relatos del escritor Edgar Allan Poe. Su título original es "Tales of Terror" y también es conocida como "Cuentos de Terror".

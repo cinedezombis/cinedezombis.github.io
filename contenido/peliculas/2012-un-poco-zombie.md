@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 405
 - 600
+paises: [Canadá]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Un poco zombie](https://en.wikipedia.org/wiki/A_Little_Bit_Zombie) es una comedia canadiense de zombis producida en 2012 y titulada de forma original como "A Little Bit Zombie".

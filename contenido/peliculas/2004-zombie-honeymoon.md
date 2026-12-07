@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 289
 - 419
+paises: [Estados Unidos]
+generos: [Romance, Drama]
+origenes: [Virus y contagios]
 ---
 
 [Zombie Honeymoon](https://en.wikipedia.org/wiki/Zombie_Honeymoon), también conocida como "Luna de miel zombi" es una producción independiente de los Estados Unidos rodada en 2004 y promocionada como la primera película de zombis romántica.

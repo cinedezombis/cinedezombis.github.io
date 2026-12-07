@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 510
 - 755
+paises: [Canadá, Alemania, Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [House of the dead](https://es.wikipedia.org/wiki/House_of_the_Dead_%28pel%C3%ADcula%29) es una película de 2003, adaptación del famoso videojuego de Sega con el mismo nombre y en cuya producción participaron Alemania, Canadá y Estados Unidos.

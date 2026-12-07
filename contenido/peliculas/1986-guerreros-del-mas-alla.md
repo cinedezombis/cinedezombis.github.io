@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 425
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Guerreros del más allá](https://en.wikipedia.org/wiki/Raiders_of_the_Living_Dead), titulada originalmente como "Raiders of the living dead", es una película de zombis producida en Estados Unidos en 1986.

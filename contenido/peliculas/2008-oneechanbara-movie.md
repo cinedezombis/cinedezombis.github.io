@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 390
 - 557
+paises: [Japón]
+generos: [Acción]
+origenes: [Ciencia y experimentos]
 ---
 
 [Oneechanbara: The movie](https://www.imdb.com/title/tt1192613/) es una película japonesa de zombis grabada en 2008 basada en un videojuego homónimo. También se le conoce como "OneChambara: The Movie" y "Chanbara Beauty". Es una película que no ha tenido distribución en Europa por lo que es, en general, poco conocida en estos lares.

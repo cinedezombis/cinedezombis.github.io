@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 311
 - 461
+paises: [Estados Unidos, Canadá]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [La cabaña en el bosque](https://es.wikipedia.org/wiki/The_Cabin_in_the_Woods) es una película de terror estadounidense estrenada en 2012. Su título original es "The cabin in the woods" y en Latinoamérica también es conocida como "La cabaña del terror".

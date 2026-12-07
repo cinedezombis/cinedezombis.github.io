@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 325
 - 433
+paises: [Francia]
+generos: [Drama]
+origenes: [Sin explicación]
 ---
 
 [Les revenants](https://en.wikipedia.org/wiki/They_Came_Back) es una producción francesa de 2004 que plantea un posible escenario si de buenas a primeras millones de muertos volvieran a la vida pero con cierta normalidad, es decir, con voluntad propia, sin ser violentos ni tener que comer carne. En español es conocida como "La resurrección de los muertos" y en inglés bajo el título "They came back".

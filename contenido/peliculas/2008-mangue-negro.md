@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 731
+paises: [Brasil]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Mangue Negro](https://pt.wikipedia.org/wiki/Mangue_Negro), conocida en español como "Mar negro" y en inglés como "Mud zombies", es una película brasileña de zombis filmada en 2008, siendo el primer largometraje de su director Rodrigo Aragão.

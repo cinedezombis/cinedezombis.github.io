@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 295
 - 425
+paises: [India]
+generos: [Comedia]
+origenes: [Química y radiación]
 ---
 
 [Go Goa Gone](https://en.wikipedia.org/wiki/Go_Goa_Gone) es una comedia India de muertos vivientes protagonizada por unos amigos fumetas cuya mala fortuna los sitúa en mitad del comienzo de un apocalipsis zombi.

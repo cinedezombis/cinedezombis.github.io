@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 290
 - 407
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Deadgirl](https://es.wikipedia.org/wiki/Deadgirl) es una película estadounidense estrenada en 2008 que nos muestra como una chica zombi se convierte en la esclava sexual de un joven pervertido.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 497
 - 700
+paises: [España]
+generos: [Comedia]
+origenes: [Ciencia y experimentos]
 ---
 
 [Una de Zombis](https://en.wikipedia.org/wiki/Una_de_Zombis) es una comedia española, producida por Santiago Segura en el año 2003. Realmente, y a pesar del título, no es una película de zombis tal cual, sino más bien es simplemente una comedia (o intento), donde de vez en cuando sale algún zombi.

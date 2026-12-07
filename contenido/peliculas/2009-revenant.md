@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 303
 - 448
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Fuerzas del más allá]
 ---
 
 [The Revenant](https://en.wikipedia.org/wiki/The_Revenant) es una película estadounidense de 2009 escrita, dirigida y producida por Kerry Prior.

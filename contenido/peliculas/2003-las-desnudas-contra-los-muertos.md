@@ -10,6 +10,9 @@ videos: []
 cartel_tamano:
 - 269
 - 380
+paises: [Japón]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Las desnudas contra los muertos vivientes](https://www.imdb.com/title/tt0471385/) es una lamentable producción japonesa de 2003 cuyo título original es "Shin Kaidan Zangyaku Hidô: Onna Keiji to Ratai Kaibôki" y en inglés es conocida como "The naked and the living dead".

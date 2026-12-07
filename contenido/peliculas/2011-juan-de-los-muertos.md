@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 200
 - 600
+paises: [España, Cuba]
+generos: [Comedia]
+origenes: [Sin explicación]
 ---
 
 [Juan de los Muertos](https://es.wikipedia.org/wiki/Juan_de_los_Muertos), conocida internacionalmente como "Juan of the Dead" es una producción hispanocubana de 2011 que pasará a la historia por ser la primera película de zombis que se rueda en Cuba.

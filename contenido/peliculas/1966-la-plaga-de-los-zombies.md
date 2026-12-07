@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 393
 - 500
+paises: [Reino Unido]
+generos: [Suspense]
+origenes: [Vudú]
 ---
 
 La plaga de los zombies, con el título original de "The plague of the zombies" es una película inglesa rodada en el año 1966 donde se enfoca el tema zombi desde la perspectiva del vudú. Precisamente tiene la peculiaridad de ser considerada como la última de aquella primera época de películas de zombis cuyo argumento está basado en el levantamiento de los muertos por magia negra, por un ser malvado y para su propio beneficio.

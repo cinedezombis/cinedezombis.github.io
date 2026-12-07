@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Italia, España]
+generos: [Ciencia ficción]
+origenes: [Del espacio]
 ---
 
 [Terror en el espacio](https://es.wikipedia.org/wiki/Terror_en_el_espacio) es una película de ciencia ficción rodada en 1965 que fue producida conjuntamente entre España e Italia. Dirigida por el mítico Mario Bava, su título original es "Terrore nello spazio". En inglés se le conoce como "Planet of the vampires" aunque no hay atisbo de estos seres en el largometraje.

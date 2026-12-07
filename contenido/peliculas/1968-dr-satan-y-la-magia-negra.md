@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 284
 - 390
+paises: [México]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Dr. Satán y la magia negra](https://www.imdb.com/title/tt0126877/) es una película mexicana producida en 1968. En inglés es conocida como "Dr. Satan versus black magic".

@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 560
 - 808
+paises: [Nueva Zelanda]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 [Braindead](https://es.wikipedia.org/wiki/Braindead), literalmente "Muerte cerebral", aunque en España es conocida como "Tu madre se ha comido a mi perro" y en EE.UU. como "Dead Alive".

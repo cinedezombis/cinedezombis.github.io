@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 292
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [The Supernaturals](https://en.wikipedia.org/wiki/The_Supernaturals_%28film%29) es una película estadounidense estrenada en 1986 que fue dirigida por Armand Mastroianni. En español también es conocida como "Los Sobrenaturales".

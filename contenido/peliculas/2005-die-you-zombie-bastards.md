@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 289
 - 448
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Ciencia y experimentos]
 ---
 
 [Die you zombie bastards!](https://en.wikipedia.org/wiki/Die_You_Zombie_Bastards!) es una peculiar y gamberra película estadounidense filmada en 2005 con un aspecto que recuerda a las producciones de Troma.

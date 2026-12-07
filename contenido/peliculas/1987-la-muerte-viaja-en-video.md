@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 276
 - 400
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [La muerte viaja en video](https://en.wikipedia.org/wiki/The_Video_Dead) en una filmación estadounidense cuyo título original es "The video dead", grabada en 1987 y distribuida directamente en VHS.

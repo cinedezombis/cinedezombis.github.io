@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 336
 - 474
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos, Vudú]
 ---
 
 [I eat your skin](https://en.wikipedia.org/wiki/I_Eat_Your_Skin) es una película grabada en Estados Unidos en 1964 bajo el título original "Zombies" y denominada en español como "Zombie (Me como tu piel)". La cinta se quedó en un cajón durante seis años, cuando le cambian la denominación y la distribuyen en programa doble junto "I drink your blood", película de infectados de 1970 que nada tiene que ver con esta. Este trabajo también es conocido como "Zombie bloodbath" y "Voodoo blood bath".

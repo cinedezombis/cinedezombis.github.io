@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 455
+paises: [Italia, Francia, Alemania]
+generos: [Comedia]
+origenes: [Sin explicación]
 ---
 
 [Dellamorte Dellamore](https://en.wikipedia.org/wiki/Cemetery_Man) es una comedia de zombis de producción conjunta entre Italia, Francia y Alemania, cuyo título original es un juego de palabras en italiano con el apellido del protagonista que se podría traducir como "La muerte del amor". En inglés es conocida como "Cemetery man" y en español como "Mi novia es un zombie".

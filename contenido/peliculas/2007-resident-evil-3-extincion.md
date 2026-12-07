@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 424
 - 600
+paises: [Alemania, Canadá, Francia]
+generos: [Acción]
+origenes: [Virus y contagios]
 ---
 
 [Resident Evil 3: Extinción](https://es.wikipedia.org/wiki/Resident_Evil:_Extinci%C3%B3n) es una película grabada en 2007 que se corresponde con la tercera parte de esta serie de adaptaciones a la gran pantalla del videojuego homónimo tras "[Resident Evil](zb:/2014/02/2002-resident-evil.html)"de 2002 y "[Resident Evil 2: Apocalipsis](zb:/2014/03/2004-resident-evil-2-apocalipsis.html)" de 2004. El título original de la filmación es "Resident Evil: Extinction" y está producida de forma conjunta por Estados Unidos, Alemania, Reino Unido, Australia y Francia.

@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 305
 - 470
+paises: [Italia]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Black demons](https://en.wikipedia.org/wiki/D%C3%A8moni_3), conocida también como "Demoni 3" o "Demons 3" es una película italiana de zombis de 1991, a la que para aprovechar el tirón de "Demons" se le puso un engañoso título como si fuera una tercera parte de la saga de demonios con la que no guarda ninguna relación.

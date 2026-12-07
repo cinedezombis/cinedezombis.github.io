@@ -4,6 +4,9 @@ anio: 2016
 valoracion: 4
 publicado: 2026-11-29
 trailer: https://youtu.be/roKEPJJRqVk
+paises: [Corea del Sur]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Train to Busan](https://es.wikipedia.org/wiki/Train_to_Busan), titulada originalmente "Busanhaeng", es una aclamada película de zombis surcoreana estrenada en 2016. En España se estrenó con su título en inglés y en Hispanoamérica tiene distintas denominaciones, como "Estación zombie" o "Invasión zombie".

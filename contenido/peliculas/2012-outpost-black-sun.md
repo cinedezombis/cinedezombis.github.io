@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 302
 - 448
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 [Outpost: Black Sun](https://en.wikipedia.org/wiki/Outpost_%28film%29), es una película producida en el Reino Unido en 2012 que se corresponde con la segunda parte de la filmación "[Outpost](zb:/2012/08/2008-outpost-el-bunker.html)" de 2008, por ello también es conocida como "Outpost 2". Siguiendo la traducción de la primera película, este trabajo se puede encontrar en español como "El búnker 2".

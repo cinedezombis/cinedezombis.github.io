@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 321
 - 496
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 [El regreso de los muertos vivientes 5](https://en.wikipedia.org/wiki/Return_of_the_Living_Dead:_Rave_from_the_Grave) es una película estadounidense de 2005, denominada originalmente "Return of the living dead: Rave to the grave", literalmente algo así como "El regreso de los muertos vivientes: Fiesta -rave- hasta la tumba", aunque esta última parte en español también se ha traducido como "Danza macabra" no sabemos muy bien por qué, ya que precisamente la historia gira en torno a fiestas tecno con mucha droga de por medio, conocidas como "rave".

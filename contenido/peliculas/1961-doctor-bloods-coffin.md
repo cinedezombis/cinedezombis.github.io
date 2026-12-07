@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 451
+paises: [Reino Unido]
+generos: [Suspense]
+origenes: [Ciencia y experimentos]
 ---
 
 [Doctor Blood's Coffin](https://en.wikipedia.org/wiki/Doctor_Blood%27s_Coffin) es una película producida en el Reino Unido en 1961 y dirigida por Sidney J. Furie. En español también es conocida como "Los experimentos del Doctor Blood".

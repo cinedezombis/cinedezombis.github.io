@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 302
 - 448
+paises: [Estados Unidos, Alemania, Canadá]
+generos: [Acción]
+origenes: [Virus y contagios]
 ---
 
 [Resident Evil 4: Ultratumba](https://es.wikipedia.org/wiki/Resident_Evil:_Afterlife), titulada originalmente "Resident Evil: Afterlife", es una película filmada en 2010 que se presenta como la cuarta parte de esta saga tras "[Resident Evil](zb:/2014/02/2002-resident-evil.html)"de 2002, "[Resident Evil 2: Apocalipsis](zb:/2014/03/2004-resident-evil-2-apocalipsis.html)" de 2004 y "[Resident Evil 3: Extinción](zb:/2014/03/2007-resident-evil-3-extincion.html)" de 2007. Se trata de una coproducción entre Alemania, Francia, Estados Unidos y Canadá que es conocida en Latinoamérica con el subtítulo de "La resurrección".

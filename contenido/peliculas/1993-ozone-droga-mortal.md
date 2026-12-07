@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 488
 - 840
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 Ozone (droga mortal) o simplemente "Ozone" es una película estadounidense de 1993 (aunque también se puede encontrar fechada en 1995) del mismo director de "[Mondo zombie](zb:/2012/09/1989-mondo-zombie.html)" que gira sobre la utilización de una extraña droga en las calles.

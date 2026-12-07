@@ -4,6 +4,9 @@ anio: 1956
 valoracion: 2
 publicado: 2026-11-30
 trailer: https://www.youtube.com/watch?v=kxm1s6GCiBg
+paises: [Estados Unidos]
+generos: [Criminal]
+origenes: [Ciencia y experimentos]
 ---
 
 [El hombre indestructible](https://en.wikipedia.org/wiki/Indestructible_Man) es una película estadounidense estrenada en 1956 y protagonizada por Lon Chaney Jr. Originalmente se denomina "Indestructible Man" y nos cuenta la historia de un hombre devuelto a la vida que se cobra venganza de los que lo traicionaron en vida.

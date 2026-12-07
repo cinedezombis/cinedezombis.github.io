@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 326
 - 425
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Ghost Lake](https://www.imdb.com/title/tt0382011/) es una producción estadounidense de terror (al menos eso pretende) grabada en 2004.

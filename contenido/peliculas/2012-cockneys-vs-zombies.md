@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 299
 - 448
+paises: [Reino Unido]
+generos: [Comedia]
+origenes: [Virus y contagios]
 ---
 
 Cockneys vs. zombies es una comedia inglesa de zombis producida en 2012. Como bien muestra el título, la filmación trata sobre el enfrentamiento de los "cockneys", es decir, habitantes de la clase popular del este londinense, con un levantamiento de zombis.

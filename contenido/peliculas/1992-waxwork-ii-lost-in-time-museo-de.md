@@ -15,6 +15,9 @@ videos:
 cartel_tamano:
 - 269
 - 400
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [Waxwork II: Lost in time](https://en.wikipedia.org/wiki/Waxwork_II:_Lost_in_Time), conocida en español como "Museo de cera 2: El misterio de los agujeros negros" -el porqué de esta traducción, como de otras tantas, nunca lo sabremos- es un largometraje estadounidense grabado en 1992 que supone la segunda entrega de la saga comenzada en 1988 con "[Waxwork](zb:/2013/07/1988-waxwork-museo-de-cera.html)".

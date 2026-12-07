@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 326
 - 448
+paises: [España, Reino Unido]
+generos: [Ciencia ficción]
+origenes: [Del espacio]
 ---
 
 [Pánico en el Transiberiano](https://en.wikipedia.org/wiki/Horror_Express), conocida también como "Horror Express" o "Panic on the Trans-Siberian Express" es una película de terror de producción española grabada en 1972 en la que participan, entre otro, Christopher Lee, Peter Cushing o Telly Savalas (conocido como "Kojak").

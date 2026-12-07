@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 494
 - 720
+paises: [Rusia]
+generos: [Terror]
+origenes: [Fenómenos naturales]
 ---
 
 [Meteletsa: El invierno de los muertos](https://www.imdb.com/title/tt1731775/) es una película de zombis estrenada en 2012 y que suele ser conocida como la primera producción rusa de esta temática. Su título original es "Zima mertvetsov. Metelitsa" y en el ámbito anglosajón es conocida como: “Winter of the Dead: Meteletsa”.

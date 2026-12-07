@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 226
 - 320
+paises: [Noruega, Islandia]
+generos: [Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [Dead Snow: Red vs. Dead](https://en.wikipedia.org/wiki/Dead_Snow:_Red_vs._Dead), conocida en español como "Zombis nazis 2" y cuyo título original es "Død snø 2" es una película de zombis de producción noruega y estrenada en 2014 que es la continuación de la historia iniciada con la filmación "[Zombis nazis](zb:/2012/05/2009-dead-snow-zombis-nazis.html)" cinco años atrás.

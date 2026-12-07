@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Canadá]
+generos: [Comedia]
+origenes: [Del espacio]
 ---
 
 Bong of the dead es una comedia de zombis canadiense filmada en 2011.

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 493
 - 755
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Química y radiación]
 ---
 
 [El regreso de los muertos vivientes](https://es.wikipedia.org/wiki/The_Return_of_the_Living_Dead) es una película estadounidense rodada en 1985 cuyo título original es "The return of the linving dead" y es considerada como un clásico por su originalidad y reinvención de la época del género zombi.

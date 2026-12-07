@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 182
 - 277
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos]
 ---
 
 La cara de mármol es una película estadounidense producida en 1946 y protagonizada por John Carradine. Su título original es "The face of marble".

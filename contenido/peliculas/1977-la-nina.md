@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 426
 - 640
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 La niña, titulada originalmente "The child" y también conocida como "La casa degli zombi" en Italia y "La niña siniestra" o "La criatura" en Latinoamérica, es una película estadounidense de terror grabada en 1977.

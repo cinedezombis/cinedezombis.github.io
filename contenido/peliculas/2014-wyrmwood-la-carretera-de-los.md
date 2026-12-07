@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 303
 - 448
+paises: [Australia]
+generos: [Terror]
+origenes: [Del espacio]
 ---
 
 [Wyrmwood: La carretera de los muertos](https://en.wikipedia.org/wiki/Wyrmwood) es una película australiana de 2014 cuyo título original es simplemente "Wyrmwood", aunque también es conocida en inglés como "Wyrmwood: The Road of the Dead".

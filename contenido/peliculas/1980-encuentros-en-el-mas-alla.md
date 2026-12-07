@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 450
+paises: [Hong Kong]
+generos: [Acción, Comedia]
+origenes: [Magia y maldiciones]
 ---
 
 [Encuentros en el más allá](https://en.wikipedia.org/wiki/Encounters_of_the_Spooky_Kind), titulada originalmente como "Gui Da Gui", es una película hongkonesa de 1980 escrita, dirigida y protagonizada por Sammo Hung. En inglés es conocida como "Encounters of the Spooky Kind" o simplemente como "Spooky Encounters".

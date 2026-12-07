@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 368
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [El día de los muertos 2: Contagio](https://en.wikipedia.org/wiki/Day_of_the_Dead_2:_Contagium), titulada originalmente "Day of the dead 2: Contagium" es una película grabada en los Estados Unidos y lanzada directamente en DVD en 2005. Se trata de una secuela no oficial de la película dirigida en 1985 por George A. Romero ["El día de los muertos"](zb:/2012/04/1985-el-dia-de-los-muertos.html).

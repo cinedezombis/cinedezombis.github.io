@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 465
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [El día de los muertos](https://es.wikipedia.org/wiki/Day_of_the_Dead_(pel%C3%ADcula_de_2008)), cuyo título original es "Day of the dead", es una película dirigida por Steve Miner en 2008, con guion de Jeffrey Reddick, que es una versión de la [filmación homónima](zb:/2012/04/1985-el-dia-de-los-muertos.html) de George Romero grabada en 1985, aunque realmente poco tiene que ver con la historia original.

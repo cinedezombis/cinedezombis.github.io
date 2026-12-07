@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 400
 - 593
+paises: [Alemania, Canadá]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Otto; or Up with Dead People](https://en.wikipedia.org/wiki/Otto;_or_Up_with_Dead_People) es una peculiar película de zombis de producción conjunta germano-canadiense filmada en 2008.

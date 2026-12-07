@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 450
 - 636
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 The zombie farm es una película producida en Estados Unidos en 2009, con marcado acento latino y que intenta recuperar los zombis clásicos del vudú. También es conocida como "Macumba" y en español como "La granja de los zombies".

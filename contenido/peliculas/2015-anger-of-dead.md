@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 560
 - 791
+paises: [Italia, Canadá]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Anger of the dead](https://www.imdb.com/title/tt3950908/) es una película de zombis ambientada en un mundo postapocalíptico que fue coproducida en 2015 entre Italia y Canadá.

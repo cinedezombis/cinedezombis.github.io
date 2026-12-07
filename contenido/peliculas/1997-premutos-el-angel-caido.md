@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 417
 - 500
+paises: [Alemania]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Premutos, el ángel caído](https://es.wikipedia.org/wiki/Premutos) es una película gore alemana filmada en 1997 dirigida y protagonizada por Olaf Ittenbach. Su título original es "Premutos - Der gefallene Engel" y en inglés se le conoce como "Premutos: The Fallen Angel".

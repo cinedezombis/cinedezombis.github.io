@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 255
 - 383
+paises: [Estados Unidos]
+generos: [Comedia]
+origenes: [Química y radiación]
 ---
 
 [El regreso de los muertos vivientes 2](https://es.wikipedia.org/wiki/Return_of_the_Living_Dead_Part_II) es una película estadounidense de 1988, secuela de la clásica "[El regreso de los muertos vivientes](zb:/2012/04/1985-el-regreso-de-los-muertos.html)" grabada tres años antes. El título original del film es "Return of the Living Dead Part II" y en España también es conocida como "La divertida noche de los zombies".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 315
 - 410
+paises: [Estados Unidos]
+generos: [Comedia, Romance]
+origenes: [Magia y maldiciones]
 ---
 
 [Enterrando a la ex](https://en.wikipedia.org/wiki/Burying_the_Ex) es una comedia romántica de zombis producida en Estados Unidos en 2014. Su título original es “Burying the ex” y ha sido dirigida por el famoso Joe Dante, el que fuera director de obras míticas como "Piraña" o "Gremlins".

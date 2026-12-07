@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 334
 - 477
+paises: [Italia]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Zombi 5: Killing birds](https://en.wikipedia.org/wiki/Killing_Birds) es una película italiana de terror producida en 1987 y cuyo título original es simplemente "Killing birds", en italiano "Uccelli assassini" a la que posteriormente se le incluyó en Estados Unidos lo de "Zombie 5" con fines comerciales, añadiéndola así a la heterogénea pseudosaga que intenta explotar la denominación "Zombi" (nombre italiano de "[El amanecer de los muertos](zb:/2012/04/1978-el-amanecer-de-los-muertos.html)") tras [Zombi 2 "Nueva York bajo el terror de los zombies"](zb:/2012/05/1979-zombi-2-nueva-york-bajo-el-terror.html) de 1979, "[Zombi 3](zb:/2012/06/1988-zombi-3.html)" y "[Zombi 4: After death](zb:/2012/12/1988-zombi-4-after-death.html)", ambas de 1988, dándose la extraña circunstancia de que la teórica quinta entrega está realizada anteriormente a la tercera y la cuarta.

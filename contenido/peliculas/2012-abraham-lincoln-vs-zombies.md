@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 463
 - 650
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Abraham Lincoln vs. zombies](https://en.wikipedia.org/wiki/Abraham_Lincoln_vs._Zombies) es una producción estadounidenses de 2012, con el presidente Lincoln como protagonista de esta mediocre filmación de The Asylum, [mockbuster](https://es.wikipedia.org/wiki/Mockbuster) de Abraham Lincoln: Cazador de vampiros.

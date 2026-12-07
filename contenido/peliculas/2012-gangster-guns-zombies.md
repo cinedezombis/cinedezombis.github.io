@@ -15,6 +15,9 @@ videos:
 cartel_tamano:
 - 403
 - 576
+paises: [Reino Unido]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 [Gangster, Guns & Zombies](https://www.imdb.com/title/tt2151633/) es una filmación producida en Gran Bretaña y estrenada en el año 2012 sobre un grupo de mafiosos que se ven en mitad de un apocalipsis zombi.

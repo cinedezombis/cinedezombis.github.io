@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 428
 - 600
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Química y radiación]
 ---
 
 Zombies paletos es una producción estadounidense de finales de los ochenta titulada originalmente "[Redneck zombies](https://en.wikipedia.org/wiki/Redneck_Zombies)". Eso de "redneck" es un localismo para designar a los campesinos paletos (normalmente sureños) en Estados Unidos.

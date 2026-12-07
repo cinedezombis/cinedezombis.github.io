@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 348
 - 515
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [Tales from the hood](https://en.wikipedia.org/wiki/Tales_from_the_Hood) es una película estadounidense de terror estrenada en 1995 y compuesta por cinco historias cortas. Esta antología, también conocida en español como "Historias del barrio negro" fue producida por Spike Lee.

@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 300
 - 443
+paises: [Estados Unidos, Reino Unido, Alemania]
+generos: [Acción, Ciencia ficción]
+origenes: [Virus y contagios]
 ---
 
 [Doom: La puerta del infierno](https://es.wikipedia.org/wiki/Doom:_la_puerta_del_infierno) es una producción estadounidense de 2005 -en colaboración con la República Checa, Reino Unido y Alemania- basada en la saga de videojuegos homónima y protagonizada por "The Rock".

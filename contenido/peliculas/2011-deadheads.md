@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 434
+paises: [Estados Unidos]
+generos: [Comedia, Romance]
+origenes: [Química y radiación]
 ---
 
 [Deadheads](https://en.wikipedia.org/wiki/Deadheads_%28film%29) es una comedia estadounidense de zombis filmada en 2011.

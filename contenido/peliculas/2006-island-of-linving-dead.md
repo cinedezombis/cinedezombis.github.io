@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 350
 - 499
+paises: [Italia]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 Island of the living dead, denominada originalmente como "L´ Isola dei morti viventi" es una producción de zombis italiana realizada en 2006.

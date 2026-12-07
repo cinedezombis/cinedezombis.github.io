@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 499
+paises: [Italia, Estados Unidos]
+generos: [Terror]
+origenes: [Fuerzas del más allá]
 ---
 
 [5 tombe per un medium](https://en.wikipedia.org/wiki/Terror-Creatures_from_the_Grave) -"Cinco tumbas para un médium" en español- es una película de terror italiana filmada en 1965 y protagonizada por Barbara Steele. Está inspirada en la obra de Edgar Allan Poe y es conocida en el contexto anglosajón como "Terror-Creatures from the Grave"

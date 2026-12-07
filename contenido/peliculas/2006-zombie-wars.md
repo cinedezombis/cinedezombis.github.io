@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 300
 - 378
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Sin explicación]
 ---
 
 Zombie wars es una película estadounidense de bajo presupuesto grabada en 2006 cuya historia nos narra la supervivencia de un grupo de personas en un mundo dominado por los zombis.

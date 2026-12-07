@@ -14,6 +14,9 @@ videos:
 cartel_tamano:
 - 284
 - 423
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Vudú]
 ---
 
 [Sugar Hill](https://en.wikipedia.org/wiki/Sugar_Hill_%281974_film%29), titulada en el contexto español "La venganza de los zombis" y también conocida como "Voodoo girl", es una película estadounidense de 1974, encuadrada en el movimiento [blaxploitation](https://es.wikipedia.org/wiki/Blaxploitation) y enfocada al levantamiento de muertos mediante el vudú para ejecutar un plan de venganza.

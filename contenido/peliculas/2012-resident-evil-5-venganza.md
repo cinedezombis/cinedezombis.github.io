@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 302
 - 448
+paises: [Alemania, Estados Unidos, Canadá]
+generos: [Acción]
+origenes: [Virus y contagios]
 ---
 
 [Resident Evil 5: Venganza](https://es.wikipedia.org/wiki/Resident_Evil:_Retribution) es la quinta película de la saga de adaptaciones de este videojuego de Capcom a la gran pantalla tras "[Resident Evil](zb:/2014/02/2002-resident-evil.html)"de 2002, "[Resident Evil 2: Apocalipsis](zb:/2014/03/2004-resident-evil-2-apocalipsis.html)" de 2004, "[Resident Evil 3: Extinción](zb:/2014/03/2007-resident-evil-3-extincion.html)" de 2007 y "[Resident Evil 4: Ultratumba](zb:/2014/03/2010-resident-evil-4-ultratumba.html)" de 2010. Su título original es "Resident Evil: Retribution" y está producida de forma compartida entre Alemania, Francia, Estados Unidos y Canadá.

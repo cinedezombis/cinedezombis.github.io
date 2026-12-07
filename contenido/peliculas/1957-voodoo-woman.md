@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 301
 - 500
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Ciencia y experimentos, Vudú]
 ---
 
 [Voodoo woman](https://es.wikipedia.org/wiki/Voodoo_Woman) o "La mujer vudú" es una película de terror estadounidense filmada en 1957 y cuyo argumento gira en torno a la unión de magia negra y ciencia para crear una nueva especie indestructible.

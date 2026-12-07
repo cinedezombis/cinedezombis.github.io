@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 346
 - 468
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Virus y contagios]
 ---
 
 [Automaton transfusión](https://en.wikipedia.org/wiki/Automaton_Transfusion) es una película de zombis estadounidense de bajo presupuesto que fue estrenada en 2006 y que se plantea como la primera de una trilogía de filmaciones. En español también se la conoce como "Muertos Revividos".

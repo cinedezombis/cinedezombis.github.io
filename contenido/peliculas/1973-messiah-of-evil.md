@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 299
 - 448
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [Messiah of evil](https://en.wikipedia.org/wiki/Messiah_of_Evil), también conocida como "Dead people", es una película producida en Estados Unidos en el año 1973. En español suele ser traducida como "Mesías del mal".

@@ -12,6 +12,9 @@ videos:
 cartel_tamano:
 - 240
 - 359
+paises: [Estados Unidos]
+generos: [Terror]
+origenes: [Magia y maldiciones]
 ---
 
 [En las puertas del infierno](https://www.imdb.com/title/tt0097498/), cuyo título original es "Hellgate", es una filmación producida en Estados Unidos en 1989 sobre un pueblo maldito que está protagonizada por Ron Palillo.
