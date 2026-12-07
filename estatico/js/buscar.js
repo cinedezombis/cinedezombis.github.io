@@ -77,7 +77,7 @@
     lista.innerHTML = hallados.slice(0, MAX).map(([, d]) => `
       <li class="resultado">
         <a class="resultado-enlace" href="${raiz}${d.r}">
-          ${d.m ? `<img class="resultado-cartel" src="${raiz}img/miniaturas/${escapar(d.m)}" alt="" width="40" height="58" loading="lazy" decoding="async">` : `<span class="resultado-cartel"></span>`}
+          ${d.m ? `<img class="resultado-cartel" src="${raiz}img/miniaturas/${escapar(d.m)}" alt="" width="56" height="84" loading="lazy" decoding="async">` : `<span class="resultado-cartel"></span>`}
           <span class="resultado-titulo">${resaltar(d.t, normalizar(d.t), ts)}</span>
           <span class="resultado-meta"><span class="resultado-anio">${d.a}</span>${manchas(d.v)}</span>
           <span class="resultado-fragmento">${fragmento(d, ts)}</span>
