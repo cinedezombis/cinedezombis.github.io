@@ -201,23 +201,54 @@ VISTAS = [
      "desc": "Qué levanta a los muertos, del vudú a los virus."},
 ]
 # Orden de los orígenes: de los primeros que usó el cine a los más recientes, y al final los que no se explican
-ORIGENES = ["Vudú", "Magia y maldiciones", "Fuerzas del más allá", "Ciencia y experimentos", "Química y radiación",
-            "Virus y contagios", "Del espacio", "Fenómenos naturales", "Sin explicación"]
+ORIGENES = {
+    "Vudú": "Los muertos se levantan por los ritos, los sacerdotes o las pociones del vudú.",
+    "Magia y maldiciones": "Hechizos, ritos satánicos, invocaciones, pactos, amuletos, maldiciones o lugares mágicos "
+                           "devuelven la vida a los muertos.",
+    "Fuerzas del más allá": "El muerto vuelve por sí solo, sin que nadie lo reviva: por venganza, por amor o porque "
+                            "se abren las puertas del infierno.",
+    "Ciencia y experimentos": "Alguien reanima cadáveres a propósito con un suero, la electricidad, una máquina o una fórmula.",
+    "Química y radiación": "Una fuga, unos residuos tóxicos, un gas, la radiación o una droga levantan a los muertos.",
+    "Virus y contagios": "Un virus, una bacteria o una plaga que pasa de unos a otros, aunque haya salido de un laboratorio.",
+    "Del espacio": "Extraterrestres, meteoritos o energía y radiación llegadas del espacio.",
+    "Fenómenos naturales": "Un fenómeno de la naturaleza, como un rayo o una tormenta.",
+    "Sin explicación": "La película no da ninguna causa, o solo la sugiere sin confirmarla.",
+}
 
+GENEROS = {
+    "Acción": "Las peleas, los tiroteos y las persecuciones mueven la historia. Incluye las artes marciales.",
+    "Aventuras": "Viajes, expediciones o búsquedas de tesoros en lugares exóticos. Incluye el péplum.",
+    "Ciencia ficción": "La historia gira en torno a avances científicos imaginados, el espacio, los extraterrestres "
+                       "o un futuro inventado.",
+    "Comedia": "Buscan sobre todo la risa: comedias de terror, parodias y sátiras.",
+    "Criminal": "Giran en torno a un crimen, su investigación o el mundo del hampa: policíacas, de gánsteres o cine negro.",
+    "Drama": "Conflictos personales con peso emocional, como la familia, el duelo o los problemas sociales, tratados en serio.",
+    "Erótico": "El contenido sensual o sexual es uno de sus principales atractivos.",
+    "Romance": "Una historia de amor es el eje de la película.",
+    "Suspense": "Se sostienen sobre un enigma o una intriga que mantiene la tensión hasta que se resuelve. "
+                "Incluye el misterio y el espionaje.",
+    "Terror": "Buscan asustar y ningún otro género domina la historia. Las que mezclan el terror con otro género "
+              "están en ese otro.",
+}
 
 def id_grupo(prefijo, nombre):
     """Ancla de un grupo de los índices: «pais-estados-unidos», «origen-del-espacio»…"""
     return f"{prefijo}-{ancla(nombre)}"
 
 
-def agrupar(campo, prefijo, orden=None):
-    """Grupos de un índice por un campo de lista: cada película va en todos sus valores, por año dentro de cada uno."""
+def agrupar(campo, prefijo, definiciones=None):
+    """Grupos de un índice por un campo de lista: cada película va en todos sus valores, por año dentro de cada uno.
+    Con definiciones, los grupos siguen su orden y cada uno lleva la suya bajo el nombre."""
     grupos = {}
     for p in PELICULAS:
         for valor in p[campo]:
             grupos.setdefault(valor, []).append(p)
-    claves = orden or sorted(grupos, key=normalizar)
-    return [{"id": id_grupo(prefijo, k), "nombre": k, "peliculas": grupos[k]} for k in claves if k in grupos]
+    if definiciones:
+        sueltos = set(grupos) - set(definiciones)
+        assert not sueltos, f"Valores de «{campo}» sin definición: {sorted(sueltos)}"
+    claves = list(definiciones) if definiciones else sorted(grupos, key=normalizar)
+    return [{"id": id_grupo(prefijo, k), "nombre": k, "peliculas": grupos[k],
+             "definicion": (definiciones or {}).get(k)} for k in claves if k in grupos]
 
 
 # Datos de la columna derecha de la ficha: cada valor enlaza con su grupo en el índice correspondiente
@@ -591,7 +622,7 @@ def construir():
         titulo_pagina="Películas por país. Atlas del cine de zombis",
         descripcion="Todas las películas del atlas según su país de producción.")
     datos_vistas["genero"] = dict(
-        grupos=agrupar("generos", "genero"), nombres_texto=True, etiqueta_saltos="Ir a un género",
+        grupos=agrupar("generos", "genero", GENEROS), nombres_texto=True, etiqueta_saltos="Ir a un género",
         titulo_lista="Las películas por género",
         entradilla=f"Las {total} películas según su género. Casi todas son de terror; las que lo mezclan con otro "
                    "género, como la comedia o la acción, aparecen en ese otro, y las que mezclan dos, en los dos.",
