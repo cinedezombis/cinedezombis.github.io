@@ -12,7 +12,7 @@
   <form class="portada-buscar" role="search" action="{{ raiz }}p/buscar.html" method="get">
     <label for="portada-q">Busca en las {{ total }} reseñas</label>
     <div class="portada-buscar-campo">
-      <input id="portada-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Título, director, actor…">
+      <input id="portada-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Una película o un tema…">
       <button type="submit">Buscar</button>
     </div>
   </form>
@@ -20,8 +20,8 @@
 
 {% if ultimas %}
 <section class="ultimas" aria-labelledby="titulo-ultimas">
-  <div class="ultimas-cabecera">
-    <h2 id="titulo-ultimas" class="ultimas-titulo">Últimas reseñas</h2>
+  <div class="seccion-cabecera">
+    <h2 id="titulo-ultimas" class="seccion-titulo">Últimas reseñas</h2>
     <p class="ultimas-canal">Sigue las novedades {% if config.twitter %}en <a href="https://x.com/{{ config.twitter }}">X (Twitter)</a> o {% endif %}por <a href="{{ raiz }}feed.xml">RSS</a></p>
   </div>
   <ol class="ultimas-lista">
@@ -54,7 +54,7 @@
 {% endif %}
 
 <section class="estratos" aria-labelledby="titulo-estratos">
-  <h2 id="titulo-estratos" class="oculto">Las películas, año a año</h2>
+  <div class="seccion-cabecera"><h2 id="titulo-estratos" class="seccion-titulo">Las películas, año a año</h2></div>
   <p class="lectura" aria-live="polite"><span class="lectura-ayuda">Señala un cuadrado para ver qué película es.</span></p>
   <div class="grafico-marco" style="--columnas: {{ columnas|length }}; --filas: {{ max_por_anio + 1 }}; --corte: {{ corte }}">
     <div class="grafico">
@@ -71,7 +71,7 @@
     </div>
   </div>
   <div class="leyenda">
-    <p>Cada cuadrado es una película, apilada sobre su año de estreno; su color indica la nota. <a href="{{ raiz }}p/indices.html">Ver la lista por años</a>.</p>
+    <p>Cada cuadrado es una película, sobre su año de estreno; el color indica la nota.</p>
     <ol class="leyenda-escala" aria-label="Escala de valoración">
       {% for v in range(1, 6) %}<li><span class="muestra r{{ v }}"></span>{{ v }}</li>{% endfor %}
     </ol>
@@ -79,7 +79,7 @@
 </section>
 
 <section class="entradas" aria-labelledby="titulo-entradas">
-  <h2 id="titulo-entradas" class="entradas-titulo">Índices</h2>
+  <div class="seccion-cabecera"><h2 id="titulo-entradas" class="seccion-titulo">Índices</h2></div>
   <ul class="entradas-lista">
     {% for v in vistas %}
     <li><a class="entrada" href="{{ raiz }}{{ v.ruta.lstrip('/') }}">
@@ -108,7 +108,7 @@
 </section>
 {% if mas_leidas %}
 <section class="leidas" aria-labelledby="titulo-leidas">
-  <h2 id="titulo-leidas" class="leidas-titulo">Las más leídas este mes</h2>
+  <div class="seccion-cabecera"><h2 id="titulo-leidas" class="seccion-titulo">Las más leídas este mes</h2></div>
   <ol class="leidas-lista">
     {% for p in mas_leidas %}
     <li><a class="leida" href="{{ raiz }}{{ p.ruta.lstrip('/') }}"><span class="leida-puesto" aria-hidden="true">{{ loop.index }}</span>{% if p.miniatura_webp %}<img class="leida-cartel" src="{{ raiz }}img/miniaturas/{{ p.miniatura_webp }}" alt="" width="42" height="63" loading="lazy" decoding="async">{% else %}<span class="leida-cartel"></span>{% endif %}<span class="leida-titulo">{{ p.titulo }}</span><span class="leida-anio">{{ p.anio }}</span></a></li>
