@@ -1,9 +1,12 @@
 # Genera la web con build.py y la publica en GitHub Pages cada vez que cambias algo en la rama main.
+# Además se regenera cada madrugada para que «Las más leídas este mes» de la portada esté al día.
 name: Publicar la web
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -25,6 +28,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Las más leídas del mes (GoatCounter)
+        run: python herramientas/mas_leidas.py
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
       - run: python build.py
       - uses: actions/upload-pages-artifact@v5
         with:
