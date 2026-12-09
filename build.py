@@ -410,7 +410,9 @@ def escribir_indice_busqueda():
 
 def resumen(texto, limite=155):
     """Primer párrafo en texto plano, cortado en una palabra y con puntos suspensivos si no cabe."""
-    plano = re.sub(r"[\[\]*_]|\(zb:[^)]*\)|\([^)]*https?://[^)]*\)", "", texto).strip().split("\n")[0].strip()
+    # Las direcciones pueden llevar paréntesis dentro, como las de Wikipedia: …/Little_Monsters_(2019_film)
+    plano = re.sub(r"[\[\]*_]|\(zb:[^)]*\)|\(\s*<?https?://(?:[^()\s]|\([^()\s]*\))*>?\s*\)", "", texto)
+    plano = plano.strip().split("\n")[0].strip()
     if len(plano) <= limite:
         return plano
     return plano[:limite].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
