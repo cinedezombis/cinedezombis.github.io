@@ -13,7 +13,7 @@ cartel_tamano:
 - 336
 - 448
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Fuerzas del más allá]
 ---
 

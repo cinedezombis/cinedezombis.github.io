@@ -13,7 +13,7 @@ cartel_tamano:
 - 299
 - 448
 paises: [Reino Unido]
-generos: [Comedia]
+generos: [Comedia, Acción]
 origenes: [Virus y contagios]
 ---
 

@@ -13,7 +13,7 @@ cartel_tamano:
 - 302
 - 448
 paises: [Estados Unidos, Reino Unido]
-generos: [Terror]
+generos: [Acción]
 origenes: [Virus y contagios]
 ---
 

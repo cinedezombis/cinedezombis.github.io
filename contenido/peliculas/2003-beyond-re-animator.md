@@ -13,7 +13,7 @@ cartel_tamano:
 - 534
 - 755
 paises: [España]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Ciencia y experimentos]
 ---
 

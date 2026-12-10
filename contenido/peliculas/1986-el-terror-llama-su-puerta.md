@@ -13,7 +13,7 @@ cartel_tamano:
 - 450
 - 591
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Ciencia ficción, Comedia]
 origenes: [Del espacio]
 ---
 

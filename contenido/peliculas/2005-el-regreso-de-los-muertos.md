@@ -15,7 +15,7 @@ cartel_tamano:
 - 321
 - 496
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Acción]
 origenes: [Química y radiación]
 ---
 

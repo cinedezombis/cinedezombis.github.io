@@ -15,7 +15,7 @@ cartel_tamano:
 - 510
 - 755
 paises: [Estados Unidos]
-generos: [Acción]
+generos: [Acción, Bélico]
 origenes: [Virus y contagios]
 ---
 

@@ -15,7 +15,7 @@ cartel_tamano:
 - 560
 - 798
 paises: [Reino Unido]
-generos: [Terror]
+generos: [Bélico]
 origenes: [Ciencia y experimentos]
 ---
 

@@ -13,7 +13,7 @@ cartel_tamano:
 - 463
 - 650
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Acción, Comedia]
 origenes: [Virus y contagios]
 ---
 

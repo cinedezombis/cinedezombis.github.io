@@ -13,7 +13,7 @@ cartel_tamano:
 - 560
 - 800
 paises: [España, Canadá]
-generos: [Drama]
+generos: [Drama, Suspense]
 origenes: [Virus y contagios]
 ---
 

@@ -13,7 +13,7 @@ cartel_tamano:
 - 435
 - 614
 paises: [Japón]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Fuerzas del más allá]
 ---
 

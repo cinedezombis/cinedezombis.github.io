@@ -15,7 +15,7 @@ cartel_tamano:
 - 302
 - 448
 paises: [Estados Unidos]
-generos: [Romance]
+generos: [Romance, Comedia]
 origenes: [Sin explicación]
 ---
 

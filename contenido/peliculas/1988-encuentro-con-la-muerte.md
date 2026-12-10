@@ -13,7 +13,7 @@ cartel_tamano:
 - 369
 - 551
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Sin explicación]
 ---
 

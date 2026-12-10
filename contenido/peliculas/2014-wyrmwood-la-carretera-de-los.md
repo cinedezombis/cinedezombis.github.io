@@ -15,7 +15,7 @@ cartel_tamano:
 - 303
 - 448
 paises: [Australia]
-generos: [Terror]
+generos: [Acción]
 origenes: [Del espacio]
 ---
 

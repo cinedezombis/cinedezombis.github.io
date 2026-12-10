@@ -13,7 +13,7 @@ cartel_tamano:
 - 300
 - 378
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Bélico]
 origenes: [Sin explicación]
 ---
 

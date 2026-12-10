@@ -5,7 +5,7 @@ valoracion: 4
 publicado: 2026-11-29
 trailer: https://youtu.be/roKEPJJRqVk
 paises: [Corea del Sur]
-generos: [Terror]
+generos: [Acción]
 origenes: [Virus y contagios]
 ---
 

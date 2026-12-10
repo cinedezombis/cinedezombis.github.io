@@ -13,7 +13,7 @@ cartel_tamano:
 - 240
 - 359
 paises: [Canadá]
-generos: [Comedia]
+generos: [Comedia, Acción]
 origenes: [Del espacio]
 ---
 

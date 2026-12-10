@@ -13,7 +13,7 @@ cartel_tamano:
 - 350
 - 500
 paises: [Hong Kong]
-generos: [Acción]
+generos: [Acción, Comedia]
 origenes: [Magia y maldiciones]
 ---
 

@@ -15,7 +15,7 @@ cartel_tamano:
 - 417
 - 500
 paises: [Alemania]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Magia y maldiciones]
 ---
 

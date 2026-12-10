@@ -13,7 +13,7 @@ cartel_tamano:
 - 331
 - 500
 paises: [Reino Unido]
-generos: [Terror]
+generos: [Ciencia ficción]
 origenes: [Ciencia y experimentos]
 ---
 

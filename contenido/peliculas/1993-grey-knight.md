@@ -13,7 +13,7 @@ cartel_tamano:
 - 354
 - 500
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Bélico]
 origenes: [Magia y maldiciones]
 ---
 

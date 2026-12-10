@@ -13,7 +13,7 @@ cartel_tamano:
 - 330
 - 473
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Ciencia y experimentos]
 ---
 

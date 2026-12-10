@@ -15,7 +15,7 @@ cartel_tamano:
 - 534
 - 755
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Acción]
 origenes: [Sin explicación]
 ---
 

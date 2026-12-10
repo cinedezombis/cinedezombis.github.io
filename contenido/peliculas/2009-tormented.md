@@ -13,7 +13,7 @@ cartel_tamano:
 - 325
 - 244
 paises: [Reino Unido]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Fuerzas del más allá]
 ---
 

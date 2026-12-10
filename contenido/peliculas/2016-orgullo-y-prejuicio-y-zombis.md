@@ -13,7 +13,7 @@ cartel_tamano:
 - 302
 - 448
 paises: [Reino Unido, Estados Unidos]
-generos: [Romance]
+generos: [Romance, Acción]
 origenes: [Virus y contagios]
 ---
 

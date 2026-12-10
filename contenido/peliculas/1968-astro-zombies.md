@@ -13,7 +13,7 @@ cartel_tamano:
 - 220
 - 305
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Ciencia ficción]
 origenes: [Ciencia y experimentos]
 ---
 

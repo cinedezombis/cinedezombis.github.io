@@ -13,7 +13,7 @@ cartel_tamano:
 - 338
 - 465
 paises: [Francia]
-generos: [Terror]
+generos: [Drama]
 origenes: [Química y radiación]
 ---
 

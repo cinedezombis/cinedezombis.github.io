@@ -13,7 +13,7 @@ cartel_tamano:
 - 333
 - 500
 paises: [Tailandia]
-generos: [Comedia]
+generos: [Comedia, Acción]
 origenes: [Virus y contagios]
 ---
 

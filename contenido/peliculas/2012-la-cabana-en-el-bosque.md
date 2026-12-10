@@ -13,7 +13,7 @@ cartel_tamano:
 - 311
 - 461
 paises: [Estados Unidos, Canadá]
-generos: [Terror]
+generos: [Ciencia ficción, Comedia]
 origenes: [Magia y maldiciones]
 ---
 

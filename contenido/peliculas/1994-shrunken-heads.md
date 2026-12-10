@@ -13,7 +13,7 @@ cartel_tamano:
 - 348
 - 515
 paises: [Estados Unidos]
-generos: [Terror]
+generos: [Comedia]
 origenes: [Vudú]
 ---
 

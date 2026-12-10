@@ -13,7 +13,7 @@ cartel_tamano:
 - 295
 - 425
 paises: [India]
-generos: [Comedia]
+generos: [Comedia, Acción]
 origenes: [Química y radiación]
 ---
 

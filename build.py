@@ -222,6 +222,7 @@ ORIGENES = {
 GENEROS = {
     "Acción": "Las peleas, los tiroteos y las persecuciones mueven la historia. Incluye las artes marciales.",
     "Aventuras": "Viajes, expediciones o búsquedas de tesoros en lugares exóticos. Incluye el péplum.",
+    "Bélico": "Ambientadas en una guerra o un conflicto armado que pesa en la historia y no es solo un decorado.",
     "Ciencia ficción": "La historia gira en torno a avances científicos imaginados, el espacio, los extraterrestres "
                        "o un futuro inventado.",
     "Comedia": "Buscan sobre todo la risa: comedias de terror, parodias y sátiras.",
