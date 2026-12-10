@@ -1,0 +1,34 @@
+---
+titulo: Malnazidos
+anio: 2022
+valoracion: 4
+publicado: 2026-12-10
+trailer: https://www.youtube.com/watch?v=MGnCUnJVse4
+paises: [España]
+generos: [Acción]
+origenes: [Química y radiación]
+---
+
+[Malnazidos](https://es.wikipedia.org/wiki/Malnazidos) es una película producida en España sobre un brote zombi en la Guerra Civil de este país. Fue estrenada en cines en el año 2022, aunque ya se había presentado en el Festival de Sitges de 2020, y está basada en la novela "Noche de difuntos del 38" del escritor Manuel Martín Ferreras.
+
+La historia comienza con un escuadrón nazi de las SS tiroteando a los asistentes de una boda en la plaza de un pueblo para luego lanzar unos gases sobre ellos. Después de este prólogo, nos centramos en el capitán Jan Lozano, un peculiar oficial del bando nacional que es salvado de un fusilamiento por traición por su tío, un general del ejército que, como contraprestación, le encomienda una misión para entregar una carta a un coronel nazi que está en el frente. Jan se acompaña para ello de un joven y simpático soldado, también acusado de desertor, y para allá que se dirigen los dos.
+
+Durante su trayecto son capturados por un pelotón republicano que los hace prisioneros, apareciendo los primeros muertos vivientes cuando se dirigen a la base del pelotón. Cuando llegan, se encuentran con su base destrozada, ya que ha sido objeto de un ataque aéreo y todos los que allí estaban han acabado muertos... y todos esos muertos se levantan y persiguen a nuestro grupo de protagonistas que se defiende como puede y se va a toda prisa de allí para dirigirse a un escondite cercano a ver si se enteran de qué está pasando exactamente.
+
+Nadie sabe lo que está ocurriendo para que los muertos vuelvan a andar, alguno especula con que deben estar poseídos. Presionan a Jan para que les diga qué está pasando, pero él tampoco sabe nada. Cuando llegan al escondite se encuentran con dos soldados nacionales y una monja que se han refugiado también huyendo de los zombis. Después de unos momentos de tensión, deciden que lo mejor es colaborar. De madrugada son rodeados por una horda de muertos vivientes, pero logran escapar de allí por la puerta trasera.
+
+Poco a poco van encajando piezas y llegan a la conclusión de que aquello debe ser producto de un arma química desarrollada por los nazis. Siguen su camino, ya con algunas bajas, y llegan a la plaza del pueblo que vimos al comienzo, donde un polvo azul está presente por todos lados. Encuentran a la novia de la boda escondida, que ha sido la única superviviente de aquella matanza de las SS y les cuenta todo lo sucedido, poco antes de morir también y atacar a los demás.
+
+Deciden ir por último hasta un asentamiento secreto donde creen que debe estar el laboratorio de los nazis escondido en un vagón de un tren, todo ello para buscar el antídoto de aquella arma mortífera. Cuando llegan, Jan se encuentra con su tío, junto con el coronel nazi responsable del experimento, y este le confirma que todo ha sido una prueba de un arma química que, por cierto, también están investigando los rusos y que vendrá a cambiar totalmente el desarrollo y desenlace de aquella guerra. También le cuenta que después de esta prueba, la idea es bombardear todo porque ya han cumplido su objetivo. A pesar de la oferta de su tío para unirse a ellos, Jan no quiere traicionar al grupo y el tío acaba siendo asesinado por el coronel de las SS.
+
+Finalmente, los que quedan con vida del grupo logran entrar al asentamiento secreto gracias al joven soldado que, una vez mordido, se sacrifica para facilitarles el acceso. Una vez dentro, van en busca del tren donde está el laboratorio secreto, pero solo lo alcanzan dos, Jan y una militante republicana apodada *Matacuras*. En el vagón del tren, el coronel nazi les dice que el antídoto no existe, le disparan y Jan es mordido en la mano, pero su compañera *Matacuras* se la corta de un tajo para salvarlo. La pareja logra salir con vida al ponerse el tren en marcha gracias a otro compañero que se sacrificó. A pesar de sus acercamientos amorosos, la mujer declina la oferta de Jan de quedarse con él y se marcha para Francia. Como epílogo veremos alguna imagen que nos hará dudar si realmente todo ha terminado tras el bombardeo de la Luftwaffe.
+
+"Malnazidos" es una película de zombis bastante digna y entretenida donde van pasando cosas constantemente, por lo que, más allá de la previsibilidad de algún tramo, es complicado que se haga monótona. Su mezcla de acción, terror y unas píldoras de humor, en general bien llevadas, convierte a esta propuesta en una de las mejores filmaciones de zombis realizadas en territorio español.
+
+Su acertada, aunque quizá no del todo explotada, ambientación en la Guerra Civil Española es algo original en la gran pantalla, aunque a estas alturas ciertamente muy utilizada en las obras de ficción literarias. También su moraleja, donde personas de ambos bandos colaboran más allá de sus diferencias por un fin común que los humaniza e incide en que era más lo que los unía que lo que los separaba, también es algo visto, aunque sigue una narrativa bien construida. No es que sea "La vaquilla", pero ciertamente su espíritu nos puede evocar ese clásico de Luis García Berlanga.
+
+También se podría destacar su reparto, con personajes que levantan interés y a pesar de ser una obra coral, suficientemente bien desarrollados para conocerlos durante el metraje. Los actores hacen su trabajo con solvencia y muestran una complicidad y compenetración que aporta muchos enteros a la historia.
+
+Respecto a los zombis que aparecen en la película, siguen totalmente el canon moderno y están bien caracterizados. Aquí, son todos los muertos los que se levantan, independientemente de si han sido mordidos o no, a causa del arma química en desarrollo por la experimentación nazi. Como nota curiosa, uno de los personajes, en un claro homenaje a la obra de George Romero, menciona que su abuela le decía que "Cuando ya no haya más espacio en el infierno, los muertos caminarán sobre la tierra" que, como sabemos, es una frase mítica que se menciona por primera vez en el clásico de 1978 "[El amanecer de los muertos](zb:/2012/04/1978-el-amanecer-de-los-muertos.html)".
+
+En definitiva, una película que me ha convencido y que me parece totalmente recomendable, aunque siendo consciente de sus críticas referidas a un guion no del todo original y que se queda a medio camino en su búsqueda por aglutinar registros y llegar al gran público. Una producción que merece la pena ver, con mucha acción, entretenimiento, zombis bien planteados y su moraleja que se puede resumir en la frase de uno de sus personajes antes de morir cuando dice: "Viva España" y otro le responde "¿La tuya o la mía?" y el primero le replica "Qué más da, la que quede cuando esta guerra termine".
