@@ -1,11 +1,18 @@
 """Las más leídas del último mes, para la portada.
 
 Consulta en GoatCounter las páginas más vistas de los últimos 30 días y guarda en mas-leidas.json
-las fichas de películas, de más a menos vista. build.py lo lee y muestra las cinco primeras.
+las fichas de películas, de más a menos vista, con la fecha de la consulta. build.py lo lee, muestra
+las cinco primeras y publica esas cinco (sin el número de visitas) en la web, en /mas-leidas.json.
+
+Si GoatCounter falla, se reutiliza la lista publicada en la web mientras tenga 7 días o menos;
+así un fallo pasajero no quita el bloque de la portada. Con más días, la portada sale sin el bloque.
+
+Para enterarse de un fallo que dura: si la lista en uso tiene 2 días o más, o no hay lista, el script
+deja un aviso en la salida «aviso» del paso. La publicación sigue adelante, pero después el trabajo
+«avisar» marca la ejecución como fallida y GitHub manda un correo. Un fallo de un solo día no avisa.
 
 Necesita una clave de la API de GoatCounter con permiso para leer estadísticas en la variable
-de entorno GOATCOUNTER_TOKEN (en GitHub, el secreto del mismo nombre). Si falta la clave o la
-consulta falla, no escribe nada y la portada sale sin el bloque: la publicación nunca se detiene por esto.
+de entorno GOATCOUNTER_TOKEN (en GitHub, el secreto del mismo nombre).
 """
 import json
 import os
@@ -14,7 +21,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -22,18 +29,14 @@ import yaml
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "mas-leidas.json"
 DIAS = 30
+DIAS_RESERVA = 7  # hasta cuántos días se reutiliza la lista publicada si GoatCounter falla
+DIAS_AVISO = 2    # con una lista de estos días o más, la ejecución avisa
 # Las fichas: las del blog (/2012/04/…html) y las nuevas (/peliculas/…html)
 FICHA = re.compile(r"^/(?:\d{4}/\d{2}|peliculas)/[^/]+\.html$")
 
 
-def main():
-    if SALIDA.exists():
-        SALIDA.unlink()
-    token = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
-    codigo = (yaml.safe_load((RAIZ / "sitio.yml").read_text(encoding="utf-8")) or {}).get("goatcounter")
-    if not token or not codigo:
-        print("Más leídas: sin clave de GoatCounter; la portada sale sin el bloque.")
-        return
+def consultar_goatcounter(codigo, token):
+    """Lista de rutas de fichas, de más a menos vista. Lanza RuntimeError si la consulta falla."""
     ahora = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
     parametros = urllib.parse.urlencode({
         "start": (ahora - timedelta(days=DIAS)).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -47,21 +50,79 @@ def main():
     try:
         with urllib.request.urlopen(peticion, timeout=30) as r:
             datos = json.load(r)
-    except urllib.error.HTTPError as e:  # clave caducada, sin permiso, cambio en la API…
-        detalle = e.read()[:300].decode("utf-8", "replace").replace("\n", " ")
-        print(f"Más leídas: GoatCounter respondió {e.code} ({detalle}); la portada sale sin el bloque.")
-        return
-    except Exception as e:  # sin red…
-        print(f"Más leídas: no se pudo consultar GoatCounter ({e}); la portada sale sin el bloque.")
-        return
+    except urllib.error.HTTPError as e:  # clave caducada, sin permiso, caída de GoatCounter…
+        raise RuntimeError(f"GoatCounter respondió {e.code}") from None
+    except Exception as e:  # sin red, respuesta que no es JSON…
+        raise RuntimeError(f"no se pudo consultar GoatCounter ({e})") from None
     visitas = {}
     for h in datos.get("hits", []):
         ruta = h.get("path", "").split("?")[0]
         if FICHA.match(ruta):
             visitas[ruta] = visitas.get(ruta, 0) + int(h.get("count") or 0)
-    lista = [{"ruta": r, "visitas": n} for r, n in sorted(visitas.items(), key=lambda x: -x[1]) if n > 0]
-    SALIDA.write_text(json.dumps(lista, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"Más leídas: {len(lista)} fichas con visitas en los últimos {DIAS} días.")
+    return [r for r, n in sorted(visitas.items(), key=lambda x: -x[1]) if n > 0]
+
+
+def lista_publicada(url):
+    """La lista que está ahora en la web, o None si no se puede leer."""
+    try:
+        with urllib.request.urlopen(f"{url}/mas-leidas.json", timeout=30) as r:
+            datos = json.load(r)
+        date.fromisoformat(datos["actualizada"])
+        if not isinstance(datos.get("rutas"), list):
+            return None
+        return datos
+    except Exception:
+        return None
+
+
+def avisar(texto):
+    """Deja el aviso en la salida del paso (GitHub Actions) y en el registro."""
+    print(f"::warning::{texto}")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+            f.write(f"aviso={texto}\n")
+
+
+def main():
+    if SALIDA.exists():
+        SALIDA.unlink()
+    config = yaml.safe_load((RAIZ / "sitio.yml").read_text(encoding="utf-8")) or {}
+    codigo = config.get("goatcounter")
+    url = config.get("url", "").rstrip("/")
+    if not codigo:
+        print("Más leídas: el contador está desactivado; la portada sale sin el bloque.")
+        return
+    hoy = datetime.now(timezone.utc).date()
+
+    token = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
+    try:
+        if not token:
+            raise RuntimeError("falta la clave GOATCOUNTER_TOKEN")
+        rutas = consultar_goatcounter(codigo, token)
+    except RuntimeError as e:
+        fallo = str(e)
+    else:
+        SALIDA.write_text(json.dumps({"actualizada": hoy.isoformat(), "rutas": rutas}, ensure_ascii=False, indent=1),
+                          encoding="utf-8")
+        print(f"Más leídas: {len(rutas)} fichas con visitas en los últimos {DIAS} días.")
+        return
+
+    # GoatCounter ha fallado: se reutiliza la lista publicada si es reciente
+    previa = lista_publicada(url)
+    edad = (hoy - date.fromisoformat(previa["actualizada"])).days if previa else None
+    if previa and edad <= DIAS_RESERVA:
+        SALIDA.write_text(json.dumps(previa, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"Más leídas: {fallo}. Se mantiene la lista del {previa['actualizada']} "
+              f"({edad} {'día' if edad == 1 else 'días'}).")
+        if edad >= DIAS_AVISO:
+            avisar(f"Las más leídas de la portada llevan {edad} días sin actualizarse: {fallo}. "
+                   f"Si sigue así, el bloque desaparecerá de la portada cuando la lista tenga más de {DIAS_RESERVA} días.")
+        return
+    if previa:
+        avisar(f"Las más leídas de la portada han desaparecido: {fallo} y la última lista, del "
+               f"{previa['actualizada']}, tiene más de {DIAS_RESERVA} días.")
+    else:
+        avisar(f"Las más leídas de la portada han desaparecido: {fallo} y no hay ninguna lista anterior.")
 
 
 if __name__ == "__main__":

@@ -171,14 +171,18 @@ CORTE_GRAFICO = min(range(10, len(COLUMNAS), 10), key=lambda n: abs(n - len(COLU
 
 # Últimas reseñas publicadas (blog o atlas), de la más reciente a la más antigua
 ULTIMAS = sorted((p for p in PELICULAS if p.get("publicado")), key=lambda p: (str(p["publicado"]), p["id"]), reverse=True)
-# Más leídas del último mes: la publicación consulta GoatCounter y deja aquí las rutas más vistas
-# (lista de {"ruta": "/peliculas/….html", "visitas": n}, de más a menos vista). Si el archivo no está, la portada no muestra el bloque.
+# Más leídas del último mes: la publicación consulta GoatCounter (herramientas/mas_leidas.py) y deja aquí
+# {"actualizada": "AAAA-MM-DD", "rutas": ["/peliculas/….html", …]}, de más a menos vista.
+# Si el archivo no está, la portada no muestra el bloque.
 MAS_LEIDAS = []
+LEIDAS_FECHA = None
 _leidas = RAIZ / "mas-leidas.json"
 if _leidas.exists():
-    for _l in json.loads(_leidas.read_text(encoding="utf-8")):
-        if _l.get("ruta") in _por_ruta and len(MAS_LEIDAS) < 5:
-            MAS_LEIDAS.append(_por_ruta[_l["ruta"]])
+    _datos_leidas = json.loads(_leidas.read_text(encoding="utf-8"))
+    LEIDAS_FECHA = _datos_leidas["actualizada"]
+    for _ruta in _datos_leidas["rutas"]:
+        if _ruta in _por_ruta and len(MAS_LEIDAS) < 5:
+            MAS_LEIDAS.append(_por_ruta[_ruta])
 
 DECADAS = []
 for d in range(ANIO_MIN, ANIO_MAX + 1, 10):
@@ -648,6 +652,10 @@ def construir():
     escribir("404.html", "404.html", seccion="", titulo_pagina="Página no encontrada. Atlas del cine de zombis",
              descripcion="", canonica="")
     escribir_mapa()
+    if MAS_LEIDAS:
+        # Copia de las cinco de la portada, sin visitas: si GoatCounter falla, la próxima publicación la reutiliza
+        (SALIDA / "mas-leidas.json").write_text(json.dumps(
+            {"actualizada": LEIDAS_FECHA, "rutas": [p["ruta"] for p in MAS_LEIDAS]}, ensure_ascii=False), encoding="utf-8")
     print(f"Web generada en {SALIDA.relative_to(RAIZ)}/: {len(PELICULAS)} películas.")
 
 

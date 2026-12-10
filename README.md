@@ -63,7 +63,7 @@ python3 herramientas/generar_compartir.py
 
 Las visitas se cuentan con GoatCounter, sin cookies ni datos personales. Para desactivar el contador, basta con dejar vacío `goatcounter` en `sitio.yml`.
 
-«Las más leídas este mes» de la portada salen de GoatCounter: al publicar, `herramientas/mas_leidas.py` consulta las fichas más vistas de los últimos 30 días con la clave guardada en el secreto `GOATCOUNTER_TOKEN` del repositorio (una clave de la API de GoatCounter con permiso para leer estadísticas). La web se regenera además cada madrugada para que la lista esté al día. Sin clave, o si la consulta falla, la portada sale sin ese bloque.
+«Las más leídas este mes» de la portada salen de GoatCounter: al publicar, `herramientas/mas_leidas.py` consulta las fichas más vistas de los últimos 30 días con la clave guardada en el secreto `GOATCOUNTER_TOKEN` del repositorio (una clave de la API de GoatCounter con permiso para leer estadísticas). La web se regenera además cada madrugada para que la lista esté al día. Si la consulta falla (o falta la clave), se mantiene la lista publicada en `/mas-leidas.json` mientras tenga 7 días o menos; con más, la portada sale sin el bloque. Cuando la lista en uso tiene 2 días o más, la web se publica igual, pero la ejecución de GitHub Actions termina como fallida en el trabajo «avisar» y GitHub manda un correo. Un fallo de un solo día no avisa.
 
 ## Películas descartadas
 
