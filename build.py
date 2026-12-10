@@ -509,6 +509,26 @@ def indice_pagina(html):
     return indice
 
 
+def indice_sagas(html):
+    """«Sagas y remakes»: índice plegable tras la introducción, con el año de la primera película y el tipo de cada serie."""
+    partes = re.split(r"(?=<h2[ >])", html)
+    filas = []
+    for parte in partes[1:]:
+        m = re.match(r'<h2 id="([^"]+)">(.*?)</h2>', parte, flags=re.S)
+        if not m:
+            continue
+        nombre, _, tipo = sin_etiquetas(m.group(2)).rpartition(" - ")
+        anio = re.search(r"<li>(?:(?!</li>).)*?\((\d{4})\)", parte, flags=re.S)
+        filas.append(f'<li><a href="#{m.group(1)}"><span class="indice-sagas-titulo">{nombre or tipo}</span>'
+                     + (f' <span class="indice-sagas-anio">{anio.group(1)}</span>' if anio else "")
+                     + (f'<span class="indice-sagas-tipo">{tipo}</span>' if nombre else "") + "</a></li>")
+    if not filas:
+        return html
+    indice = (f'<details class="descartes indice-sagas"><summary>Índice de las {len(filas)} sagas y remakes</summary>'
+              f'<ol class="indice-sagas-lista">{"".join(filas)}</ol></details>')
+    return partes[0] + indice + "".join(partes[1:])
+
+
 def carteles_sagas(html, raiz):
     """«Sagas y remakes»: cada saga en un bloque con los carteles de sus películas a la derecha.
     Los carteles repiten los enlaces de la lista, así que quedan fuera del tabulador y de los lectores de pantalla."""
@@ -589,7 +609,7 @@ def construir():
         html_pagina = criterios_descarte(md_a_html(cuerpo, prefijo(meta["ruta"]), anclas=True))
         lateral = meta.get("lateral")  # columna derecha: «indice», «carteles» (sagas) o «libro»
         if lateral == "carteles":
-            html_pagina = carteles_sagas(html_pagina, prefijo(meta["ruta"]))
+            html_pagina = carteles_sagas(indice_sagas(html_pagina), prefijo(meta["ruta"]))
         escribir(meta["ruta"], "pagina.html", seccion=seccion, meta=meta, ruta_actual=meta["ruta"],
                  texto=html_pagina, lateral=lateral,
                  apartados=indice_pagina(html_pagina) if lateral == "indice" else None,

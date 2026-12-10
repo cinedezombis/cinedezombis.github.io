@@ -574,6 +574,18 @@ p + .criterio { margin-top: 1.6rem; }
 .saga-carteles a { display: block; }
 .saga-carteles img { display: block; width: 100%; height: auto; box-shadow: 0 0 0 1px var(--sombra); }
 .saga-carteles a:hover img { box-shadow: 0 0 0 2px var(--sangre); }
+/* Índice plegable de las sagas, tras la introducción; el desplegable es el de las películas descartadas */
+.indice-sagas { margin-top: 1.4rem; padding: .85rem 0 1rem; border-block: 1px solid var(--liquen); }
+.indice-sagas-lista {
+  list-style: none; margin: .8rem 0 0 !important; padding: .2rem 0 0 1rem !important;
+  columns: 3 14rem; column-gap: 2rem;
+}
+.indice-sagas-lista li { break-inside: avoid; margin: 0 0 .65rem; padding: 0; font-size: .95rem; line-height: 1.3; }
+.indice-sagas-lista a { display: block; color: inherit; text-decoration: none; }
+.indice-sagas-titulo { font-weight: 600; text-decoration: underline 1px var(--liquen); text-underline-offset: .2em; }
+.indice-sagas-lista a:hover .indice-sagas-titulo { text-decoration-color: var(--sangre); text-decoration-thickness: 2px; }
+.indice-sagas-anio { font-family: var(--display); font-weight: 700; color: var(--formol); margin-left: .15rem; white-space: nowrap; }
+.indice-sagas-tipo { display: block; color: var(--formol); font-size: .88rem; }
 
 /* Sobre el atlas: la cubierta del libro */
 .lateral-libro { margin: .4rem 0 0; }
