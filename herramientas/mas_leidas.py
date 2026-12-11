@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -31,6 +32,7 @@ SALIDA = RAIZ / "mas-leidas.json"
 DIAS = 30
 DIAS_RESERVA = 7  # hasta cuántos días se reutiliza la lista publicada si GoatCounter falla
 DIAS_AVISO = 2    # con una lista de estos días o más, la ejecución avisa
+ESPERAS = (20, 60)  # segundos antes del segundo y del tercer intento, si GoatCounter falla
 # Las fichas: las del blog (/2012/04/…html) y las nuevas (/peliculas/…html)
 FICHA = re.compile(r"^/(?:\d{4}/\d{2}|peliculas)/[^/]+\.html$")
 
@@ -51,7 +53,7 @@ def consultar_goatcounter(codigo, token):
         with urllib.request.urlopen(peticion, timeout=30) as r:
             datos = json.load(r)
     except urllib.error.HTTPError as e:  # clave caducada, sin permiso, caída de GoatCounter…
-        raise RuntimeError(f"GoatCounter respondió {e.code}") from None
+        raise RuntimeError(f"GoatCounter respondió {e.code}{explicacion(e)}") from None
     except Exception as e:  # sin red, respuesta que no es JSON…
         raise RuntimeError(f"no se pudo consultar GoatCounter ({e})") from None
     visitas = {}
@@ -60,6 +62,30 @@ def consultar_goatcounter(codigo, token):
         if FICHA.match(ruta):
             visitas[ruta] = visitas.get(ruta, 0) + int(h.get("count") or 0)
     return [r for r, n in sorted(visitas.items(), key=lambda x: -x[1]) if n > 0]
+
+
+def explicacion(error):
+    """El texto visible de la página de error de GoatCounter, para saber qué ha pasado."""
+    try:
+        cuerpo = error.read().decode("utf-8", "replace")
+    except Exception:
+        return ""
+    cuerpo = re.sub(r"(?is)<(style|script|head)[^>]*>.*?</\1>", " ", cuerpo)
+    texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cuerpo)).strip()
+    return f" ({texto[:200]})" if texto else ""
+
+
+def consultar_con_reintentos(codigo, token):
+    """Hasta tres intentos: GoatCounter a veces responde un error suelto que se arregla solo."""
+    for intento, espera in enumerate((0, *ESPERAS), start=1):
+        if espera:
+            time.sleep(espera)
+        try:
+            return consultar_goatcounter(codigo, token)
+        except RuntimeError as e:
+            print(f"Más leídas: intento {intento} fallido: {e}")
+            ultimo = e
+    raise ultimo
 
 
 def lista_publicada(url):
@@ -98,7 +124,7 @@ def main():
     try:
         if not token:
             raise RuntimeError("falta la clave GOATCOUNTER_TOKEN")
-        rutas = consultar_goatcounter(codigo, token)
+        rutas = consultar_con_reintentos(codigo, token)
     except RuntimeError as e:
         fallo = str(e)
     else:
