@@ -80,6 +80,7 @@
 {% endfor %}
       <li><a href="{{ raiz }}feed.xml">Novedades por RSS</a></li>
       {% if config.twitter %}<li><a href="https://x.com/{{ config.twitter }}">Novedades en X (Twitter)</a></li>{% endif %}
+      {% if config.correo %}<li>Contacto: {{ correo_html }}</li>{% endif %}
     </ul>
   </nav>
   <section class="pie-creditos" aria-labelledby="pie-creditos-titulo">

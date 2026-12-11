@@ -633,19 +633,16 @@ p + .criterio { margin-top: 1.6rem; }
 .indices .pagina-entradilla { margin-bottom: .5rem; max-width: none; }
 
 /* Portada: buscador destacado */
-.portada-buscar { margin-top: 2rem; max-width: 40rem; }
-.portada-buscar label { display: block; font-size: .95rem; color: var(--formol); margin-bottom: .4rem; }
-.portada-buscar-campo { display: flex; }
-.portada-buscar input, .buscar-form input {
+.buscar-form input {
   flex: 1; min-width: 0; font: inherit; font-size: 1.2rem; padding: .7rem .9rem;
   color: var(--tinta); background: var(--hueso-claro); border: 2px solid var(--tinta); border-right: 0; border-radius: 2px 0 0 2px;
 }
-.portada-buscar input::placeholder, .buscar-form input::placeholder { color: var(--sugerencia); }
-.portada-buscar button, .buscar-form button {
+.buscar-form input::placeholder { color: var(--sugerencia); }
+.buscar-form button {
   font: inherit; font-size: 1.05rem; font-weight: 600; padding: .7rem 1.3rem; cursor: pointer;
   color: var(--hueso-claro); background: var(--tinta); border: 2px solid var(--tinta); border-radius: 0 2px 2px 0;
 }
-.portada-buscar button:hover, .buscar-form button:hover { background: var(--sangre); border-color: var(--sangre); color: var(--sobre-sangre); }
+.buscar-form button:hover { background: var(--sangre); border-color: var(--sangre); color: var(--sobre-sangre); }
 
 /* Portada: entradas a los índices */
 .entradas { padding-block: 1.5rem 2rem; }
@@ -660,8 +657,8 @@ p + .criterio { margin-top: 1.6rem; }
 .entrada:hover .entrada-nombre { color: var(--sangre); }
 @media (max-width: 760px) {
   .vistas { font-size: 1.25rem; gap: .2rem 1.1rem; }
-  .portada-buscar input, .buscar-form input { font-size: 1.05rem; }
-  .portada-buscar button, .buscar-form button { padding-inline: 1rem; }
+  .buscar-form input { font-size: 1.05rem; }
+  .buscar-form button { padding-inline: 1rem; }
 }
 
 /* Portada: las más leídas del mes, discretas y al final */
@@ -750,3 +747,56 @@ p + .criterio { margin-top: 1.6rem; }
   .decada-cabeza { position: static; }
   .decada-definicion { margin: 0 0 .6rem; }
 }
+
+/* Portada: últimas reseñas, la destacada a la izquierda y ocho más en dos columnas */
+.ultima--destacada { grid-row: span 4; }
+@media (max-width: 1000px) { .ultima--destacada { grid-row: auto; } }
+
+/* Portada: «Una al azar», debajo de las más leídas; atlas.js cambia la película en cada visita */
+.azar { padding-block: 1.5rem 3rem; }
+.azar-enlace {
+  display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr;
+  column-gap: 1.1rem; row-gap: .3rem; align-items: start; color: inherit; text-decoration: none;
+}
+.azar-cartel { grid-row: 1 / span 5; display: block; width: 9.5rem; height: auto; aspect-ratio: 2 / 3; object-fit: cover; background: var(--musgo); box-shadow: 0 0 0 1px var(--sombra); }
+.azar-titulo { font-family: var(--display); font-weight: 800; font-size: 2.1rem; line-height: 1; }
+.azar-anio { font-family: var(--display); font-weight: 700; font-size: 1.3rem; color: var(--formol); line-height: 1; }
+.azar-enlace .manchas { --t: 1.1rem; }
+.azar-extracto { font-size: .95rem; line-height: 1.45; color: var(--formol); margin-top: .35rem; }
+.azar-leer { font-size: .95rem; font-weight: 600; text-decoration: underline 1px var(--sangre); text-underline-offset: .2em; }
+.azar-enlace:hover .azar-titulo { text-decoration: underline 2px var(--sangre); text-underline-offset: .12em; }
+.azar-enlace:hover .azar-leer { color: var(--sangre); text-decoration-thickness: 2px; }
+@media (max-width: 760px) {
+  .azar-enlace { grid-template-columns: 7rem minmax(0, 1fr); grid-template-rows: auto auto 1fr auto auto; column-gap: .9rem; }
+  .azar-enlace .manchas { align-self: start; }
+  .azar-cartel { width: 7rem; grid-row: 1 / span 3; }
+  .azar-titulo { font-size: 1.7rem; }
+  .azar-extracto, .azar-leer { grid-column: 1 / -1; }
+}
+
+/* Menú de la cabecera: la tipografía del logotipo, una raya de sangre bajo la sección actual
+   (y al pasar por encima) y una línea gruesa que separa la cabecera del contenido */
+.cabecera { padding-block: 1.25rem .9rem; border-bottom: 3px solid var(--tinta); margin-bottom: .5rem; }
+.cabecera { width: calc(100% - 2 * var(--margen)); max-width: calc(var(--ancho) - 2 * var(--margen)); padding-inline: 0; }
+.menu { gap: .3rem 1.6rem; font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: .01em; line-height: 1.1; }
+.menu > a, .submenu > summary, .lupa > summary {
+  padding-block: .2rem .3rem;
+  background: linear-gradient(var(--sangre), var(--sangre)) left bottom / 0 3px no-repeat;
+  transition: background-size .18s ease;
+}
+.menu > a:hover, .menu > a[aria-current="page"], .submenu > summary:hover, .submenu[open] > summary, .submenu[data-actual] > summary,
+.lupa > summary:hover, .lupa[open] > summary, .lupa[data-actual] > summary { background-size: 100% 3px; }
+.menu > a:hover, .menu > a[aria-current="page"], .submenu[data-actual] > summary { color: var(--tinta); text-decoration: none; }
+.lupa > summary { gap: .4rem; border-radius: 0; padding-inline: 0; }
+.lupa > summary::after { content: "Buscar"; }
+.lupa svg { width: 1.05rem; height: 1.05rem; stroke-width: 2.6; }
+.lupa > summary:hover, .lupa[open] > summary, .lupa[data-actual] > summary { color: var(--tinta); }
+.submenu-lista { font-family: var(--texto); font-weight: 400; font-size: .95rem; letter-spacing: 0; }
+@media (prefers-reduced-motion: reduce) { .menu > a, .submenu > summary, .lupa > summary { transition: none; } }
+/* En el móvil el menú cabe en una línea: letra algo menor y la lupa sin la palabra */
+@media (max-width: 520px) { .menu { font-size: 1.15rem; gap: .3rem 1.05rem; } .lupa > summary::after { content: none; } }
+/* «Una al azar» en recuadro: la tarjeta sobre el papel claro, con borde */
+.azar-enlace { padding: 1.25rem; background: var(--hueso-claro); box-shadow: 0 0 0 1px var(--liquen); }
+.azar-enlace:hover { box-shadow: 0 0 0 1px var(--liquen), 0 10px 24px -14px var(--sombra-honda); }
+.azar-extracto { font-size: 1rem; }
+@media (max-width: 760px) { .azar-enlace { padding: 1rem; } }

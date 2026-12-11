@@ -9,13 +9,6 @@
     <img class="portada-globo" src="{{ raiz }}img/simbolo.svg?v={{ version }}" alt="" width="910" height="967">
   </picture>
   <p class="portada-entradilla">Desde 2012 comentando películas de <a href="{{ raiz }}p/el-cine-de-zombis.html">muertos vivientes</a>. En este atlas las encontrarás ordenadas en distintos <a href="{{ raiz }}p/indices.html">índices</a>. Navega, busca y disfruta.</p>
-  <form class="portada-buscar" role="search" action="{{ raiz }}p/buscar.html" method="get">
-    <label for="portada-q">Busca en las {{ total }} reseñas</label>
-    <div class="portada-buscar-campo">
-      <input id="portada-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Una película o un tema…">
-      <button type="submit">Buscar</button>
-    </div>
-  </form>
 </section>
 
 {% if ultimas %}
@@ -137,6 +130,19 @@
     <li><a class="leida" href="{{ raiz }}{{ p.ruta.lstrip('/') }}"><span class="leida-puesto" aria-hidden="true">{{ loop.index }}</span>{% if p.miniatura_webp %}<img class="leida-cartel" src="{{ raiz }}img/miniaturas/{{ p.miniatura_webp }}" alt="" width="42" height="63" loading="lazy" decoding="async">{% else %}<span class="leida-cartel"></span>{% endif %}<span class="leida-titulo">{{ p.titulo }}</span><span class="leida-anio">{{ p.anio }}</span></a></li>
     {% endfor %}
   </ol>
+</section>
+{% endif %}
+{% if azar %}
+<section class="azar" aria-labelledby="titulo-azar" data-raiz="{{ raiz }}">
+  <div class="seccion-cabecera"><h2 id="titulo-azar" class="seccion-titulo">Una al azar</h2></div>
+  <a class="azar-enlace" href="{{ raiz }}{{ azar.ruta.lstrip('/') }}">
+    {% if azar.cartel %}<img class="azar-cartel" src="{{ raiz }}img/carteles/{{ azar.cartel_webp }}" alt="" width="{{ azar.cartel_tamano[0] }}" height="{{ azar.cartel_tamano[1] }}" loading="lazy" decoding="async">{% else %}<span class="azar-cartel"></span>{% endif %}
+    <span class="azar-titulo">{{ azar.titulo }}</span>
+    <span class="azar-anio">{{ azar.anio }}</span>
+    {{ manchas(azar.valoracion) }}
+    <span class="azar-extracto">{{ azar_extracto }}</span>
+    <span class="azar-leer">Leer la reseña</span>
+  </a>
 </section>
 {% endif %}
 {% endblock %}

@@ -7,6 +7,7 @@ Lee las fichas de contenido/peliculas/*.md y las páginas de contenido/paginas/*
 aplica las plantillas de plantillas/ y copia estatico/ tal cual.
 """
 import json
+import random
 import re
 import shutil
 import unicodedata
@@ -17,6 +18,7 @@ from urllib.parse import quote_plus
 import markdown
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
 
 RAIZ = Path(__file__).resolve().parent
 SALIDA = RAIZ / "_site"
@@ -413,11 +415,25 @@ def escribir_indice_busqueda():
     comunes["indice"] = "buscar.json?v=" + hashlib.sha1(datos.encode()).hexdigest()[:8]
 
 
-def resumen(texto, limite=155):
-    """Primer párrafo en texto plano, cortado en una palabra y con puntos suspensivos si no cabe."""
+def correo_html():
+    """El correo de contacto, sin la arroba en el HTML: comun.js lo convierte en un enlace mailto."""
+    correo = (CONFIG.get("correo") or "").strip()
+    if "@" not in correo:
+        return ""
+    usuario, dominio = correo.split("@", 1)
+    return (f'<span class="correo" data-u="{usuario}" data-d="{dominio}">{usuario} [arroba] {dominio}</span>')
+
+
+comunes["correo_html"] = Markup(correo_html())
+
+
+def resumen(texto, limite=155, parrafos=1):
+    """Los primeros párrafos (uno, salvo que se pidan más) en texto plano, cortados en una palabra y con puntos
+    suspensivos si no caben."""
     # Las direcciones pueden llevar paréntesis dentro, como las de Wikipedia: …/Little_Monsters_(2019_film)
     plano = re.sub(r"[\[\]*_]|\(zb:[^)]*\)|\(\s*<?https?://(?:[^()\s]|\([^()\s]*\))*>?\s*\)", "", texto)
-    plano = plano.strip().split("\n")[0].strip()
+    trozos = [" ".join(t.split()) for t in plano.strip().split("\n") if t.strip()]
+    plano = " ".join(trozos[:parrafos])
     if len(plano) <= limite:
         return plano
     return plano[:limite].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
@@ -577,9 +593,19 @@ def construir():
     escribir_indice_busqueda()
 
     ultima_fecha = str(ULTIMAS[0]["publicado"]) if ULTIMAS else None
+    # «Una al azar»: la portada trae una elegida al construir (cambia cada día) y atlas.js la cambia por otra
+    # en cada visita con los datos de azar.json, que solo se descarga cuando el bloque está a punto de verse
+    (SALIDA / "azar.json").write_text(json.dumps(
+        [{"t": p["titulo"], "a": p["anio"], "r": p["ruta"].lstrip("/"), "v": p["valoracion"], "c": p["cartel_webp"],
+          "w": p["cartel_tamano"][0] if p.get("cartel_tamano") else None,
+          "h": p["cartel_tamano"][1] if p.get("cartel_tamano") else None,
+          "e": resumen(p["cuerpo"], 420, parrafos=2)} for p in PELICULAS],
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    azar = random.Random(date.today().isoformat()).choice(PELICULAS) if PELICULAS else None
     escribir("index.html", "inicio.html", seccion="atlas", columnas=COLUMNAS, max_por_anio=MAX_POR_ANIO,
-             ultimas=ULTIMAS[:5], extracto=resumen(ULTIMAS[0]["cuerpo"], 240) if ULTIMAS else "",
+             ultimas=ULTIMAS[:9], extracto=resumen(ULTIMAS[0]["cuerpo"], 240) if ULTIMAS else "",
              corte=CORTE_GRAFICO, vistas=VISTAS, mas_leidas=MAS_LEIDAS,
+             azar=azar, azar_extracto=resumen(azar["cuerpo"], 420, parrafos=2) if azar else "",
              titulo_pagina="Atlas del cine de zombis",
              # Fija, sin cifras ni años: los buscadores la guardan durante semanas y así no se queda vieja
              descripcion="Desde 2012 comentando películas de muertos vivientes: reseñas de cine de zombis ordenadas "
@@ -608,6 +634,7 @@ def construir():
     for meta, cuerpo in PAGINAS:
         seccion = "sagas" if "sagas" in meta["ruta"] else "sobre"
         html_pagina = criterios_descarte(md_a_html(cuerpo, prefijo(meta["ruta"]), anclas=True))
+        html_pagina = html_pagina.replace("<!-- correo -->", correo_html())
         lateral = meta.get("lateral")  # columna derecha: «indice», «carteles» (sagas) o «libro»
         if lateral == "carteles":
             html_pagina = carteles_sagas(indice_sagas(html_pagina), prefijo(meta["ruta"]))

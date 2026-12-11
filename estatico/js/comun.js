@@ -127,3 +127,15 @@
   });
   marcar();
 })();
+
+// Correo de contacto: en el HTML va sin arroba («usuario [arroba] dominio») y aquí se convierte en enlace.
+(() => {
+  document.querySelectorAll("span.correo[data-u][data-d]").forEach((s) => {
+    const direccion = s.dataset.u + "@" + s.dataset.d;
+    const a = document.createElement("a");
+    a.href = "mailto:" + direccion;
+    a.textContent = direccion;
+    a.className = "correo";
+    s.replaceWith(a);
+  });
+})();

@@ -15,6 +15,8 @@ Un día nos planteamos ver todas las películas de zombis que existieran... ilus
 - **[El cine de zombis](zb:/p/el-cine-de-zombis.html)**: de dónde viene el zombi, qué entiendo por zombi en este atlas y cómo ha cambiado en el cine desde 1932.
 - **[Películas descartadas](zb:/p/peliculas-descartadas.html)**: qué películas comento, cuáles no y por qué, con las que he descartado por cada criterio.
 
+Si quieres sugerirme una película, avisarme de un error o comentarme cualquier cosa, puedes escribirme a <!-- correo -->.
+
 **¡Gracias por la visita!**
 
 *Miguel Ángel Gómez*

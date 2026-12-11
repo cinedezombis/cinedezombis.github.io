@@ -24,3 +24,7 @@ twitter: "ZombisBlog"
 # Verificación de Google Search Console (propiedad «Prefijo de la URL»). Debe quedarse puesta:
 # si se quita, Search Console deja de considerar verificada la web. Vacío ("") para no añadirla.
 google_verificacion: "utno5owQU-NdUkeZAnVNejF8fEyh2ieWE8lT16rH0xI"
+
+# Correo de contacto del atlas. Sale en el pie y en la Presentación, escrito de forma que los robots que
+# recogen direcciones no lo lean (comun.js lo convierte en enlace). Vacío ("") para no mostrarlo.
+correo: "cinedezombis@proton.me"

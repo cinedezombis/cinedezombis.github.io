@@ -63,7 +63,11 @@ python3 herramientas/generar_compartir.py
 
 Las visitas se cuentan con GoatCounter, sin cookies ni datos personales. Para desactivar el contador, basta con dejar vacío `goatcounter` en `sitio.yml`.
 
-«Las más leídas este mes» de la portada salen de GoatCounter: al publicar, `herramientas/mas_leidas.py` consulta las fichas más vistas de los últimos 30 días con la clave guardada en el secreto `GOATCOUNTER_TOKEN` del repositorio (una clave de la API de GoatCounter con permiso para leer estadísticas). La web se regenera además cada madrugada para que la lista esté al día. Si la consulta falla (o falta la clave), se mantiene la lista publicada en `/mas-leidas.json` mientras tenga 7 días o menos; con más, la portada sale sin el bloque. Cuando la lista en uso tiene 2 días o más, la web se publica igual, pero la ejecución de GitHub Actions termina como fallida en el trabajo «avisar» y GitHub manda un correo. Un fallo de un solo día no avisa.
+Debajo de las más leídas, «Una al azar» muestra una película distinta en cada visita: la portada trae una elegida al publicar (cambia cada día) y `atlas.js` la cambia por otra con los datos de `/azar.json`, que solo se descarga cuando el bloque está a punto de verse.
+
+El correo de contacto (`correo` en `sitio.yml`) sale en el pie y donde una página lleve `<!-- correo -->`; en el HTML va sin arroba y `comun.js` lo convierte en enlace.
+
+«Las más leídas este mes» de la portada salen de GoatCounter: al publicar, `herramientas/mas_leidas.py` consulta las fichas más vistas de los últimos 30 días con la clave guardada en el secreto `GOATCOUNTER_TOKEN` del repositorio (una clave de la API de GoatCounter con permiso para leer estadísticas). La web se regenera además cada madrugada para que la lista esté al día. Cada consulta se intenta hasta tres veces (a los 20 segundos y al minuto) y, si GoatCounter responde con un error, su mensaje queda en el registro de la ejecución. Si aun así falla (o falta la clave), se mantiene la lista publicada en `/mas-leidas.json` mientras tenga 7 días o menos; con más, la portada sale sin el bloque. Cuando la lista en uso tiene 2 días o más, la web se publica igual, pero la ejecución de GitHub Actions termina como fallida en el trabajo «avisar» y GitHub manda un correo. Un fallo de un solo día no avisa.
 
 ## Películas descartadas
 

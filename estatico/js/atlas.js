@@ -126,3 +126,42 @@
     aplicar();
   }));
 })();
+
+// Portada: «Una al azar». Cuando el bloque está a punto de verse, descarga azar.json y elige otra película
+(() => {
+  const zona = document.querySelector(".azar");
+  if (!zona || !("IntersectionObserver" in window) || !window.fetch) return;
+  const raiz = zona.dataset.raiz || "";
+  const enlace = zona.querySelector(".azar-enlace");
+  const elegir = async () => {
+    try {
+      const r = await fetch(raiz + "azar.json");
+      if (!r.ok) return;
+      const lista = (await r.json()).filter((d) => d.r !== enlace.getAttribute("href").replace(raiz, ""));
+      if (!lista.length) return;
+      const d = lista[Math.floor(Math.random() * lista.length)];
+      enlace.href = raiz + d.r;
+      const viejo = enlace.querySelector(".azar-cartel");
+      let cartel;
+      if (d.c) {
+        cartel = document.createElement("img");
+        Object.assign(cartel, { className: "azar-cartel", alt: "", src: raiz + "img/carteles/" + d.c, decoding: "async" });
+        if (d.w) { cartel.width = d.w; cartel.height = d.h; }
+      } else {
+        cartel = document.createElement("span");
+        cartel.className = "azar-cartel";
+      }
+      viejo.replaceWith(cartel);
+      enlace.querySelector(".azar-titulo").textContent = d.t;
+      enlace.querySelector(".azar-anio").textContent = d.a;
+      const m = enlace.querySelector(".manchas");
+      m.style.setProperty("--n", d.v);
+      m.setAttribute("aria-label", d.v + " de 5 manchas de sangre");
+      enlace.querySelector(".azar-extracto").textContent = d.e;
+    } catch (e) { /* si falla, se queda la del día */ }
+  };
+  const io = new IntersectionObserver((entradas) => {
+    if (entradas.some((e) => e.isIntersecting)) { io.disconnect(); elegir(); }
+  }, { rootMargin: "600px 0px" });
+  io.observe(zona);
+})();
