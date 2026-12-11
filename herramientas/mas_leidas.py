@@ -2,7 +2,7 @@
 
 Consulta en GoatCounter las páginas más vistas de los últimos 30 días y guarda en mas-leidas.json
 las fichas de películas, de más a menos vista, con la fecha de la consulta. build.py lo lee, muestra
-las cinco primeras y publica esas cinco (sin el número de visitas) en la web, en /mas-leidas.json.
+las seis primeras y publica esas seis (sin el número de visitas) en la web, en /mas-leidas.json.
 
 Si GoatCounter falla, se reutiliza la lista publicada en la web mientras tenga 7 días o menos;
 así un fallo pasajero no quita el bloque de la portada. Con más días, la portada sale sin el bloque.

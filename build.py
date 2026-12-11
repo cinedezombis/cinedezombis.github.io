@@ -183,7 +183,7 @@ if _leidas.exists():
     _datos_leidas = json.loads(_leidas.read_text(encoding="utf-8"))
     LEIDAS_FECHA = _datos_leidas["actualizada"]
     for _ruta in _datos_leidas["rutas"]:
-        if _ruta in _por_ruta and len(MAS_LEIDAS) < 5:
+        if _ruta in _por_ruta and len(MAS_LEIDAS) < 6:
             MAS_LEIDAS.append(_por_ruta[_ruta])
 
 DECADAS = []
@@ -604,7 +604,7 @@ def construir():
         ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     azar = random.Random(date.today().isoformat()).choice(PELICULAS) if PELICULAS else None
     escribir("index.html", "inicio.html", seccion="atlas", columnas=COLUMNAS, max_por_anio=MAX_POR_ANIO,
-             ultimas=ULTIMAS[:9], extracto=resumen(ULTIMAS[0]["cuerpo"], 240) if ULTIMAS else "",
+             ultimas=ULTIMAS[:7], extracto=resumen(ULTIMAS[0]["cuerpo"], 240) if ULTIMAS else "",
              corte=CORTE_GRAFICO, vistas=VISTAS, mas_leidas=MAS_LEIDAS,
              azar=azar, azar_extracto=resumen(azar["cuerpo"], 420, parrafos=2) if azar else "",
              titulo_pagina="Atlas del cine de zombis",
@@ -702,7 +702,7 @@ def construir():
              descripcion="", canonica="")
     escribir_mapa()
     if MAS_LEIDAS:
-        # Copia de las cinco de la portada, sin visitas: si GoatCounter falla, la próxima publicación la reutiliza
+        # Copia de las seis de la portada, sin visitas: si GoatCounter falla, la próxima publicación la reutiliza
         (SALIDA / "mas-leidas.json").write_text(json.dumps(
             {"actualizada": LEIDAS_FECHA, "rutas": [p["ruta"] for p in MAS_LEIDAS]}, ensure_ascii=False), encoding="utf-8")
     print(f"Web generada en {SALIDA.relative_to(RAIZ)}/: {len(PELICULAS)} películas.")
