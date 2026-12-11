@@ -647,7 +647,7 @@ p + .criterio { margin-top: 1.6rem; }
 }
 
 /* Portada: las más leídas del mes, discretas y al final */
-.leidas { padding-block: 1.5rem 3rem; }
+.leidas { padding-block: 1.5rem 2rem; }
 .leidas-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .5rem 1.5rem; }
 .leida { display: grid; grid-template-columns: 1.1rem 42px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: .6rem; row-gap: .15rem; color: inherit; text-decoration: none; align-items: start; }
 .leida-puesto { grid-row: span 2; font-family: var(--display); font-weight: 800; font-size: 2rem; line-height: .9; color: var(--gris-cifra); }
@@ -776,7 +776,18 @@ p + .criterio { margin-top: 1.6rem; }
 .lupa > summary::after { content: "Buscar"; }
 .lupa svg { width: 1.05rem; height: 1.05rem; stroke-width: 2.6; }
 .lupa > summary:hover, .lupa[open] > summary, .lupa[data-actual] > summary { color: var(--tinta); }
-.submenu-lista { font-family: var(--texto); font-weight: 400; font-size: .95rem; letter-spacing: 0; }
+/* Desplegable «Sobre el atlas», a juego con el menú: nombre en la letra del logotipo, una línea que dice
+   qué hay en cada página y la raya de sangre a la izquierda en la actual y al pasar por encima */
+.submenu-lista { min-width: 20rem; padding: .3rem 0; border-top: 3px solid var(--tinta); letter-spacing: 0; left: auto; right: 0; }
+.submenu-lista a { padding: .6rem 1rem .65rem 1.1rem; box-shadow: inset 0 0 0 var(--sangre); transition: box-shadow .15s ease; }
+.submenu-lista a:hover, .submenu-lista a[aria-current="page"] { box-shadow: inset 3px 0 0 var(--sangre); text-decoration: none; }
+.submenu-lista a:hover { background: var(--musgo); }
+.submenu-nombre { display: block; font-family: var(--display); font-weight: 700; font-size: 1.2rem; line-height: 1.1; color: var(--tinta); }
+.submenu-desc { display: block; margin-top: .2rem; font-family: var(--texto); font-weight: 400; font-size: .85rem; line-height: 1.35; color: var(--formol); }
+.submenu-lista li + li { border-top: 1px solid var(--liquen); }
+@media (prefers-reduced-motion: reduce) { .submenu-lista a { transition: none; } }
+/* En el móvil, el desplegable ocupa todo el ancho del menú */
+@media (max-width: 520px) { .submenu { position: static; } .submenu-lista { left: 0; right: 0; min-width: 0; } }
 @media (prefers-reduced-motion: reduce) { .menu > a, .submenu > summary, .lupa > summary { transition: none; } }
 /* En el móvil el menú cabe en una línea: letra algo menor y la lupa sin la palabra */
 @media (max-width: 520px) { .menu { font-size: 1.15rem; gap: .3rem 1.05rem; } .lupa > summary::after { content: none; } }

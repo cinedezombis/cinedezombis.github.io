@@ -2,6 +2,7 @@
 titulo: Películas descartadas
 ruta: /p/peliculas-descartadas.html
 menu: Películas descartadas
+menu_desc: Qué películas entran en el atlas, cuáles no y por qué.
 orden: 3
 lateral: indice
 ---

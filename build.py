@@ -288,7 +288,8 @@ VERSION = hashlib.sha1(b"".join((RAIZ / "estatico" / f).read_bytes() for f in ("
 PAGINAS = [leer(f) for f in sorted((RAIZ / "contenido" / "paginas").glob("*.md"))]
 PAGINAS_FIJAS |= {meta["ruta"] for meta, _ in PAGINAS}
 # Apartados de «Sobre el atlas»: las páginas con «menu» en la cabecera, en el orden que marca «orden».
-SOBRE = sorted(({"menu": m["menu"], "ruta": m["ruta"], "orden": m.get("orden", 99)} for m, _ in PAGINAS if m.get("menu")),
+SOBRE = sorted(({"menu": m["menu"], "desc": m.get("menu_desc"), "ruta": m["ruta"], "orden": m.get("orden", 99)}
+                for m, _ in PAGINAS if m.get("menu")),
                key=lambda x: x["orden"])
 comunes = {"config": CONFIG, "libro": LIBRO, "total": len(PELICULAS), "version": VERSION,
            "primera": PELICULAS[0], "anio_min": PELICULAS[0]["anio"], "anio_max": ANIO_MAX, "sobre": SOBRE}

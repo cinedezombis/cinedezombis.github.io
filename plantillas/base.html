@@ -41,7 +41,7 @@
     <details class="submenu"{% if seccion == 'sobre' %} data-actual{% endif %}>
       <summary>Sobre el atlas</summary>
       <ul class="submenu-lista">
-        {% for s in sobre %}<li><a href="{{ raiz }}{{ s.ruta.lstrip('/') }}"{% if ruta_actual == s.ruta %} aria-current="page"{% endif %}>{{ s.menu }}</a></li>
+        {% for s in sobre %}<li><a href="{{ raiz }}{{ s.ruta.lstrip('/') }}"{% if ruta_actual == s.ruta %} aria-current="page"{% endif %}><span class="submenu-nombre">{{ s.menu }}</span>{% if s.desc %}<span class="submenu-desc">{{ s.desc }}</span>{% endif %}</a></li>
         {% endfor %}
       </ul>
     </details>

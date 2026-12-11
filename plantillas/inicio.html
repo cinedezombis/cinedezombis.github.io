@@ -71,6 +71,16 @@
   </div>
 </section>
 
+{% if mas_leidas %}
+<section class="leidas" aria-labelledby="titulo-leidas">
+  <div class="seccion-cabecera"><h2 id="titulo-leidas" class="seccion-titulo">Las más leídas este mes</h2></div>
+  <ol class="leidas-lista">
+    {% for p in mas_leidas %}
+    <li><a class="leida" href="{{ raiz }}{{ p.ruta.lstrip('/') }}"><span class="leida-puesto" aria-hidden="true">{{ loop.index }}</span>{% if p.miniatura_webp %}<img class="leida-cartel" src="{{ raiz }}img/miniaturas/{{ p.miniatura_webp }}" alt="" width="42" height="63" loading="lazy" decoding="async">{% else %}<span class="leida-cartel"></span>{% endif %}<span class="leida-titulo">{{ p.titulo }}</span><span class="leida-anio">{{ p.anio }}</span></a></li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
 <section class="entradas" aria-labelledby="titulo-entradas">
   <div class="seccion-cabecera"><h2 id="titulo-entradas" class="seccion-titulo">Índices</h2></div>
   <ul class="entradas-lista">
@@ -122,16 +132,6 @@
     {% endfor %}
   </ul>
 </section>
-{% if mas_leidas %}
-<section class="leidas" aria-labelledby="titulo-leidas">
-  <div class="seccion-cabecera"><h2 id="titulo-leidas" class="seccion-titulo">Las más leídas este mes</h2></div>
-  <ol class="leidas-lista">
-    {% for p in mas_leidas %}
-    <li><a class="leida" href="{{ raiz }}{{ p.ruta.lstrip('/') }}"><span class="leida-puesto" aria-hidden="true">{{ loop.index }}</span>{% if p.miniatura_webp %}<img class="leida-cartel" src="{{ raiz }}img/miniaturas/{{ p.miniatura_webp }}" alt="" width="42" height="63" loading="lazy" decoding="async">{% else %}<span class="leida-cartel"></span>{% endif %}<span class="leida-titulo">{{ p.titulo }}</span><span class="leida-anio">{{ p.anio }}</span></a></li>
-    {% endfor %}
-  </ol>
-</section>
-{% endif %}
 {% if azar %}
 <section class="azar" aria-labelledby="titulo-azar" data-raiz="{{ raiz }}">
   <div class="seccion-cabecera"><h2 id="titulo-azar" class="seccion-titulo">Una al azar</h2></div>

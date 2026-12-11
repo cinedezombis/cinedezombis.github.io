@@ -2,6 +2,7 @@
 titulo: Sobre el atlas
 ruta: /p/los-zombis.html
 menu: Presentación
+menu_desc: Cómo nació el atlas y el libro de su primera etapa.
 orden: 1
 lateral: libro
 ---
