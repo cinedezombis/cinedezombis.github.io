@@ -388,7 +388,8 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 /* Últimas reseñas (portada) */
 .ultimas { padding-block: 1.5rem 2rem; }
 /* Títulos de las secciones de la portada: todos iguales, bajo una raya gruesa */
-.seccion-cabecera { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1.5rem; margin-bottom: 1rem; padding-top: 1.25rem; border-top: 3px solid var(--tinta); }
+/* Las líneas que separan los bloques de la portada van en rojo; la cabecera y el pie, en negro */
+.seccion-cabecera { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1.5rem; margin-bottom: 1rem; padding-top: 1.25rem; border-top: 3px solid var(--sangre); }
 .seccion-titulo { font-family: var(--display); font-weight: 700; font-size: 1.6rem; line-height: 1.1; margin: 0; color: var(--tinta); }
 .ultimas-canal { font-size: .9rem; color: var(--formol); margin: 0; }
 .ultimas-canal a { color: var(--formol); }
