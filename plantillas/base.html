@@ -65,7 +65,7 @@
   </div>
   <div class="pie-contacto">
     {% if config.correo %}<p>Contacto: {{ correo_html }}</p>{% endif %}
-    <p>Novedades {% if config.twitter %}en <a href="https://x.com/{{ config.twitter }}">X (Twitter)</a> y {% endif %}por <a href="{{ raiz }}feed.xml">RSS</a></p>
+    <p>Novedades {% if config.bluesky %}en <a href="https://bsky.app/profile/{{ config.bluesky }}">Bluesky</a> y {% endif %}por <a href="{{ raiz }}feed.xml">RSS</a></p>
   </div>
   <a class="arriba" href="#arriba" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 14l6-6 6 6"/></svg><span>Volver arriba</span></a>
 </footer>

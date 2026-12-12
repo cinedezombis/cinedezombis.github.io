@@ -15,7 +15,7 @@
 <section class="ultimas" aria-labelledby="titulo-ultimas">
   <div class="seccion-cabecera">
     <h2 id="titulo-ultimas" class="seccion-titulo">Últimas reseñas</h2>
-    <p class="ultimas-canal">Sigue las novedades {% if config.twitter %}en <a href="https://x.com/{{ config.twitter }}">X (Twitter)</a> o {% endif %}por <a href="{{ raiz }}feed.xml">RSS</a></p>
+    <p class="ultimas-canal">Sigue las novedades {% if config.bluesky %}en <a href="https://bsky.app/profile/{{ config.bluesky }}">Bluesky</a> o {% endif %}por <a href="{{ raiz }}feed.xml">RSS</a></p>
   </div>
   <ol class="ultimas-lista">
     {% for p in ultimas %}

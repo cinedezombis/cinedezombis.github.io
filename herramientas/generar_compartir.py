@@ -24,25 +24,24 @@ def paleta():
     return dict(re.findall(r"--([\w-]+):\s*(#[0-9a-fA-F]{6})", raiz))
 
 
-def simbolo_mancha():
-    base = (RAIZ / "plantillas" / "base.html").read_text(encoding="utf-8")
-    return re.search(r'<symbol id="mancha" viewBox="0 0 24 24">\s*(.*?)\s*</symbol>', base, re.S).group(1)
-
-
 def html(c):
     fuentes = (ESTATICO / "fuentes").as_uri()
+    logo = (ESTATICO / "img" / "logo.svg").as_uri()
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
-@font-face {{ font-family: "Big Shoulders Display"; font-weight: 800; src: url({fuentes}/big-shoulders-display-latin-800-normal.woff2); }}
 @font-face {{ font-family: "Literata"; font-weight: 200 900; src: url({fuentes}/literata-latin-wght-normal.woff2); }}
+@font-face {{ font-family: "Big Shoulders Display"; font-weight: 800; src: url({fuentes}/big-shoulders-display-latin-800-normal.woff2); }}
 html, body {{ margin: 0; }}
-.lienzo {{ position: relative; width: 1200px; height: 630px; overflow: hidden; background: {c['hueso']}; color: {c['tinta']}; }}
-.mancha {{ position: absolute; right: -120px; top: -90px; width: 640px; height: 640px; fill: {c['sangre']}; transform: rotate(14deg); }}
-.texto {{ position: absolute; left: 84px; bottom: 76px; right: 84px; }}
-h1 {{ font-family: "Big Shoulders Display"; font-weight: 800; font-size: 168px; line-height: .84; margin: 0 0 34px; max-width: 7.2ch; }}
-p {{ font-family: "Literata"; font-size: 34px; margin: 0; color: {c['formol']}; }}
+.lienzo {{ position: relative; width: 1200px; height: 630px; overflow: hidden; background: {c['hueso']}; color: {c['tinta']};
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }}
+.logo {{ width: 1000px; height: auto; }}
+.raya {{ width: 1000px; height: 4px; background: {c['sangre']}; margin: 46px 0 38px; }}
+.lema {{ font-family: "Literata"; font-size: 40px; line-height: 1.3; margin: 0 0 18px; }}
+.web {{ font-family: "Big Shoulders Display"; font-weight: 800; font-size: 46px; color: {c['sangre']}; margin: 0; }}
 </style></head><body><div class="lienzo">
-<svg class="mancha" viewBox="0 0 24 24" aria-hidden="true">{simbolo_mancha()}</svg>
-<div class="texto"><h1>Atlas del cine de zombis</h1><p>cinedezombis.github.io</p></div>
+<img class="logo" src="{logo}" alt="">
+<div class="raya"></div>
+<p class="lema">Desde 2012 comentando películas de muertos vivientes</p>
+<p class="web">cinedezombis.github.io</p>
 </div></body></html>"""
 
 
@@ -55,6 +54,7 @@ def main():
             pagina = navegador.new_page(viewport={"width": 1200, "height": 630})
             pagina.goto(pagina_html.as_uri())
             pagina.evaluate("document.fonts.ready")
+            pagina.wait_for_timeout(500)
             pagina.locator(".lienzo").screenshot(path=str(DESTINO))
             navegador.close()
     finally:

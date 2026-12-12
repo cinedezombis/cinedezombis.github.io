@@ -298,8 +298,9 @@ comunes = {"config": CONFIG, "libro": LIBRO, "total": len(PELICULAS), "version":
 URL = CONFIG.get("url", "").rstrip("/")
 AUTOR = "Miguel Ángel Gómez Ruiz"
 # Imagen por defecto al compartir una página (herramientas/generar_compartir.py)
-COMPARTIR = {"url": f"{URL}/img/compartir.png", "ancho": 1200, "alto": 630, "tarjeta": "summary_large_image",
-             "alt": "Atlas del cine de zombis: el título junto a una gran mancha de sangre"}
+# La versión en la dirección hace que las redes vuelvan a leer la imagen cuando cambia
+COMPARTIR = {"url": f"{URL}/img/compartir.png?v=" + hashlib.sha1((RAIZ / "estatico" / "img" / "compartir.png").read_bytes()).hexdigest()[:8], "ancho": 1200, "alto": 630, "tarjeta": "summary_large_image",
+             "alt": "Atlas del cine de zombis: el logotipo, con la O convertida en un globo terráqueo manchado de sangre"}
 MAPA = []  # (dirección, fecha de última modificación o None) de cada página, para sitemap.xml
 
 
@@ -609,8 +610,8 @@ def construir():
              azar=azar, azar_extracto=resumen(azar["cuerpo"], 420, parrafos=2) if azar else "",
              titulo_pagina="Atlas del cine de zombis",
              # Fija, sin cifras ni años: los buscadores la guardan durante semanas y así no se queda vieja
-             descripcion="Desde 2012 comentando películas de muertos vivientes: reseñas de cine de zombis ordenadas "
-                         "por año de estreno y valoradas de una a cinco manchas de sangre.",
+             descripcion="Desde 2012 comentando películas de muertos vivientes: reseñas de cine de zombis valoradas de "
+                         "una a cinco manchas de sangre y ordenadas por año, país, género y origen del zombi.",
              lastmod=ultima_fecha,
              jsonld=json_ld({"@context": "https://schema.org", "@type": "WebSite", "name": "Atlas del cine de zombis",
                              "url": f"{URL}/", "inLanguage": "es", "author": {"@type": "Person", "name": AUTOR},

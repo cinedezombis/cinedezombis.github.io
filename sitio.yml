@@ -18,8 +18,8 @@ libro_doi: "10.5281/zenodo.24590776"
 # Déjalo vacío ("") para desactivar el contador.
 goatcounter: "cinedezombis"
 
-# Cuenta del atlas en X (Twitter), sin la arroba. Vacío ("") para no mostrar el enlace.
-twitter: "ZombisBlog"
+# Cuenta del atlas en Bluesky, sin la arroba. Vacío ("") para no mostrar el enlace.
+bluesky: "cinedezombis.github.io"
 
 # Verificación de Google Search Console (propiedad «Prefijo de la URL»). Debe quedarse puesta:
 # si se quita, Search Console deja de considerar verificada la web. Vacío ("") para no añadirla.
