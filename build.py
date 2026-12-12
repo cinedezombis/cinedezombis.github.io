@@ -298,8 +298,10 @@ comunes = {"config": CONFIG, "libro": LIBRO, "total": len(PELICULAS), "version":
 URL = CONFIG.get("url", "").rstrip("/")
 AUTOR = "Miguel Ángel Gómez Ruiz"
 # Imagen por defecto al compartir una página (herramientas/generar_compartir.py)
-# La versión en la dirección hace que las redes vuelvan a leer la imagen cuando cambia
-COMPARTIR = {"url": f"{URL}/img/compartir.png?v=" + hashlib.sha1((RAIZ / "estatico" / "img" / "compartir.png").read_bytes()).hexdigest()[:8], "ancho": 1200, "alto": 630, "tarjeta": "summary_large_image",
+# El nombre lleva la huella de la imagen (compartir-xxxxxxxx.png): así las redes y WhatsApp la vuelven a leer
+# cuando cambia, sin depender de un «?v=» en la dirección, que algunos lectores de enlaces ignoran o rechazan
+COMPARTIR_ARCHIVO = "compartir-" + hashlib.sha1((RAIZ / "estatico" / "img" / "compartir.png").read_bytes()).hexdigest()[:8] + ".png"
+COMPARTIR = {"url": f"{URL}/img/{COMPARTIR_ARCHIVO}", "ancho": 1200, "alto": 630, "tarjeta": "summary_large_image",
              "alt": "Atlas del cine de zombis: el logotipo, con la O convertida en un globo terráqueo manchado de sangre"}
 MAPA = []  # (dirección, fecha de última modificación o None) de cada página, para sitemap.xml
 
@@ -702,6 +704,7 @@ def construir():
     escribir("404.html", "404.html", seccion="", titulo_pagina="Página no encontrada. Atlas del cine de zombis",
              descripcion="", canonica="")
     escribir_mapa()
+    shutil.copyfile(RAIZ / "estatico" / "img" / "compartir.png", SALIDA / "img" / COMPARTIR_ARCHIVO)
     if MAS_LEIDAS:
         # Copia de las seis de la portada, sin visitas: si GoatCounter falla, la próxima publicación la reutiliza
         (SALIDA / "mas-leidas.json").write_text(json.dumps(
