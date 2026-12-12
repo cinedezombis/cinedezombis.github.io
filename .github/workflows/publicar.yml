@@ -41,6 +41,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          # Incluye .well-known/atproto-did, que verifica la cuenta de Bluesky @cinedezombis.github.io
+          include-hidden-files: true
 
   publicar:
     needs: construir
