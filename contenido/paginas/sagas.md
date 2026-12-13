@@ -27,6 +27,13 @@ En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las 
 - [(1941) El rey de los zombies](zb:/2012/04/1941-el-rey-de-los-zombies.html)
 - [(1943) Revenge of the zombies](zb:/2012/04/1943-revenge-of-zombies.html)
 
+## Dr. Satán - Saga
+
+*El doctor Plutarco Arozamena, científico, hechicero y servidor del diablo, protagonizó dos películas del terror mexicano de los sesenta, ambas con Joaquín Cordero en el papel. "[Dr. Satán](zb:/peliculas/1966-dr-satan.html)", en blanco y negro, mezcla con poca fortuna el cine policíaco y el terror sobrenatural en una historia seria y algo lenta. Su secuela, "[Dr. Satán y la magia negra](zb:/2014/10/1968-dr-satan-y-la-magia-negra.html)", ya en color y con otro director, enfrenta al doctor con un brujo vampiro en un disparate cutre pero entretenido. En las dos, el doctor levanta a sus zombis con una inyección y la ayuda del diablo.*
+
+- [(1966) Dr. Satán](zb:/peliculas/1966-dr-satan.html)
+- [(1968) Dr. Satán y la magia negra](zb:/2014/10/1968-dr-satan-y-la-magia-negra.html)
+
 ## La saga de los muertos de George A. Romero - Saga
 
 *Las seis películas de muertos vivientes dirigidas por George A. Romero, el padre del zombi moderno. Las cuatro primeras, estrenadas entre 1968 y 2005, forman una tetralogía en la que los zombis van evolucionando de una película a otra sin perder nunca la crítica social, y son imprescindibles para cualquier aficionado. Con "[El diario de los muertos](zb:/2012/05/2007-el-diario-de-los-muertos.html)" Romero abrió en 2007 una nueva etapa, de menor calado, que continuó con "[La resistencia de los muertos](zb:/2012/05/2010-la-resistencia-de-los-muertos.html)", su última película. Romero aparece además en este atlas como director del episodio "[El día del padre](zb:/2012/08/1982-creepshow-el-dia-del-padre.html)" de Creepshow (1982) y de uno de los dos relatos de "[Los ojos del diablo](zb:/2014/09/1990-los-ojos-del-diablo.html)" (1990), y como guionista del [remake de 1990](zb:/2012/04/1990-la-noche-de-los-muertos-vivientes.html) de "La noche de los muertos vivientes".*
