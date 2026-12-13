@@ -648,6 +648,16 @@ def construir():
                  titulo_pagina=f"{meta['titulo']}. Atlas del cine de zombis",
                  descripcion=meta.get("descripcion") or resumen(cuerpo))
 
+    # Fichas retiradas del atlas: su dirección antigua lleva a las descartadas (ver contenido/retiradas.yml)
+    from html import escape as esc
+    for r in yaml.safe_load((RAIZ / "contenido" / "retiradas.yml").read_text(encoding="utf-8")) or []:
+        raiz_r = prefijo(r["ruta"])
+        texto = (f'<p>{esc(r["motivo"])}</p><p><a href="{raiz_r}p/peliculas-descartadas.html#descartes-{r["grupo"]}">'
+                 f'Ver las películas descartadas</a> o volver a la <a href="{raiz_r or "./"}">portada del atlas</a>.</p>')
+        escribir(r["ruta"], "pagina.html", canonica="", noindex=True, seccion="sobre", ruta_actual=None,
+                 meta={"titulo": f'{r["titulo"]} ya no está en el atlas'}, texto=texto, lateral=None, apartados=None,
+                 titulo_pagina=f'{r["titulo"]}: película descartada. Atlas del cine de zombis', descripcion=r["motivo"])
+
     total = len(PELICULAS)
     por_anio = [{"id": f"d{d['decada']}", "nombre": d["decada"], "antes": "Años ", "peliculas": d["peliculas"]}
                 for d in DECADAS if d["peliculas"]]

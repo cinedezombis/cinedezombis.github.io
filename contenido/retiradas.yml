@@ -1,0 +1,13 @@
+# Películas que estuvieron en el atlas y se han descartado después. Su dirección antigua sigue existiendo,
+# con un aviso que lleva a las películas descartadas, para que no se rompan los enlaces que haya fuera;
+# esos avisos no salen en el sitemap y piden a los buscadores que no los indexen.
+#   ruta:   dirección que tenía la ficha
+#   titulo: título de la película
+#   grupo:  criterio de descarte (el mismo código que en descartadas.yml), para enlazar a su apartado
+#   motivo: por qué se descartó, en una o dos frases
+- ruta: /2012/03/2009-zombieland.html
+  titulo: Bienvenidos a Zombieland
+  grupo: infectados
+  motivo: >-
+    Sus creadores han explicado que sus zombis son personas vivas infectadas por un virus, no muertos que vuelven
+    a la vida. Por eso la película ha pasado a las descartadas, junto con su segunda parte, por el criterio «Infectados».

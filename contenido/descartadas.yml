@@ -77,6 +77,10 @@
   original: Doghouse
   anio: 2009
 - grupo: infectados
+  titulo: Bienvenidos a Zombieland
+  original: Zombieland
+  anio: 2009
+- grupo: infectados
   titulo: Siege of the Dead
   original: Rammbock
   anio: 2010
@@ -128,6 +132,10 @@
   titulo: Patient Zero
   original: Patient Zero
   anio: 2018
+- grupo: infectados
+  titulo: 'Zombieland: Mata y remata'
+  original: 'Zombieland: Double Tap'
+  anio: 2019
 - grupo: infectados
   titulo: Brain Freeze
   original: Brain Freeze

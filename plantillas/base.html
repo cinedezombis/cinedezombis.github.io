@@ -7,6 +7,7 @@
 {% if config.google_verificacion %}<meta name="google-site-verification" content="{{ config.google_verificacion }}">{% endif %}
 <title>{{ titulo_pagina }}</title>
 {% if descripcion %}<meta name="description" content="{{ descripcion }}">{% endif %}
+{% if noindex %}<meta name="robots" content="noindex">{% endif %}
 {% if canonica %}<link rel="canonical" href="{{ canonica }}">{% endif %}
 <meta property="og:title" content="{{ titulo_pagina }}">
 <meta property="og:site_name" content="Atlas del cine de zombis">
