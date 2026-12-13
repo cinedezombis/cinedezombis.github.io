@@ -130,7 +130,7 @@ def main():
     else:
         SALIDA.write_text(json.dumps({"actualizada": hoy.isoformat(), "rutas": rutas}, ensure_ascii=False, indent=1),
                           encoding="utf-8")
-        print(f"Más leídas: {len(rutas)} fichas con visitas en los últimos {DIAS} días.")
+        print(f"Más leídas: {len(rutas)} fichas entre las 100 páginas más visitadas de los últimos {DIAS} días.")
         return
 
     # GoatCounter ha fallado: se reutiliza la lista publicada si es reciente
