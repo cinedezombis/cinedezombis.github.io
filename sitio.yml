@@ -21,6 +21,10 @@ goatcounter: "cinedezombis"
 # Cuenta del atlas en Bluesky, sin la arroba. Vacío ("") para no mostrar el enlace.
 bluesky: "cinedezombis.github.io"
 
+# Canal del atlas en YouTube, con la arroba. Vacío ("") para no mostrar el enlace.
+# Los episodios de «Novedades de la semana» se apuntan en contenido/youtube.yml.
+youtube: "@cinedezombis"
+
 # Verificación de Google Search Console (propiedad «Prefijo de la URL»). Debe quedarse puesta:
 # si se quita, Search Console deja de considerar verificada la web. Vacío ("") para no añadirla.
 google_verificacion: "utno5owQU-NdUkeZAnVNejF8fEyh2ieWE8lT16rH0xI"

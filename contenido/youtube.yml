@@ -1,0 +1,29 @@
+# Episodios de «Novedades de la semana» en el canal del atlas en YouTube (sitio.yml → youtube).
+# Cada ficha comentada en un episodio enlaza desde su lateral al momento del vídeo en que empieza su comentario,
+# y la portada muestra el último episodio con su miniatura (estatico/img/youtube/<numero>.webp, 640×360).
+#
+# - numero: número del episodio
+#   video: código del vídeo de YouTube (lo que va tras youtu.be/)
+#   fichas: nombre del archivo de cada ficha (sin .md) y segundo del vídeo en que empieza su comentario,
+#           en el orden del episodio (son los capítulos de la descripción)
+
+- numero: 1
+  video: 3jvU6AEUWoo
+  fichas:
+    2016-train-to-busan: 32
+    1956-el-hombre-indestructible: 98
+    1974-kung-fu-contra-los-siete-vampiros-de-oro: 172
+    1973-una-virgen-entre-los-muertos-vivientes: 242
+    2019-cementerio-de-animales-remake: 326
+    2023-cementerio-de-animales-los-origenes: 402
+    1961-hercules-en-el-centro-de-la-tierra: 466
+
+- numero: 2
+  video: DaHK1hdK9EU
+  fichas:
+    2022-malnazidos: 30
+    2024-descansa-en-paz: 116
+    1974-the-house-on-skull-mountain: 202
+    2024-de-naturaleza-violenta: 275
+    2019-little-monsters: 345
+    1963-un-trio-de-terror: 415

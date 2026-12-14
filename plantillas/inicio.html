@@ -15,7 +15,6 @@
 <section class="ultimas" aria-labelledby="titulo-ultimas">
   <div class="seccion-cabecera">
     <h2 id="titulo-ultimas" class="seccion-titulo">Últimas reseñas</h2>
-    <p class="ultimas-canal">Sigue las novedades {% if config.bluesky %}en <a href="https://bsky.app/profile/{{ config.bluesky }}">Bluesky</a> o {% endif %}por <a href="{{ raiz }}feed.xml">RSS</a></p>
   </div>
   <ol class="ultimas-lista">
     {% for p in ultimas %}
@@ -43,6 +42,18 @@
     {% endif %}
     {% endfor %}
   </ol>
+</section>
+{% endif %}
+
+{% if episodio %}
+<section class="video" aria-labelledby="titulo-video">
+  <div class="seccion-cabecera"><h2 id="titulo-video" class="seccion-titulo">En YouTube</h2></div>
+  <a class="video-enlace" href="{{ episodio.url }}">
+    <img class="video-miniatura" src="{{ raiz }}img/youtube/{{ episodio.numero }}.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+    <span class="video-titulo">Novedades de la semana #{{ episodio.numero }}</span>
+    <span class="video-desc">Las reseñas de la semana, comentadas con mi voz y sin spoilers: {% for p in episodio.peliculas %}{{ p.titulo }}{% if loop.revindex == 2 %} y {% elif not loop.last %}, {% endif %}{% endfor %}.</span>
+    <span class="video-ver">Ver en YouTube</span>
+  </a>
 </section>
 {% endif %}
 

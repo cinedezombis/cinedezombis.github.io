@@ -12,6 +12,7 @@ Dirección: https://cinedezombis.github.io
 | `contenido/paginas/` | Las páginas de «Sobre el atlas» (`sobre.md`, `cine.md` y `descartadas.md`) y «Sagas y remakes». Las que llevan `menu` y `orden` en la cabecera forman el desplegable «Sobre el atlas», en ese orden. `lateral` decide qué va en la columna derecha: `indice` (índice «En esta página»), `carteles` (los carteles de cada saga) o `libro` (la cubierta y las descargas del libro). |
 | `contenido/descartadas.yml` | Las películas revisadas que no entran en el atlas, con el criterio que las deja fuera. |
 | `contenido/retiradas.yml` | Las películas que tuvieron ficha y se descartaron después: su dirección antigua muestra un aviso. |
+| `contenido/youtube.yml` | Los episodios de «Novedades de la semana» en YouTube: cada ficha comentada enlaza al momento de su comentario y la portada muestra el último episodio. |
 | `estatico/` | Carteles, miniaturas, tipografías, estilos, scripts y el libro ya generado. |
 | `plantillas/` | El diseño de cada tipo de página. |
 | `build.py` | Genera la web en la carpeta `_site/`. |
@@ -84,6 +85,10 @@ Las películas revisadas que no cumplen los criterios del atlas están en `conte
 `grupo` es el criterio: `infectados`, `posesiones`, `fantasmas`, `hipnotizados`, `animales`, `mutantes`, `sin-muertos`, `esqueletos`, `cortos`, `documentales`, `animacion` o `musicales`. `titulo` es el título en España y `original`, el original; si coinciden, el original no se muestra. Las definiciones de los criterios están en `contenido/paginas/descartadas.md`; cada criterio lleva debajo de su párrafo la marca `<!-- descartes:nombre -->`, que es el nombre que se usa en `grupo`.
 
 Si una película que ya tenía ficha se descarta después, se borran su ficha y su cartel, se añade a `contenido/descartadas.yml` y se apunta en `contenido/retiradas.yml` con la dirección que tenía (`ruta`), su `titulo`, el `grupo` del criterio y el `motivo`. Así su dirección antigua sigue existiendo, con un aviso y un enlace al criterio en la página de descartadas, y los enlaces de fuera no se rompen; esos avisos no salen en el sitemap y llevan `noindex`. Conviene buscar también las menciones a la película en otras reseñas (`grep -rn "<ruta>" contenido/peliculas`): los enlaces `zb:` a una ficha que ya no existe se quedan en texto plano.
+
+## Episodios de YouTube
+
+Cada episodio de «Novedades de la semana» se apunta en `contenido/youtube.yml` con su número, el código del vídeo (lo que va tras `youtu.be/`) y, por cada ficha comentada, el segundo en que empieza su comentario (son los capítulos de la descripción). Su miniatura va en `estatico/img/youtube/<número>.webp`, a 640 × 360. La compilación se detiene si falta la miniatura o si una ficha no existe. El canal se indica en `sitio.yml` (`youtube`); si se deja vacío, desaparecen los enlaces del pie, de la portada y de las fichas.
 
 ## Probar la web en local
 

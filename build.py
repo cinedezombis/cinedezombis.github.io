@@ -10,6 +10,7 @@ import json
 import random
 import re
 import shutil
+import sys
 import unicodedata
 from datetime import date
 from pathlib import Path
@@ -143,6 +144,21 @@ for archivo in sorted((RAIZ / "contenido" / "peliculas").glob("*.md")):
     PELICULAS.append(meta)
 
 PELICULAS.sort(key=lambda p: (p["anio"], p["orden"]))
+
+# Episodios de «Novedades de la semana» en YouTube: cada ficha comentada enlaza al momento de su comentario
+EPISODIOS = yaml.safe_load((RAIZ / "contenido" / "youtube.yml").read_text(encoding="utf-8")) or []
+_por_id = {p["id"]: p for p in PELICULAS}
+for ep in EPISODIOS:
+    ep["url"] = f"https://youtu.be/{ep['video']}"
+    ep["peliculas"] = []
+    for ficha, segundo in ep["fichas"].items():
+        if ficha not in _por_id:
+            sys.exit(f"youtube.yml: el episodio {ep['numero']} cita «{ficha}», que no es ninguna ficha")
+        _por_id[ficha]["comentario_video"] = {"url": f"{ep['url']}?t={int(segundo)}", "episodio": ep["numero"]}
+        ep["peliculas"].append(_por_id[ficha])
+    if not (RAIZ / "estatico" / "img" / "youtube" / f"{ep['numero']}.webp").exists():
+        sys.exit(f"youtube.yml: falta la miniatura estatico/img/youtube/{ep['numero']}.webp")
+ULTIMO_EPISODIO = max(EPISODIOS, key=lambda e: e["numero"]) if EPISODIOS else None
 RUTAS = {p["ruta"] for p in PELICULAS}
 for i, p in enumerate(PELICULAS):
     p["anterior"] = PELICULAS[i - 1] if i > 0 else None
@@ -291,7 +307,10 @@ PAGINAS_FIJAS |= {meta["ruta"] for meta, _ in PAGINAS}
 SOBRE = sorted(({"menu": m["menu"], "desc": m.get("menu_desc"), "ruta": m["ruta"], "orden": m.get("orden", 99)}
                 for m, _ in PAGINAS if m.get("menu")),
                key=lambda x: x["orden"])
-comunes = {"config": CONFIG, "libro": LIBRO, "total": len(PELICULAS), "version": VERSION,
+# Dónde seguir las novedades además del RSS (pie y portada)
+CANALES = ([{"nombre": "Bluesky", "icono": "bluesky", "url": f"https://bsky.app/profile/{CONFIG['bluesky']}"}] if CONFIG.get("bluesky") else []) + \
+          ([{"nombre": "YouTube", "icono": "youtube", "url": f"https://www.youtube.com/{CONFIG['youtube']}"}] if CONFIG.get("youtube") else [])
+comunes = {"canales": CANALES, "config": CONFIG, "libro": LIBRO, "total": len(PELICULAS), "version": VERSION,
            "primera": PELICULAS[0], "anio_min": PELICULAS[0]["anio"], "anio_max": ANIO_MAX, "sobre": SOBRE}
 
 
@@ -608,6 +627,7 @@ def construir():
     azar = random.Random(date.today().isoformat()).choice(PELICULAS) if PELICULAS else None
     escribir("index.html", "inicio.html", seccion="atlas", columnas=COLUMNAS, max_por_anio=MAX_POR_ANIO,
              ultimas=ULTIMAS[:7], extracto=resumen(ULTIMAS[0]["cuerpo"], 240) if ULTIMAS else "",
+             episodio=ULTIMO_EPISODIO if CONFIG.get("youtube") else None,
              corte=CORTE_GRAFICO, vistas=VISTAS, mas_leidas=MAS_LEIDAS,
              azar=azar, azar_extracto=resumen(azar["cuerpo"], 420, parrafos=2) if azar else "",
              titulo_pagina="Atlas del cine de zombis",
@@ -617,6 +637,7 @@ def construir():
              lastmod=ultima_fecha,
              jsonld=json_ld({"@context": "https://schema.org", "@type": "WebSite", "name": "Atlas del cine de zombis",
                              "url": f"{URL}/", "inLanguage": "es", "author": {"@type": "Person", "name": AUTOR},
+                             "sameAs": [c["url"] for c in CANALES],
                              "potentialAction": {"@type": "SearchAction",
                                                  "target": {"@type": "EntryPoint", "urlTemplate": f"{URL}/p/buscar.html?q={{search_term_string}}"},
                                                  "query-input": "required name=search_term_string"}}))
