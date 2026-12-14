@@ -451,9 +451,9 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 .pie p { margin: 0 0 .4rem; }
 .pie-contacto { text-align: right; }
 /* Bluesky, YouTube y RSS: solo iconos (el nombre va oculto para los lectores de pantalla y en el título) */
-.pie-redes { display: flex; justify-content: flex-end; gap: .35rem; margin: .3rem -.45rem 0 0; }
-.pie-red { display: inline-flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; color: var(--formol); }
-.pie-red svg { width: 1.35rem; height: 1.35rem; fill: currentColor; }
+.pie-redes { display: flex; justify-content: flex-end; gap: .5rem; margin: .4rem -.5rem 0 0; }
+.pie-red { display: inline-flex; align-items: center; justify-content: center; width: 2.9rem; height: 2.9rem; color: var(--formol); }
+.pie-red svg { width: 1.9rem; height: 1.9rem; fill: currentColor; }
 .pie-red:hover { color: var(--sangre); }
 @media (forced-colors: active) { .pie-red svg { fill: LinkText; } }
 .cita-libro { border-left: 3px solid var(--sangre); padding: .2rem 0 .2rem 1rem; color: var(--formol); scroll-margin-top: 1.5rem; }
@@ -465,7 +465,7 @@ main { position: relative; z-index: 0; overflow-x: clip; }
   body { font-size: 1.0625rem; }
   .pie { grid-template-columns: 1fr; }
   .pie-contacto { text-align: left; }
-  .pie-redes { justify-content: flex-start; margin: .3rem 0 0 -.45rem; }
+  .pie-redes { justify-content: flex-start; margin: .4rem 0 0 -.5rem; }
   .filtros { grid-template-columns: 1fr; }
   .grafico-marco { --hueco: 1px; --celda-w: calc((100vw - 2 * var(--margen)) / var(--columnas) - 1px); --celda-h: 6px; overflow-x: visible; }
   @supports (width: 1cqw) { .grafico-marco { --celda-w: calc(100cqw / var(--columnas) - 1px); } }
