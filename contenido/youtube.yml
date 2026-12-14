@@ -4,11 +4,13 @@
 #
 # - numero: número del episodio
 #   video: código del vídeo de YouTube (lo que va tras youtu.be/)
+#   semana: primer y último día de la semana de reseñas que comenta (AAAA-MM-DD)
 #   fichas: nombre del archivo de cada ficha (sin .md) y segundo del vídeo en que empieza su comentario,
 #           en el orden del episodio (son los capítulos de la descripción)
 
 - numero: 1
   video: 3jvU6AEUWoo
+  semana: [2026-11-29, 2026-12-05]
   fichas:
     2016-train-to-busan: 32
     1956-el-hombre-indestructible: 98
@@ -20,6 +22,7 @@
 
 - numero: 2
   video: DaHK1hdK9EU
+  semana: [2026-12-06, 2026-12-12]
   fichas:
     2022-malnazidos: 30
     2024-descansa-en-paz: 116

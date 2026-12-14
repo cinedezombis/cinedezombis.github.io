@@ -52,6 +52,16 @@ def fecha_larga(iso):
     return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
 
 
+def semana_texto(desde, hasta):
+    """«del 6 al 12 de diciembre de 2026», «del 29 de noviembre al 5 de diciembre de 2026»…"""
+    d, h = date.fromisoformat(str(desde)), date.fromisoformat(str(hasta))
+    if d.year != h.year:
+        return f"del {fecha_larga(d)} al {fecha_larga(h)}"
+    if d.month != h.month:
+        return f"del {d.day} de {MESES[d.month - 1]} al {fecha_larga(h)}"
+    return f"del {d.day} al {fecha_larga(h)}"
+
+
 MESES_CORTOS = ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sept.", "oct.", "nov.", "dic."]
 
 
@@ -150,6 +160,7 @@ EPISODIOS = yaml.safe_load((RAIZ / "contenido" / "youtube.yml").read_text(encodi
 _por_id = {p["id"]: p for p in PELICULAS}
 for ep in EPISODIOS:
     ep["url"] = f"https://youtu.be/{ep['video']}"
+    ep["semana_texto"] = semana_texto(*ep["semana"])
     ep["peliculas"] = []
     for ficha, segundo in ep["fichas"].items():
         if ficha not in _por_id:

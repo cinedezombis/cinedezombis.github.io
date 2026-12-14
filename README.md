@@ -88,7 +88,7 @@ Si una película que ya tenía ficha se descarta después, se borran su ficha y 
 
 ## Episodios de YouTube
 
-Cada episodio de «Novedades de la semana» se apunta en `contenido/youtube.yml` con su número, el código del vídeo (lo que va tras `youtu.be/`) y, por cada ficha comentada, el segundo en que empieza su comentario (son los capítulos de la descripción). Su miniatura va en `estatico/img/youtube/<número>.webp`, a 640 × 360. La compilación se detiene si falta la miniatura o si una ficha no existe. El canal se indica en `sitio.yml` (`youtube`); si se deja vacío, desaparecen los enlaces del pie, de la portada y de las fichas.
+Cada episodio de «Novedades de la semana» se apunta en `contenido/youtube.yml` con su número, el código del vídeo (lo que va tras `youtu.be/`), el primer y el último día de la semana que comenta (salen en la portada) y, por cada ficha comentada, el segundo en que empieza su comentario (son los capítulos de la descripción). Su miniatura va en `estatico/img/youtube/<número>.webp`, a 640 × 360. La compilación se detiene si falta la miniatura o si una ficha no existe. El canal se indica en `sitio.yml` (`youtube`); si se deja vacío, desaparecen los enlaces del pie, de la portada y de las fichas.
 
 ## Probar la web en local
 
