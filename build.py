@@ -319,7 +319,8 @@ SOBRE = sorted(({"menu": m["menu"], "desc": m.get("menu_desc"), "ruta": m["ruta"
                 for m, _ in PAGINAS if m.get("menu")),
                key=lambda x: x["orden"])
 # Dónde seguir las novedades además del RSS (pie y portada)
-CANALES = ([{"nombre": "Bluesky", "icono": "bluesky", "url": f"https://bsky.app/profile/{CONFIG['bluesky']}"}] if CONFIG.get("bluesky") else []) + \
+CANALES = ([{"nombre": "X", "icono": "x", "url": f"https://x.com/{CONFIG['x']}"}] if CONFIG.get("x") else []) + \
+          ([{"nombre": "Bluesky", "icono": "bluesky", "url": f"https://bsky.app/profile/{CONFIG['bluesky']}"}] if CONFIG.get("bluesky") else []) + \
           ([{"nombre": "YouTube", "icono": "youtube", "url": f"https://www.youtube.com/{CONFIG['youtube']}"}] if CONFIG.get("youtube") else [])
 comunes = {"canales": CANALES, "config": CONFIG, "libro": LIBRO, "total": len(PELICULAS), "version": VERSION,
            "primera": PELICULAS[0], "anio_min": PELICULAS[0]["anio"], "anio_max": ANIO_MAX, "sobre": SOBRE}

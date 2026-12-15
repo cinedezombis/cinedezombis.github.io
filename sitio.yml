@@ -25,6 +25,9 @@ bluesky: "cinedezombis.github.io"
 # Los episodios de «Novedades de la semana» se apuntan en contenido/youtube.yml.
 youtube: "@cinedezombis"
 
+# Cuenta del atlas en X, sin la arroba. Vacío ("") para no mostrar el enlace.
+x: "cinedezombis"
+
 # Verificación de Google Search Console (propiedad «Prefijo de la URL»). Debe quedarse puesta:
 # si se quita, Search Console deja de considerar verificada la web. Vacío ("") para no añadirla.
 google_verificacion: "utno5owQU-NdUkeZAnVNejF8fEyh2ieWE8lT16rH0xI"
