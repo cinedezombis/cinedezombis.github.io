@@ -4,7 +4,9 @@
 <article class="ficha">
   <header class="ficha-cabecera">
     <p class="ficha-anio"><a href="{{ raiz }}p/indices.html#d{{ p.decada }}" aria-label="Año {{ p.anio }}: ver su década en los índices">{{ p.anio }}</a></p>
-    <h1 class="ficha-titulo">{{ p.titulo }}</h1>
+    {# Si el título lleva subtítulo («Resident Evil: El capítulo final»), este no se parte: la línea se corta tras los dos puntos #}
+    {% set partes = p.titulo.split(': ', 1) %}
+    <h1 class="ficha-titulo">{% if partes|length == 2 %}<span class="ficha-titulo-parte">{{ partes[0] }}:</span> <span class="ficha-titulo-parte">{{ partes[1] }}</span>{% else %}{{ p.titulo }}{% endif %}</h1>
     <p class="ficha-nota">{{ manchas(p.valoracion, 'grande') }}<span>{{ p.valoracion }} de 5</span></p>
   </header>
   <div class="ficha-cuerpo">

@@ -195,7 +195,7 @@ cite { font-style: italic; }
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
 }
 .manchas::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--n) * (var(--t) + var(--g))); background: var(--sangre); }
-.manchas.grande { --t: 1.75rem; }
+.manchas.grande { --t: 2.6rem; --g: 3px; }
 @media (forced-colors: active) { .manchas { forced-color-adjust: none; } }
 
 /* Portada */
@@ -334,9 +334,11 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 .ficha-anio a:hover { color: var(--formol); }
 .ficha-titulo {
   font-family: var(--display); font-weight: 800; font-size: clamp(2.4rem, 6.5vw, 4.9rem);
-  line-height: .92; margin: .35rem 0 1.1rem; max-width: 20ch; text-wrap: balance;
+  line-height: .92; margin: .35rem 0 1.25rem; max-width: 30ch; text-wrap: balance;
 }
-.ficha-nota { margin: 0; display: flex; align-items: center; gap: .8rem; color: var(--formol); font-size: 1rem; }
+/* Título con subtítulo: si no cabe en una línea, se corta tras los dos puntos */
+.ficha-titulo-parte { display: inline-block; }
+.ficha-nota { margin: 0; display: flex; align-items: center; gap: 1rem; color: var(--formol); font-size: 1.2rem; }
 .ficha-cuerpo {
   display: grid; grid-template-columns: minmax(0, var(--medida)) minmax(11rem, 17rem);
   gap: 2rem 4rem; align-items: start;
