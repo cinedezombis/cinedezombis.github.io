@@ -371,7 +371,7 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 .ficha-nav-sig { text-align: right; grid-column: 2; }
 
 /* Texto largo */
-.prosa p { margin: 0 0 1.05em; hyphens: auto; -webkit-hyphens: auto; }
+.prosa p { margin: 0 0 1.05em; }
 .prosa h2 { font-family: var(--display); font-weight: 800; font-size: 2.3rem; line-height: 1; margin: 2.4rem 0 .9rem; }
 .prosa h3 { font-family: var(--display); font-weight: 700; font-size: 1.6rem; line-height: 1.05; margin: 1.8rem 0 .6rem; }
 .prosa strong { font-weight: 650; }
@@ -721,7 +721,7 @@ p + .criterio { margin-top: 1.6rem; }
 @media (min-width: 761px) { .portada-mancha { display: none; } }
 
 /* Índices por país, género y origen: el nombre del grupo es texto, no una cifra */
-.indices--nombres .decada-num { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: .95; color: var(--tinta); hyphens: auto; }
+.indices--nombres .decada-num { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: .95; color: var(--tinta); }
 .indices--nombres .saltos { font-size: 1.15rem; gap: .2rem .9rem; }
 @media (max-width: 760px) { .indices--nombres .decada-num { font-size: 2.2rem; } }
 
