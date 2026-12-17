@@ -51,8 +51,26 @@
   </footer>
   {% endif %}
   <nav class="ficha-nav" aria-label="Película anterior y siguiente">
-    {% if p.anterior %}<a class="ficha-nav-ant" rel="prev" href="{{ raiz }}{{ p.anterior.ruta.lstrip('/') }}"><span>Anterior</span>{{ p.anterior.titulo }} ({{ p.anterior.anio }})</a>{% else %}<span></span>{% endif %}
-    {% if p.siguiente %}<a class="ficha-nav-sig" rel="next" href="{{ raiz }}{{ p.siguiente.ruta.lstrip('/') }}"><span>Siguiente</span>{{ p.siguiente.titulo }} ({{ p.siguiente.anio }})</a>{% endif %}
+    {% if p.anterior %}<a class="ficha-nav-ant" rel="prev" href="{{ raiz }}{{ p.anterior.ruta.lstrip('/') }}"><span class="ficha-nav-flecha" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></span><span class="ficha-nav-texto"><span class="ficha-nav-etiqueta">Anterior</span>{{ p.anterior.titulo }} ({{ p.anterior.anio }})</span></a>{% else %}<span></span>{% endif %}
+    {% if p.siguiente %}<a class="ficha-nav-sig" rel="next" href="{{ raiz }}{{ p.siguiente.ruta.lstrip('/') }}"><span class="ficha-nav-texto"><span class="ficha-nav-etiqueta">Siguiente</span>{{ p.siguiente.titulo }} ({{ p.siguiente.anio }})</span><span class="ficha-nav-flecha" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></span></a>{% endif %}
   </nav>
+  {% if p.relacionadas %}
+  <section class="relacionadas" aria-labelledby="titulo-relacionadas">
+    <h2 id="titulo-relacionadas" class="relacionadas-titulo">Películas relacionadas</h2>
+    <ul class="relacionadas-lista">
+      {% for r in p.relacionadas %}{% set q = r.p %}
+      <li>
+        <a class="relacionada" href="{{ raiz }}{{ q.ruta.lstrip('/') }}">
+          {% if q.cartel %}<img class="relacionada-cartel" src="{{ raiz }}img/miniaturas/{{ q.miniatura }}" alt="" width="56" height="84" loading="lazy" decoding="async">{% else %}<span class="relacionada-cartel"></span>{% endif %}
+          <span class="relacionada-titulo">{{ q.titulo }}</span>
+          <span class="relacionada-anio">{{ q.anio }}</span>
+          {{ manchas(q.valoracion) }}
+          <span class="relacionada-motivo">{{ r.motivo }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 </article>
 {% endblock %}

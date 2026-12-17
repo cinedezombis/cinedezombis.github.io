@@ -369,13 +369,40 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 .ficha-sagas a { color: var(--tinta); }
 .ficha-pie { max-width: var(--medida); margin-top: 2.25rem; padding-top: 1rem; border-top: 1px solid var(--musgo); color: var(--formol); font-size: .95rem; }
 .ficha-pie p { margin: 0 0 .4rem; }
+/* Anterior y siguiente: dos botones con flecha, en recuadro */
 .ficha-nav {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem;
   padding-block: 1.5rem 3rem; border-top: 3px solid var(--tinta);
 }
-.ficha-nav a { text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.45rem; line-height: 1.1; }
-.ficha-nav a span { display: block; font-family: var(--texto); font-weight: 400; font-size: .85rem; color: var(--formol); margin-bottom: .3rem; }
-.ficha-nav-sig { text-align: right; grid-column: 2; }
+.ficha-nav a {
+  display: flex; align-items: center; gap: 1rem; padding: .9rem 1.1rem; color: inherit; text-decoration: none;
+  background: var(--hueso-claro); box-shadow: 0 0 0 1px var(--liquen);
+}
+.ficha-nav a:hover { box-shadow: 0 0 0 1px var(--liquen), 0 10px 24px -14px var(--sombra-honda); }
+.ficha-nav-sig { justify-content: flex-end; text-align: right; grid-column: 2; }
+.ficha-nav-flecha { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--tinta); color: var(--hueso-claro); }
+.ficha-nav-flecha svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.ficha-nav a:hover .ficha-nav-flecha { background: var(--sangre); color: var(--sobre-sangre); }
+.ficha-nav-texto { font-family: var(--display); font-weight: 700; font-size: 1.3rem; line-height: 1.1; }
+.ficha-nav-etiqueta { display: block; font-family: var(--texto); font-weight: 400; font-size: .85rem; color: var(--formol); margin-bottom: .25rem; }
+@media (max-width: 560px) { .ficha-nav { grid-template-columns: minmax(0, 1fr); gap: .75rem; } .ficha-nav-sig { grid-column: auto; } }
+@media (forced-colors: active) { .ficha-nav a { border: 1px solid CanvasText; } .ficha-nav-flecha { border: 1px solid CanvasText; } }
+
+/* Películas relacionadas, al pie de la ficha (bajo la navegación) */
+.relacionadas { margin-bottom: 3rem; padding: 1.25rem 1.5rem 1.5rem; background: var(--hueso-claro); box-shadow: 0 0 0 1px var(--liquen); }
+.ficha-nav:has(+ .relacionadas) { padding-bottom: 1rem; }
+.relacionadas-titulo { font-family: var(--display); font-weight: 800; font-size: 1.7rem; line-height: 1; margin: 0 0 1.1rem; }
+@media (max-width: 560px) { .relacionadas { padding: 1rem; } }
+.relacionadas-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.relacionada { display: grid; grid-template-columns: 56px minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: .8rem; row-gap: .2rem; text-decoration: none; color: inherit; align-items: start; }
+.relacionada-cartel { grid-row: 1 / span 4; display: block; width: 56px; height: 84px; object-fit: cover; background: var(--musgo); box-shadow: 0 0 0 1px var(--sombra); }
+.relacionada-titulo { font-weight: 600; line-height: 1.25; font-size: 1rem; }
+.relacionada:hover .relacionada-titulo { text-decoration: underline 1px var(--sangre); text-underline-offset: .18em; }
+.relacionada-anio { font-family: var(--display); font-weight: 700; color: var(--formol); line-height: 1; }
+.relacionada .manchas { --t: .85rem; }
+.relacionada-motivo { font-size: .8rem; color: var(--formol); line-height: 1.3; }
+@media (max-width: 1000px) { .relacionadas-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .relacionadas-lista { grid-template-columns: minmax(0, 1fr); gap: .9rem; } }
 
 /* Texto largo */
 .prosa p { margin: 0 0 1.05em; }

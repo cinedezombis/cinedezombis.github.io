@@ -8,6 +8,8 @@ aplica las plantillas de plantillas/ y copia estatico/ tal cual.
 """
 import json
 import random
+import math
+from collections import Counter
 import re
 import shutil
 import sys
@@ -187,6 +189,60 @@ for bloque in re.split(r"^## ", _sagas_md, flags=re.M)[1:]:
     for ruta in re.findall(r"^- .*?\(zb:([^)]+)\)", resto, flags=re.M):
         if ruta in _por_ruta and saga not in _por_ruta[ruta]["sagas"]:
             _por_ruta[ruta]["sagas"].append(saga)
+
+# Películas relacionadas (bloque al pie de cada ficha). Puntuación por afinidad:
+# misma saga, una cita a la otra en su texto, y etiquetas compartidas (origen, género, país),
+# pesando más las etiquetas raras que las comunes («Vudú» dice más que «Terror» o «Estados Unidos»).
+# Se descartan la anterior y la siguiente, que ya salen en la navegación.
+N_RELACIONADAS = 4
+AFINIDAD_MINIMA = 2.5   # por debajo (solo el país o «Terror»), el parecido es demasiado vago para proponerla
+# Para que haya variedad, cada motivo cubre en principio dos huecos como mucho (la saga y las citas, todos);
+# si así no se llenan, se completa con las siguientes que sí se parecen
+_TOPE_MOTIVO = {"De la misma saga": 4, "Citada en la reseña": 4, "Su reseña la menciona": 4}
+_df = Counter()
+for p in PELICULAS:
+    _df.update({("o", x) for x in p["origenes"]} | {("g", x) for x in p["generos"]} | {("p", x) for x in p["paises"]})
+_peso_tipo = {"o": 1.6, "g": 1.0, "p": 0.5}
+def _peso(etiqueta):
+    return _peso_tipo[etiqueta[0]] * math.log(len(PELICULAS) / _df[etiqueta])
+for p in PELICULAS:
+    p["_etiquetas"] = {("o", x) for x in p["origenes"]} | {("g", x) for x in p["generos"]} | {("p", x) for x in p["paises"]}
+    p["_citas"] = {_por_ruta[r]["id"] for r in re.findall(r"\(zb:([^)#]+)", p["cuerpo"]) if r in _por_ruta} - {p["id"]}
+    p["_sagas"] = {s["id"] for s in p["sagas"]}
+_NOMBRE_TIPO = {"o": "Origen", "g": "Género", "p": "País"}
+for p in PELICULAS:
+    vecinos = {p["id"]} | {x["id"] for x in (p["anterior"], p["siguiente"]) if x}
+    candidatas = []
+    for q in PELICULAS:
+        if q["id"] in vecinos:
+            continue
+        puntos, motivos = 0.0, []
+        if p["_sagas"] & q["_sagas"]:
+            puntos += 12; motivos.append((12, "De la misma saga"))
+        if q["id"] in p["_citas"] or p["id"] in q["_citas"]:
+            puntos += 8; motivos.append((8, "Citada en la reseña" if q["id"] in p["_citas"] else "Su reseña la menciona"))
+        for e in p["_etiquetas"] & q["_etiquetas"]:
+            w = _peso(e); puntos += w; motivos.append((w, f"{_NOMBRE_TIPO[e[0]]}: {e[1]}"))
+        afinidad = puntos
+        d = abs(p["anio"] - q["anio"])
+        puntos += 0.6 if d <= 5 else 0.3 if d <= 15 else 0   # algo de cercanía en el tiempo
+        puntos += 0.3 * q["valoracion"]                     # y, entre parecidas, las mejor valoradas
+        if afinidad >= AFINIDAD_MINIMA:
+            candidatas.append((round(puntos, 3), q["valoracion"], -d, q["id"], q, max(motivos)[1]))
+    candidatas.sort(key=lambda c: c[:4], reverse=True)
+    elegidas, usados = [], Counter()
+    for c in candidatas:
+        if usados[c[5]] < _TOPE_MOTIVO.get(c[5], 2):
+            elegidas.append(c); usados[c[5]] += 1
+        if len(elegidas) == N_RELACIONADAS:
+            break
+    for c in candidatas:
+        if len(elegidas) == N_RELACIONADAS:
+            break
+        if c not in elegidas:
+            elegidas.append(c)
+    elegidas.sort(key=lambda c: c[:4], reverse=True)
+    p["relacionadas"] = [{"p": c[4], "motivo": c[5]} for c in elegidas]
 
 ANIO_MIN = PELICULAS[0]["anio"] // 10 * 10
 ANIO_MAX = PELICULAS[-1]["anio"]
