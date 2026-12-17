@@ -1,5 +1,12 @@
 {% macro manchas(n, clase='') -%}
+{%- if clase == 'grande' -%}
+{#- La valoración grande de la ficha: cinco SVG con la mancha del sprite, nítidos a cualquier tamaño -#}
+<span class="manchas-grande" role="img" aria-label="{{ n }} de 5 manchas de sangre">
+  {%- for i in range(5) %}<svg class="{{ 'llena' if i < n else 'vacia' }}" aria-hidden="true" focusable="false"><use href="#mancha"/></svg>{% endfor -%}
+</span>
+{%- else -%}
 <span class="manchas {{ clase }}" style="--n:{{ n }}" role="img" aria-label="{{ n }} de 5 manchas de sangre"></span>
+{%- endif -%}
 {%- endmacro %}
 
 {% macro fila(p, raiz) -%}

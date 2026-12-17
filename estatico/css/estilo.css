@@ -195,7 +195,12 @@ cite { font-style: italic; }
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
 }
 .manchas::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--n) * (var(--t) + var(--g))); background: var(--sangre); }
-.manchas.grande { --t: 2.6rem; --g: 3px; }
+/* Valoración grande de la ficha: cinco SVG (no la máscara), para que se vean nítidas a este tamaño */
+.manchas-grande { display: inline-flex; gap: 4px; vertical-align: middle; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.manchas-grande svg { width: 2.6rem; height: 2.6rem; fill: var(--vacia); }
+.manchas-grande svg.llena { fill: var(--sangre); }
+@media (min-width: 1000px) { .manchas-grande { gap: 6px; } .manchas-grande svg { width: 3.4rem; height: 3.4rem; } }
+@media (forced-colors: active) { .manchas-grande { forced-color-adjust: none; } }
 @media (forced-colors: active) { .manchas { forced-color-adjust: none; } }
 
 /* Portada */
