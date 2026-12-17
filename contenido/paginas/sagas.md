@@ -132,13 +132,14 @@ En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las 
 
 ## Resident Evil - Saga
 
-*Famosa saga de películas basadas en el videojuego del mismo nombre. Filmaciones comerciales con un derroche de efectos especiales que ya cuenta con cinco partes pero que amenaza con ser eterna. La historia, centrada en la antigua agente de Umbrella Alice, nos va mostrando distintas aventuras en un mundo infectado por el virus T. Todas destacan por ser visualmente increíbles y por sus mejorables argumentos.*
+*Famosa saga de películas basadas en el videojuego del mismo nombre. Filmaciones comerciales con un derroche de efectos especiales que cuenta con seis partes, la última estrenada en 2016. La historia, centrada en la antigua agente de Umbrella Alice, nos va mostrando distintas aventuras en un mundo infectado por el virus T. Todas destacan por ser visualmente increíbles y por sus mejorables argumentos.*
 
 - [(2002) Resident Evil](zb:/2014/02/2002-resident-evil.html)
 - [(2004) Resident Evil 2: Apocalipsis](zb:/2014/03/2004-resident-evil-2-apocalipsis.html)
 - [(2007) Resident Evil 3: Extinción](zb:/2014/03/2007-resident-evil-3-extincion.html)
 - [(2010) Resident Evil 4: Ultratumba](zb:/2014/03/2010-resident-evil-4-ultratumba.html)
 - [(2012) Resident Evil 5: Venganza](zb:/2014/03/2012-resident-evil-5-venganza.html)
+- [(2016) Resident Evil: El capítulo final](zb:/peliculas/2016-resident-evil-el-capitulo-final.html)
 
 ## House of the dead - Saga
 
