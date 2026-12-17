@@ -335,7 +335,7 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 
 /* Ficha de película */
 .ficha-cabecera { padding-block: clamp(1.25rem, 5vw, 3rem) 1.75rem; }
-.ficha-anio { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(5rem, 17vw, 11.5rem); line-height: .78; letter-spacing: -.015em; }
+.ficha-anio { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(4.25rem, 14vw, 9rem); line-height: .78; letter-spacing: -.015em; }
 .ficha-anio a { color: var(--gris-cifra); text-decoration: none; }
 .ficha-anio a:hover { color: var(--formol); }
 .ficha-titulo {
