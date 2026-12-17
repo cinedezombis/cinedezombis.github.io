@@ -69,6 +69,7 @@
     --formol: #a39d94;
     --tinta: #e7e2d8;
     --sangre: #d4442f;
+    --boton-rojo: #c94029; /* rojo de los botones: con texto blanco, contraste 4,9:1 */
     --r1: #85362c;
     --r2: #a2483b;
     --r3: #c05a4b;
@@ -349,29 +350,37 @@ main { position: relative; z-index: 0; overflow-x: clip; }
   gap: 2rem 4rem; align-items: start;
 }
 .ficha-texto { grid-column: 1; grid-row: 1; }
-/* Columna lateral: cartel, tráiler y sagas; acompaña la lectura en pantallas anchas */
+/* Columna lateral: cartel y, debajo, tráiler y datos en recuadro; acompaña la lectura en pantallas anchas */
 .ficha-lateral { grid-column: 2; grid-row: 1; margin-top: .4rem; }
+.ficha-trailer { margin-top: 1.1rem; padding: 1.1rem; background: var(--hueso); box-shadow: 0 0 0 1px var(--liquen); }
 @media (min-height: 46rem) { .ficha-lateral { position: sticky; top: 1.5rem; } }
 .ficha-cartel { margin: 0; }
-.ficha-cartel img { display: block; width: 100%; height: auto; box-shadow: 0 0 0 1px var(--sombra); }
-.ficha-trailer { margin-top: 1.1rem; }
+.ficha-cartel img { display: block; width: 100%; height: auto; box-shadow: 0 0 0 1px var(--sombra), 0 18px 34px -18px var(--sombra-honda); }
+/* Tráiler y comentario en vídeo: botones (rojo el tráiler, negro el comentario) */
 .ficha-trailer-enlace {
-  display: inline-flex; align-items: baseline; gap: .5rem;
-  font-weight: 700; font-size: 1.05rem; line-height: 1.35; text-decoration: underline 1.5px; text-underline-offset: .22em;
+  display: flex; align-items: center; justify-content: center; gap: .55rem; padding: .7rem .9rem;
+  background: var(--boton-rojo, var(--sangre)); color: var(--sobre-sangre); border-radius: 3px;
+  font-weight: 600; font-size: 1rem; line-height: 1.3; text-decoration: none;
 }
-.ficha-trailer-enlace svg { width: 1rem; height: 1rem; fill: var(--sangre); flex: none; position: relative; top: .12em; }
-.ficha-comentario { margin-top: .55rem; text-decoration: none; }
-.ficha-comentario-texto { text-decoration: underline 1.5px; text-underline-offset: .22em; }
-.ficha-comentario-ep { display: block; font-weight: 400; font-size: .9rem; color: var(--formol); }
+.ficha-trailer-enlace:hover { background: var(--tinta); color: var(--hueso-claro); }
+.ficha-trailer-enlace svg { width: .9rem; height: .9rem; fill: currentColor; flex: none; }
+.ficha-comentario { margin-top: .5rem; background: var(--tinta); color: var(--hueso-claro); }
+.ficha-comentario:hover { background: var(--boton-rojo, var(--sangre)); color: var(--sobre-sangre); }
+.ficha-comentario-ep { display: block; font-weight: 400; font-size: .8rem; opacity: .85; }
+@media (forced-colors: active) { .ficha-trailer-enlace { border: 1px solid ButtonText; } }
 .ficha-otros { margin: .6rem 0 0; color: var(--formol); font-size: .95rem; line-height: 1.45; }
 .ficha-sagas { margin: 1rem 0 0; padding-top: .8rem; border-top: 1px solid var(--musgo); font-size: .95rem; line-height: 1.45; color: var(--formol); }
 .ficha-sagas span { display: block; margin-bottom: .2rem; }
 .ficha-sagas a { color: var(--tinta); }
-.ficha-pie { max-width: var(--medida); margin-top: 2.25rem; padding-top: 1rem; border-top: 1px solid var(--musgo); color: var(--formol); font-size: .95rem; }
-.ficha-pie p { margin: 0 0 .4rem; }
+/* La reseña (texto, columna derecha y fecha de publicación) va sobre una banda más clara a todo el ancho,
+   para separarla de la cabecera; la navegación y las relacionadas quedan debajo, sobre el fondo general */
+.ficha-cuerpo, .ficha-pie { background: var(--hueso-claro); box-shadow: 0 0 0 100vmax var(--hueso-claro); clip-path: inset(0 -100vmax); }
+.ficha-cuerpo { padding-top: 2.5rem; }
+.ficha-pie { padding-block: 1.5rem 2.5rem; color: var(--formol); font-size: .95rem; }
+.ficha-pie p { max-width: var(--medida); margin: 0; padding-top: 1rem; border-top: 1px solid var(--liquen); }
 /* Anterior y siguiente: dos botones con flecha, en recuadro */
 .ficha-nav {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0;
   padding-block: 1.5rem 3rem; border-top: 3px solid var(--tinta);
 }
 .ficha-nav a {
@@ -512,12 +521,13 @@ main { position: relative; z-index: 0; overflow-x: clip; }
   .fila-anio { grid-row: span 2; }
   .fila-enlace .manchas { grid-column: 3; }
   .ficha-cuerpo { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  /* En el móvil: el cartel en pequeño y, a su lado, el recuadro del tráiler y los datos */
   .ficha-lateral {
     grid-column: 1; position: static; margin: 0;
-    display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0 1.1rem; align-items: end;
+    display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0 1rem; align-items: start;
   }
   .ficha-lateral:not(:has(.ficha-cartel)) { grid-template-columns: minmax(0, 1fr); }
-  .ficha-trailer { margin-top: 0; }
+  .ficha-trailer { margin-top: 0; padding: .9rem; }
   .ficha-texto { grid-row: 2; }
   .ficha-nav { grid-template-columns: 1fr; }
   .ficha-nav-sig { grid-column: 1; text-align: left; }
