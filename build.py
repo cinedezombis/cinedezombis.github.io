@@ -88,8 +88,9 @@ def md_a_html(texto, raiz, anclas=False):
     Con anclas=True, cada título recibe un id (para enlazar, por ejemplo, a una saga concreta)."""
     def enlace(m):
         etiqueta, ruta = m.group(1), m.group(2)
-        if ruta in RUTAS or ruta in PAGINAS_FIJAS:
-            return f"[{etiqueta}]({raiz}{ruta.lstrip('/')})"
+        base, almohadilla, ancla_destino = ruta.partition("#")   # admite zb:/p/sagas.html#zombi-falsa-saga
+        if base in RUTAS or base in PAGINAS_FIJAS:
+            return f"[{etiqueta}]({raiz}{base.lstrip('/')}{almohadilla}{ancla_destino})"
         return etiqueta
     texto = re.sub(r"\[([^\]]+)\]\(zb:([^)]+)\)", enlace, texto)
     extensiones = ["smarty"]
