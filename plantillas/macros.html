@@ -19,3 +19,47 @@
   </a>
 </li>
 {%- endmacro %}
+
+{#- Iconos de los índices: en la portada (entradas a los índices) y en el recuadro de datos de la ficha -#}
+{% macro icono_indice(id) -%}
+  {%- if id == "anio" -%}
+  <svg viewBox="0 0 48 48" focusable="false">
+    {%- for x, alto, tono in [(4, 2, 2), (11, 4, 3), (18, 3, 1), (25, 6, 4), (32, 5, 3), (39, 2, 5)] -%}
+    {%- for y in range(alto) %}<rect x="{{ x }}" y="{{ 38 - (y + 1) * 6 }}" width="5" height="5" style="fill: var(--r{{ tono if y == 0 else [tono, 2]|max }})"/>{% endfor -%}
+    {%- endfor -%}
+    <rect x="2" y="38" width="44" height="3" style="fill: var(--tinta)"/>
+  </svg>
+  {%- elif id == "titulo" -%}
+  <svg viewBox="0 0 48 48" focusable="false">
+    <text x="3" y="27" style="font: 800 26px var(--display); fill: var(--tinta)">A</text>
+    <text x="25" y="45" style="font: 800 26px var(--display); fill: var(--sangre)">Z</text>
+    <path d="M20 12 L37 12 L37 22" style="fill: none; stroke: var(--formol); stroke-width: 2"/>
+    <path d="M33 19 L37 24 L41 19" style="fill: none; stroke: var(--formol); stroke-width: 2"/>
+  </svg>
+  {%- elif id == "nota" -%}
+  <svg viewBox="0 0 24 24" focusable="false" style="fill: var(--sangre)"><use href="#mancha"/></svg>
+  {%- elif id == "pais" -%}
+  <svg viewBox="0 0 48 48" focusable="false">
+    <circle cx="24" cy="24" r="17" style="fill: none; stroke: var(--tinta); stroke-width: 2.5"/>
+    <ellipse cx="24" cy="24" rx="7.5" ry="17" style="fill: none; stroke: var(--tinta); stroke-width: 2"/>
+    <path d="M7 24h34" style="stroke: var(--tinta); stroke-width: 2"/>
+    <path d="M10.5 15h27M10.5 33h27" style="stroke: var(--formol); stroke-width: 1.5"/>
+    <circle cx="31.5" cy="17.5" r="3.6" style="fill: var(--sangre)"/>
+  </svg>
+  {%- elif id == "genero" -%}
+  <svg viewBox="0 0 48 48" focusable="false">
+    <rect x="6" y="21" width="36" height="20" style="fill: var(--tinta)"/>
+    <g transform="rotate(-14 6 19)">
+      <rect x="6" y="12" width="36" height="7" style="fill: var(--tinta)"/>
+      <path d="M12 12h5l-4 7h-5zM22 12h5l-4 7h-5zM32 12h5l-4 7h-5z" style="fill: var(--sangre)"/>
+    </g>
+    <path d="M11 28h26M11 34h16" style="stroke: var(--gris-cifra); stroke-width: 2"/>
+  </svg>
+  {%- elif id == "origen" -%}
+  <svg viewBox="0 0 48 48" focusable="false">
+    <path d="M13 41V19a11 11 0 0 1 22 0v22" style="fill: none; stroke: var(--tinta); stroke-width: 2.5"/>
+    <path d="M5 42h38" style="stroke: var(--tinta); stroke-width: 3"/>
+    <text x="24" y="35" text-anchor="middle" style="font: 800 20px var(--display); fill: var(--sangre)">?</text>
+  </svg>
+  {%- endif -%}
+{%- endmacro %}

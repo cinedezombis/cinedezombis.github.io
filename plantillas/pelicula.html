@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import manchas %}
+{% from "macros.html" import manchas, icono_indice %}
 {% block contenido %}
 <article class="ficha">
   <header class="ficha-cabecera">
@@ -42,7 +42,7 @@
         {% endif %}
         {% if p.datos %}
         <dl class="ficha-datos">
-          {% for d in p.datos %}<div><dt>{{ d.etiqueta }}</dt><dd>{% for nombre, enlace in d.valores %}<a href="{{ raiz }}{{ enlace }}">{{ nombre }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endfor %}
+          {% for d in p.datos %}<div><dt><span class="ficha-datos-icono" aria-hidden="true">{{ icono_indice(d.id) }}</span>{{ d.etiqueta }}</dt><dd>{% for nombre, enlace in d.valores %}<a href="{{ raiz }}{{ enlace }}">{{ nombre }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endfor %}
         </dl>
         {% endif %}
         {% if p.sagas %}

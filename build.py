@@ -344,7 +344,7 @@ def agrupar(campo, prefijo, definiciones=None):
 # Datos de la columna derecha de la ficha: cada valor enlaza con su grupo en el índice correspondiente
 for _p in PELICULAS:
     _p["datos"] = [
-        {"etiqueta": e1 if len(vs) == 1 else e2, "valores": [(v, f"{ruta.lstrip('/')}#{id_grupo(pre, v)}") for v in vs]}
+        {"id": pre, "etiqueta": e1 if len(vs) == 1 else e2, "valores": [(v, f"{ruta.lstrip('/')}#{id_grupo(pre, v)}") for v in vs]}
         for e1, e2, ruta, pre, vs in (
             ("País", "Países", "/p/por-pais.html", "pais", _p["paises"]),
             ("Género", "Géneros", "/p/por-genero.html", "genero", _p["generos"]),
