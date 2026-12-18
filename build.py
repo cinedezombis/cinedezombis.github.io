@@ -441,6 +441,20 @@ def preparar_imagenes():
             imagen = imagen or Image.open(origen).convert("RGB")
             grande = imagen.copy(); grande.thumbnail((560, 840), Image.LANCZOS)
             grande.save(cart_dir / p["cartel_webp"], "WEBP", quality=80, method=6)
+        # Cartel ampliado (al pincharlo en la ficha): el original hasta 1000×1500 si es mayor que el de la ficha;
+        # si no, el mismo WebP de la ficha. comun.js solo ofrece ampliarlo si se va a ver bastante más grande.
+        with Image.open(origen) as cab:
+            ancho, alto = cab.size
+        if ancho > 560 or alto > 840:
+            amp_dir = cart_dir / "grandes"; amp_dir.mkdir(exist_ok=True)
+            if not (amp_dir / p["cartel_webp"]).exists():
+                imagen = imagen or Image.open(origen).convert("RGB")
+                amp = imagen.copy(); amp.thumbnail((1000, 1500), Image.LANCZOS)
+                amp.save(amp_dir / p["cartel_webp"], "WEBP", quality=82, method=6)
+            with Image.open(amp_dir / p["cartel_webp"]) as cab:
+                p["cartel_grande"] = [f"grandes/{p['cartel_webp']}", *cab.size]
+        else:
+            p["cartel_grande"] = [p["cartel_webp"], ancho, alto]
 
 
 def preparar_cubierta():

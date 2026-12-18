@@ -139,3 +139,28 @@
     s.replaceWith(a);
   });
 })();
+
+// Cartel de la ficha: al pincharlo se abre ampliado, pero solo si así se va a ver bastante más grande
+// (en el móvil casi siempre; en el ordenador, con los carteles de buena resolución).
+(() => {
+  const boton = document.querySelector(".ficha-cartel-ampliar");
+  const dialogo = document.querySelector(".cartel-ampliado");
+  if (!boton || !dialogo || !dialogo.showModal) return;
+  const cartel = boton.closest("figure").querySelector("img");
+  const grande = dialogo.querySelector("img");
+  const ancho = +boton.dataset.ancho, alto = +boton.dataset.alto;
+  grande.style.setProperty("--ancho", ancho + "px");
+  grande.style.setProperty("--proporcion", ancho / alto);
+  const comprobar = () => {
+    const ampliado = Math.min(ancho, innerWidth * 0.92, innerHeight * 0.88 * ancho / alto);
+    boton.hidden = ampliado < cartel.clientWidth * 1.5;
+  };
+  comprobar();
+  addEventListener("resize", comprobar);
+  boton.addEventListener("click", () => {
+    if (!grande.getAttribute("src")) grande.src = boton.dataset.grande;
+    dialogo.showModal();
+  });
+  // Un clic en cualquier sitio (fondo, cartel o aspa) lo cierra; Escape también, de serie.
+  dialogo.addEventListener("click", () => dialogo.close());
+})();

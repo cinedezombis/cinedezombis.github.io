@@ -356,6 +356,38 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 @media (min-height: 46rem) { .ficha-lateral { position: sticky; top: 1.5rem; } }
 .ficha-cartel { margin: 0; }
 .ficha-cartel img { display: block; width: 100%; height: auto; box-shadow: 0 0 0 1px var(--sombra), 0 18px 34px -18px var(--sombra-honda); }
+/* Ampliar el cartel: todo el cartel es el botón; una lupa en la esquina lo indica */
+.ficha-cartel { position: relative; }
+.ficha-cartel-ampliar { position: absolute; inset: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.ficha-cartel-ampliar[hidden] { display: none; }
+.ficha-cartel-ampliar:focus-visible { outline: 3px solid var(--sangre); outline-offset: 3px; }
+.ficha-cartel-lupa {
+  position: absolute; right: .5rem; bottom: .5rem; width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  display: grid; place-items: center; background: rgb(246 244 240 / .94); color: #141312; box-shadow: 0 1px 5px rgb(0 0 0 / .45);
+}
+.ficha-cartel-ampliar:hover .ficha-cartel-lupa { background: var(--boton-rojo, var(--sangre)); color: #fff; }
+.ficha-cartel-lupa svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+/* El cartel ampliado, sobre fondo oscuro; se cierra con un clic en cualquier sitio, el aspa o Escape */
+.cartel-ampliado {
+  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0;
+  border: 0; background: none; cursor: zoom-out; place-items: center;
+}
+.cartel-ampliado[open] { display: grid; }
+.cartel-ampliado::backdrop { background: rgb(12 11 10 / .9); }
+.cartel-ampliado img {
+  display: block; height: auto; box-shadow: 0 24px 60px rgb(0 0 0 / .55);
+  width: min(var(--ancho), 92vw, calc(88vh * var(--proporcion)));
+  width: min(var(--ancho), 92vw, calc(88dvh * var(--proporcion)));
+}
+.cartel-ampliado-cerrar {
+  position: fixed; top: .75rem; right: .75rem; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  display: grid; place-items: center; padding: 0; border: 0; background: rgb(255 255 255 / .14); color: #fff; cursor: pointer;
+}
+.cartel-ampliado-cerrar:hover { background: rgb(255 255 255 / .28); }
+.cartel-ampliado-cerrar:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.cartel-ampliado-cerrar svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+html:has(.cartel-ampliado[open]) { overflow: hidden; }
+@media (forced-colors: active) { .ficha-cartel-lupa, .cartel-ampliado-cerrar { border: 1px solid ButtonText; } }
 /* Tráiler y comentario en vídeo: botones (rojo el tráiler, negro el comentario) */
 .ficha-trailer-enlace {
   display: flex; align-items: center; justify-content: center; gap: .55rem; padding: .7rem .9rem;
@@ -528,6 +560,8 @@ main { position: relative; z-index: 0; overflow-x: clip; }
   }
   .ficha-lateral:not(:has(.ficha-cartel)) { grid-template-columns: minmax(0, 1fr); }
   .ficha-trailer { margin-top: 0; padding: .9rem; }
+  .ficha-cartel-lupa { right: .3rem; bottom: .3rem; width: 1.55rem; height: 1.55rem; }
+  .ficha-cartel-lupa svg { width: .85rem; height: .85rem; }
   .ficha-texto { grid-row: 2; }
   .ficha-nav { grid-template-columns: 1fr; }
   .ficha-nav-sig { grid-column: 1; text-align: left; }

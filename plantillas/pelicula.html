@@ -17,7 +17,16 @@
           <source srcset="{{ raiz }}img/carteles/{{ p.cartel_webp }}" type="image/webp">
           <img src="{{ raiz }}img/carteles/{{ p.cartel }}" alt="Cartel de {{ p.titulo }}"{% if p.cartel_tamano %} width="{{ p.cartel_tamano[0] }}" height="{{ p.cartel_tamano[1] }}"{% endif %} fetchpriority="high">
         </picture>
+        {% if p.cartel_grande %}
+        <button class="ficha-cartel-ampliar" type="button" hidden aria-haspopup="dialog" aria-label="Ampliar el cartel" data-grande="{{ raiz }}img/carteles/{{ p.cartel_grande[0] }}" data-ancho="{{ p.cartel_grande[1] }}" data-alto="{{ p.cartel_grande[2] }}"><span class="ficha-cartel-lupa"><svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.75"/><path d="M12.8 12.8 17.5 17.5M8.5 6v5M6 8.5h5"/></svg></span></button>
+        {% endif %}
       </figure>
+      {% if p.cartel_grande %}
+      <dialog class="cartel-ampliado" aria-label="Cartel de {{ p.titulo }}">
+        <button class="cartel-ampliado-cerrar" type="button" autofocus aria-label="Cerrar el cartel ampliado"><svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M4.5 4.5l11 11M15.5 4.5l-11 11"/></svg></button>
+        <img alt="Cartel de {{ p.titulo }}" width="{{ p.cartel_grande[1] }}" height="{{ p.cartel_grande[2] }}" decoding="async">
+      </dialog>
+      {% endif %}
       {% endif %}
       <div class="ficha-trailer">
         {% if p.trailer %}
