@@ -28,7 +28,7 @@
     </div>
 
     {% for g in grupos %}
-    <section class="decada" id="{{ g.id }}" style="--filas:{{ g.peliculas|length }}" aria-labelledby="t-{{ g.id }}">
+    <section class="decada" id="{{ g.id }}" aria-labelledby="t-{{ g.id }}">
       {% if g.definicion %}<div class="decada-cabeza">{% endif %}
       <h3 class="decada-num" id="t-{{ g.id }}">{% if g.antes %}<span class="oculto">{{ g.antes }}</span>{% endif %}{{ g.nombre }}{% if g.despues %}<span class="oculto">{{ g.despues }}</span>{% endif %}</h3>
       {% if g.definicion %}<p class="decada-definicion">{{ g.definicion }}</p></div>{% endif %}

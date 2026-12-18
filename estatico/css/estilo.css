@@ -311,10 +311,8 @@ main { position: relative; z-index: 0; overflow-x: clip; }
 .decada {
   display: grid; grid-template-columns: minmax(8rem, 15rem) minmax(0, 1fr); gap: 0 2.5rem;
   padding-block: 2rem; border-top: 1px solid var(--musgo);
-  /* El navegador no maqueta las décadas que quedan fuera de la pantalla; la altura
-     estimada (unos 70 px por película) evita saltos en la barra de desplazamiento. */
-  content-visibility: auto;
-  contain-intrinsic-size: auto calc(var(--filas, 10) * 70px + 100px);
+  /* Sin content-visibility: con ella, Safari (y todos los navegadores del iPad y el iPhone) no llegaba
+     exactamente a la sección al seguir un enlace a #pais-…, #genero-…, #d1960…, sino unos 40 px más abajo. */
 }
 .decada-num {
   font-family: var(--display); font-weight: 800; color: var(--gris-cifra);
