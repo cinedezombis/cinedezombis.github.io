@@ -157,6 +157,10 @@
   original: Herd
   anio: 2023
 - grupo: infectados
+  titulo: 'Apocalipsis Z: El principio del fin'
+  original: 'Apocalipsis Z: El principio del fin'
+  anio: 2024
+- grupo: infectados
   titulo: Die Alone
   original: Die Alone
   anio: 2024
@@ -175,6 +179,10 @@
 - grupo: infectados
   titulo: '28 años después: El templo de huesos'
   original: '28 Years Later: The Bone Temple'
+  anio: 2026
+- grupo: infectados
+  titulo: 'Apocalipsis Z: Nuevo mundo'
+  original: 'Apocalipsis Z: Nuevo mundo'
   anio: 2026
 - grupo: infectados
   titulo: Cold Storage
