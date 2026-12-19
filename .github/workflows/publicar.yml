@@ -2,6 +2,8 @@
 # Además se regenera cada madrugada para que «Las más leídas este mes» de la portada esté al día.
 # Si GoatCounter lleva días sin responder, la web se publica igual y el trabajo «avisar» marca la
 # ejecución como fallida para que GitHub mande un correo (ver herramientas/mas_leidas.py).
+# Al publicar cambios (no en la regeneración de cada madrugada), el trabajo «indexnow» avisa a Bing y a
+# otros buscadores de las páginas nuevas, cambiadas o retiradas (ver herramientas/indexnow.py).
 name: Publicar la web
 
 on:
@@ -26,6 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       aviso: ${{ steps.leidas.outputs.aviso }}
+      indexnow: ${{ steps.indexnow.outputs.carga }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
@@ -38,6 +41,10 @@ jobs:
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
       - run: python build.py
+      - name: Páginas que avisar a IndexNow
+        id: indexnow
+        if: github.event_name != 'schedule'
+        run: python herramientas/indexnow.py
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
@@ -53,6 +60,26 @@ jobs:
     steps:
       - id: despliegue
         uses: actions/deploy-pages@v5
+
+  # Avisa a Bing, Yandex, Seznam, Naver y Yep cuando la web ya está publicada. Si IndexNow falla,
+  # deja un aviso en la ejecución pero no la marca como fallida: los buscadores llegarán igual por el sitemap.
+  indexnow:
+    needs: [construir, publicar]
+    if: needs.construir.outputs.indexnow != ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisar a IndexNow
+        env:
+          CARGA: ${{ needs.construir.outputs.indexnow }}
+        run: |
+          codigo=$(curl -sS -o respuesta.txt -w '%{http_code}' -X POST \
+            -H 'Content-Type: application/json; charset=utf-8' --data "$CARGA" https://api.indexnow.org/indexnow) || true
+          echo "IndexNow ha respondido $codigo"
+          cat respuesta.txt
+          case "$codigo" in
+            200|202) ;;
+            *) echo "::warning::IndexNow ha respondido $codigo" ;;
+          esac
 
   # Solo se ejecuta si GoatCounter lleva días fallando; la web ya está publicada
   avisar:

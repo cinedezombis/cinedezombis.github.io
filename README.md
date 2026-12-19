@@ -32,6 +32,8 @@ La web se publica en GitHub Pages con GitHub Actions (`.github/workflows/publica
 3. En el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 4. Poner la dirección pública en `sitio.yml` (`url`) y, si la web no está en la raíz del dominio, la carpeta en `ruta_base`.
 
+Al publicar cambios, el mismo flujo avisa a Bing, Yandex, Seznam, Naver y Yep por IndexNow de las páginas nuevas, cambiadas o retiradas (`herramientas/indexnow.py`). La clave es el archivo `estatico/<clave>.txt`: no es secreta, el protocolo exige que esté publicada. Google no usa IndexNow; para Google siguen el sitemap y Search Console.
+
 ## Añadir una película
 
 1. Copiar `contenido/plantilla-nueva-pelicula.md` en `contenido/peliculas/` con el año y el título en minúsculas, sin tildes y con guiones: `2024-titulo-de-la-pelicula.md`.
