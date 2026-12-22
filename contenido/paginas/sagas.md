@@ -164,10 +164,11 @@ En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las 
 
 ## Outpost - Saga
 
-*Un grupo de mercenarios contra un ejército de zombis nazis nacidos de los experimentos del Tercer Reich en un viejo búnker de Europa del Este. La primera, de 2008 y conocida en España como "El búnker", es oscura, claustrofóbica y da auténtico miedo. La segunda, de 2012, intenta aprovechar una idea que no se explotó lo suficiente, pero deja atrás esa oscuridad y resulta más mediocre y previsible. Se planteó como una trilogía, aunque la tercera entrega no se llegó a comentar.*
+*Un grupo de mercenarios contra un ejército de zombis nazis nacidos de los experimentos del Tercer Reich en un viejo búnker de Europa del Este. La primera, de 2008 y conocida en España como "El búnker", es oscura, claustrofóbica y da auténtico miedo. La segunda, de 2012, intenta aprovechar una idea que no se explotó lo suficiente, pero deja atrás esa oscuridad y resulta más mediocre y previsible. La tercera, de 2013, es una precuela ambientada en la Segunda Guerra Mundial que cae en la repetición de una fórmula ya muy trillada y cierra la trilogía sin resolver el final abierto de la segunda.*
 
 - [(2008) Outpost. "El búnker"](zb:/2012/08/2008-outpost-el-bunker.html)
 - [(2012) Outpost: Black Sun](zb:/2014/02/2012-outpost-black-sun.html)
+- [(2013) Outpost: Rise of the Spetsnaz](zb:/peliculas/2013-outpost-rise-of-the-spetsnaz.html)
 
 ## Zombis nazis - Saga
 
