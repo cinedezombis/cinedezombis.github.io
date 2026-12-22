@@ -899,6 +899,22 @@ p + .criterio { margin-top: 1.6rem; }
   .video-miniatura { grid-row: auto; margin-bottom: .4rem; }
   .video-titulo { font-size: 1.7rem; }
 }
+/* Con un especial: el último episodio y el último especial, en dos columnas, con la miniatura arriba */
+.video-lista { display: inline-block; margin-top: .7rem; font-size: .95rem; font-weight: 600; color: inherit;
+  text-decoration: underline 1px var(--sangre); text-underline-offset: .2em; }
+.video-lista:hover { color: var(--sangre); text-decoration-thickness: 2px; }
+/* Cada columna son dos filas de la rejilla (tarjeta y enlace a la lista): así las dos tarjetas miden lo mismo */
+.videos-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto; grid-auto-flow: column; column-gap: 1.25rem; }
+.videos-dos .video-columna { display: contents; }
+.videos-dos .video-enlace { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; }
+.videos-dos .video-miniatura { grid-row: auto; margin-bottom: .4rem; }
+.videos-dos .video-titulo { font-size: 1.75rem; }
+.videos-dos .video-lista { justify-self: start; }
+@media (max-width: 760px) {
+  .videos-dos { display: block; }
+  .videos-dos .video-columna { display: block; }
+  .videos-dos .video-columna + .video-columna { margin-top: 1.5rem; }
+}
 /* «Una al azar» en recuadro: la tarjeta sobre el papel claro, con borde */
 .azar-enlace { padding: 1.25rem; background: var(--hueso-claro); box-shadow: 0 0 0 1px var(--liquen); }
 .azar-enlace:hover { box-shadow: 0 0 0 1px var(--liquen), 0 10px 24px -14px var(--sombra-honda); }

@@ -1,0 +1,22 @@
+# Vídeos especiales del canal del atlas en YouTube (sitio.yml → youtube). La portada muestra el último
+# junto al último episodio de «Novedades de la semana», con su miniatura (estatico/img/youtube/especial-<numero>.webp, 640×360).
+#
+# - numero: número del especial
+#   video: código del vídeo de YouTube (lo que va tras youtu.be/)
+#   titulo: título corto, sin «Especial #n»
+#   texto: una frase que lo presenta
+#   fichas: nombre del archivo de cada ficha (sin .md) y segundo del vídeo en que empieza (son los capítulos)
+
+- numero: 1
+  video: _N1WzyvE1N4
+  titulo: Las 8 películas de 5 manchas
+  texto: "Las ocho películas con la nota máxima del atlas, de 1968 a 2006: cómo cambia el zombi de una a otra, sin spoilers."
+  fichas:
+    1968-la-noche-de-los-muertos-vivientes: 41
+    1978-el-amanecer-de-los-muertos: 95
+    1985-el-regreso-de-los-muertos: 140
+    1989-cementerio-de-animales: 188
+    2004-el-amanecer-de-los-muertos-remake: 233
+    2004-shaun-of-dead-zombies-party: 276
+    2005-la-tierra-de-los-muertos: 329
+    2006-fido-12: 383

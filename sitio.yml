@@ -25,6 +25,11 @@ bluesky: "cinedezombis.github.io"
 # Los episodios de «Novedades de la semana» se apuntan en contenido/youtube.yml.
 youtube: "@cinedezombis"
 
+# Listas de reproducción del canal (lo que va tras list=). Vacío ("") para no enlazarla desde la portada.
+youtube_listas:
+  novedades: "PLQfVTT2cTFvY"
+  especiales: "PLOLbtJjiF_38"
+
 # Cuenta del atlas en X, sin la arroba. Vacío ("") para no mostrar el enlace.
 x: "cinedezombis"
 

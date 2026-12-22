@@ -173,6 +173,19 @@ for ep in EPISODIOS:
     if not (RAIZ / "estatico" / "img" / "youtube" / f"{ep['numero']}.webp").exists():
         sys.exit(f"youtube.yml: falta la miniatura estatico/img/youtube/{ep['numero']}.webp")
 ULTIMO_EPISODIO = max(EPISODIOS, key=lambda e: e["numero"]) if EPISODIOS else None
+# Vídeos especiales del canal: la portada muestra el último junto al último episodio semanal
+_ruta_especiales = RAIZ / "contenido" / "youtube-especiales.yml"
+ESPECIALES = (yaml.safe_load(_ruta_especiales.read_text(encoding="utf-8")) or []) if _ruta_especiales.exists() else []
+for es in ESPECIALES:
+    es["url"] = f"https://youtu.be/{es['video']}"
+    for ficha, segundo in (es.get("fichas") or {}).items():
+        if ficha not in _por_id:
+            sys.exit(f"youtube-especiales.yml: el especial {es['numero']} cita «{ficha}», que no es ninguna ficha")
+        _por_id[ficha].setdefault("comentario_especiales", []).append(
+            {"url": f"{es['url']}?t={int(segundo)}", "numero": es["numero"], "titulo": es["titulo"]})
+    if not (RAIZ / "estatico" / "img" / "youtube" / f"especial-{es['numero']}.webp").exists():
+        sys.exit(f"youtube-especiales.yml: falta la miniatura estatico/img/youtube/especial-{es['numero']}.webp")
+ULTIMO_ESPECIAL = max(ESPECIALES, key=lambda e: e["numero"]) if ESPECIALES else None
 RUTAS = {p["ruta"] for p in PELICULAS}
 for i, p in enumerate(PELICULAS):
     p["anterior"] = PELICULAS[i - 1] if i > 0 else None
@@ -711,6 +724,7 @@ def construir():
     escribir("index.html", "inicio.html", seccion="atlas", columnas=COLUMNAS, max_por_anio=MAX_POR_ANIO,
              ultimas=ULTIMAS[:7], extracto=resumen(ULTIMAS[0]["cuerpo"], 240) if ULTIMAS else "",
              episodio=ULTIMO_EPISODIO if CONFIG.get("youtube") else None,
+             especial=ULTIMO_ESPECIAL if CONFIG.get("youtube") else None, listas=CONFIG.get("youtube_listas") or {},
              corte=CORTE_GRAFICO, vistas=VISTAS, mas_leidas=MAS_LEIDAS,
              azar=azar, azar_extracto=resumen(azar["cuerpo"], 420, parrafos=2) if azar else "",
              titulo_pagina="Atlas del cine de zombis",

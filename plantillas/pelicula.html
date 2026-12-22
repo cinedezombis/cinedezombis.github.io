@@ -37,6 +37,9 @@
         {% if p.comentario_video and config.youtube %}
         <a class="ficha-trailer-enlace ficha-comentario" href="{{ p.comentario_video.url }}"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg><span><span class="ficha-comentario-texto">Ver mi comentario en vídeo</span><span class="ficha-comentario-ep">Novedades de la semana&nbsp;#{{ p.comentario_video.episodio }}</span></span></a>
         {% endif %}
+        {% if config.youtube %}{% for e in p.comentario_especiales or [] %}
+        <a class="ficha-trailer-enlace ficha-comentario" href="{{ e.url }}"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg><span><span class="ficha-comentario-texto">Ver mi comentario en vídeo</span><span class="ficha-comentario-ep">Especial&nbsp;#{{ e.numero }}: {{ e.titulo }}</span></span></a>
+        {% endfor %}{% endif %}
         {% if p.otros_videos %}
         <p class="ficha-otros">Otros vídeos: {% for v in p.otros_videos %}<a href="{{ v.url }}">{{ v.etiqueta|lower }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.</p>
         {% endif %}
