@@ -47,12 +47,13 @@ En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las 
 
 ## La noche de los muertos vivientes - Remake y saga
 
-*El clásico de Romero de 1968 ha tenido varias versiones. La más digna es la de 1990, dirigida por Tom Savini, encargado del maquillaje en varias películas de Romero, y con guion del propio Romero: sin llegar a la original, actualiza con acierto la historia y a los muertos vivientes. Muy lejos queda el remake en 3D de 2006, un descarado intento de explotar un título que había quedado en dominio público, al que siguió en 2012 una precuela quizá un poquitín mejor, pero igual de justita.*
+*El clásico de Romero de 1968 ha tenido varias versiones. La más digna es la de 1990, dirigida por Tom Savini, encargado del maquillaje en varias películas de Romero, y con guion del propio Romero: sin llegar a la original, actualiza con acierto la historia y a los muertos vivientes. Muy lejos queda el remake en 3D de 2006, un descarado intento de explotar un título que había quedado en dominio público, al que siguió en 2012 una precuela quizá un poquitín mejor, pero igual de justita. En 2026 llegó otro remake, "Estallido zombi", de bajo presupuesto y aspecto de telefilm, que explota el título sin aportar nada y elimina el trasfondo social de la original.*
 
 - [(1968) La noche de los muertos vivientes](zb:/2012/04/1968-la-noche-de-los-muertos-vivientes.html)
 - [(1990) La noche de los muertos vivientes (remake)](zb:/2012/04/1990-la-noche-de-los-muertos-vivientes.html)
 - [(2006) La noche de los muertos vivientes 3D](zb:/2013/01/2006-la-noche-de-los-muertos-vivientes.html)
 - [(2012) La noche de los muertos vivientes 3D: Re-Animation](zb:/2013/03/2012-la-noche-de-los-muertos-vivientes.html)
+- [(2026) La noche de los muertos vivientes. Estallido zombi](zb:/peliculas/2026-la-noche-de-los-muertos-vivientes-estallido-zombi.html)
 
 ## Templarios ciegos - Saga
 
