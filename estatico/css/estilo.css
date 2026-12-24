@@ -645,6 +645,9 @@ p + .criterio { margin-top: 1.6rem; }
 .saga-carteles a:hover img { box-shadow: 0 0 0 2px var(--sangre); }
 /* Índice plegable de las sagas, tras la introducción; el desplegable es el de las películas descartadas */
 .indice-sagas { margin-top: 1.4rem; padding: .85rem 0 1rem; border-block: 1px solid var(--liquen); }
+/* El título del índice, más visible que el de los descartes: letra de titular y en tinta */
+.indice-sagas summary { font-family: var(--display); font-weight: 700; font-size: 1.6rem; line-height: 1.1; color: var(--tinta); gap: .6rem; }
+.indice-sagas summary::before { border-width: .42rem 0 .42rem .65rem; }
 .indice-sagas-lista {
   list-style: none; margin: .8rem 0 0 !important; padding: .2rem 0 0 1rem !important;
   columns: 3 14rem; column-gap: 2rem;
