@@ -9,10 +9,6 @@ etiquetas: []
 videos:
 - etiqueta: Tráiler
   youtube: G0azdyrWZJ8
-- etiqueta: Vídeo
-  youtube: hUFR2j7PCbk
-- etiqueta: Vídeo
-  youtube: LHLBlZA3XQk
 cartel_tamano:
 - 300
 - 501
@@ -33,8 +29,6 @@ Al final, el FBI logra controlar la situación y se llevan al único amigo que h
 
 Reconocemos el intento de querer llevar el género zombi a tierras argentinas, una arriesgada apuesta que según parece no fue nada mal. Sin embargo, la película es demasiado espesita y asquerosilla, con una obsesión por los salivajos de colores diversos. También destacamos la caracterización de los zombis muy rara, peculiar y extremadamente heterogénea, con caras pintadas de colorines y cada uno a su bola.
 
-La película también dispone de momentos cómicos algo absurdos, como la lucha a modo de "pressing catch" que se marca uno el protagonista luchador con un zombi.
+La película también dispone de momentos cómicos algo absurdos, como la lucha a modo de "pressing catch" que se marca el protagonista luchador con un zombi.
 
 En definitiva, un mejorable intento de película zombi, con algunos aspectos originales en la historia, pero con una estética totalmente amateur que únicamente referenciamos aquí por su valor simbólico en la historia del cine de zombis en el país argentino.
-
-PD. Este trabajo es el primero de una saga, que no será comentada, compuesta además de esta primera parte por "[Plaga zombie 2: Zona mutante](https://www.youtube.com/watch?v=hUFR2j7PCbk)" de 2001 y "[Plaga zombie 3: Zona mutante - Revolución tóxica](https://www.youtube.com/watch?v=LHLBlZA3XQk)" de 2012.
