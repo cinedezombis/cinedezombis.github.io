@@ -33,6 +33,4 @@ Producción machista hasta un punto exagerado, llama la atención sus paupérrim
 
 Los zombis que aparecen son de cachondeo, aquello parece un carnaval de cualquier pueblo. Su comportamiento, pues como la filmación, sin ninguna lógica ni coherencia... eso sí, aquí incluso tienen orgasmos.
 
-En definitiva, una película nada recomendable en los que los únicos momentos en los que ríes es por no llorar. Lo de los órganos en la caja de la hermana no lo había visto nunca, la verdad, pero es tan poco creíble que ni eso podríamos destacar de forma positiva. Unos amiguetes que se han juntado con el fin de provocar que el espectador termine preguntándose qué coño estoy viendo. Ya lo dijo Galdalf "¡corred insensatos!"
-
-**Trailer (no disponible)**
+En definitiva, una película nada recomendable en los que los únicos momentos en los que ríes es por no llorar. Lo de los órganos en la caja de la hermana no lo había visto nunca, la verdad, pero es tan poco creíble que ni eso podríamos destacar de forma positiva. Unos amiguetes que se han juntado con el fin de provocar que el espectador termine preguntándose qué coño estoy viendo. Ya lo dijo Gandalf "¡corred insensatos!"
