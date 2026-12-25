@@ -34,5 +34,3 @@ La película tiene muchas curiosidades. Fue rodada en 1956, año de la muerte de
 Centrándonos en la propia película, hay que reconocer es de Serie B total, con unos efectos especiales bastante cutres, rozando por momento el absurdo y que no deja de provocar sonrisas. Destacamos, por ejemplo, la vestimenta (entre medieval y de Star Trek) de los extraterrestres y los decorados de la nave hechos de cartón. Por otro lado, son frecuentes las escenas interminables, como cuando un militar está mirando el cielo durante minutos.
 
 En definitiva, una historia llamativa en una película que superó el fracaso inicial para convertirse con los años en una auténtica referencia de culto para el cine de terror donde se mezcla la crítica social de unos extraterrestres -por otro lado machistas y creyentes en Dios- que vienen a evitar la destrucción de la galaxia reviviendo a los muertos con métodos de electroshock. Recomendable en muchos sentidos, aunque limitada en otros tantos.
-
-**Película completa (inglés)**
