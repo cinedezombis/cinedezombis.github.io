@@ -300,10 +300,6 @@
   titulo: Beetlejuice Beetlejuice
   original: Beetlejuice Beetlejuice
   anio: 2024
-- grupo: posesiones
-  titulo: La autopsia de Jane Doe
-  original: The Autopsy of Jane Doe
-  anio: 2016
 - grupo: hipnotizados
   titulo: El gabinete del doctor Caligari
   original: Das Cabinet des Dr. Caligari
@@ -378,6 +374,10 @@
 - grupo: animales
   titulo: Zoombies
   original: Zoombies
+  anio: 2016
+- grupo: sin-muertos
+  titulo: La autopsia de Jane Doe
+  original: The Autopsy of Jane Doe
   anio: 2016
 - grupo: sin-muertos
   titulo: One Cut of the Dead
