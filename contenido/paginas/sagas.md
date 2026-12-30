@@ -184,3 +184,10 @@ En esta sección se reúnen las sagas, falsas sagas y remakes que hay entre las 
 
 - [(2010) The Dead](zb:/2014/10/2010-dead.html)
 - [(2013) The Dead 2: India](zb:/2014/10/2013-dead-2-india.html)
+
+## Train to Busan - Saga
+
+*Dos películas surcoreanas dirigidas por Yeon Sang-ho que comparten el mismo brote de zombis, pero con historias y personajes distintos. La primera, de 2016, representa la explosión del cine surcoreano de zombis y es ya toda una película de culto, con mucho ritmo y una crítica social muy evidente. La segunda, de 2020, transcurre cuatro años después, en un país en cuarentena: es muy espectacular, pero también más comercial y convencional, y pierde buena parte de la carga dramática de su predecesora. Hay además una precuela, "Seoul Station" (2016), que queda [fuera del atlas](zb:/p/peliculas-descartadas.html#descartes-animacion) por ser de animación.*
+
+- [(2016) Train to Busan](zb:/peliculas/2016-train-to-busan.html)
+- [(2020) Península](zb:/peliculas/2020-peninsula.html)
